@@ -4,7 +4,7 @@
 
 ![Recorrido por la versión web](media/demo.gif)
 
-[Ver la web](https://lesliedch.github.io/dashboard-comercial-360/) · [Video de demostración (65 s)](media/demo.mp4) · [Dashboard de Power BI en PDF](media/dashboard-powerbi.pdf) · [Medidas DAX](powerbi/DashboardComercial.SemanticModel/definition/tables)
+[Ver la web](https://lesliedch.github.io/dashboard-comercial-360/) · [Video de demostración (73 s)](media/demo.mp4) · [Dashboard de Power BI en PDF](media/dashboard-powerbi.pdf) · [Medidas DAX](powerbi/DashboardComercial.SemanticModel/definition/tables)
 
 ---
 

@@ -95,11 +95,21 @@ def vista(c, anio, region):
         select anio_mes mes,
                count(*) filter (where valido and compra_n = 1) nuevos,
                count(*) filter (where valido and compra_n > 1) recompra,
-               count(*) filter (where a_tiempo) / nullif(count(*) filter (where entregado), 0) a_tiempo
+               count(*) filter (where a_tiempo) / nullif(count(*) filter (where entregado), 0) a_tiempo,
+               count(*) filter (where valido) pedidos,
+               count(distinct cliente_id) filter (where valido) clientes,
+               avg(dias_entrega) filter (where entregado) dias,
+               avg(nota) nota,
+               count(*) filter (where nota in (1, 2)) / nullif(count(nota), 0) notas_bajas,
+               count(*) filter (where not valido) / count(*) cancelados
         from p where {f} group by 1
     """)}
     mensual = [{"mes": m["mes"], "ventas": r(m["ventas"], 0), "nuevos": pmes[m["mes"]]["nuevos"],
-                "recompra": pmes[m["mes"]]["recompra"], "a_tiempo": r(pmes[m["mes"]]["a_tiempo"], 4)} for m in meses]
+                "recompra": pmes[m["mes"]]["recompra"], "a_tiempo": r(pmes[m["mes"]]["a_tiempo"], 4),
+                "pedidos": pmes[m["mes"]]["pedidos"], "clientes": pmes[m["mes"]]["clientes"],
+                "ticket": r(m["ventas"] / pmes[m["mes"]]["pedidos"]), "dias": r(pmes[m["mes"]]["dias"], 1),
+                "nota": r(pmes[m["mes"]]["nota"], 2), "notas_bajas": r(pmes[m["mes"]]["notas_bajas"], 4),
+                "cancelados": r(pmes[m["mes"]]["cancelados"], 4)} for m in meses]
 
     grupos = []
     for g in filas(c, f"select grupo, sum(precio) ventas from v where {f} group by 1 order by 2 desc"):

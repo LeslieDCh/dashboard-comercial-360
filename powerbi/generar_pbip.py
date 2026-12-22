@@ -275,7 +275,7 @@ def texto(nombre, pos, partes):
                              "dropShadow": [{"properties": {"show": lit(False)}}]})
 
 
-ACENTOS = ["#4338CA", "#2EC4B6", "#7C3AED", "#38BDF8", "#F59E0B"]
+ACENTOS = ["#8CC152", "#2F9E8F", "#E07A80", "#7F86E3", "#E9A15F"]
 DECIMALES = {"Ventas": 1, "Ticket promedio": 2, "Días de entrega": 1, "Nota promedio": 2}
 
 
@@ -293,7 +293,7 @@ def tarjetas(nombre, pos, medidas):
                                        "labelPrecision": {"expr": {"Literal": {"Value": f"{dec}L"}}},
                                        "fontSize": lit(22)},
                         "selector": {"metadata": ref}})
-        acentos.append({"properties": {"show": lit(True), "position": lit("Top"), "width": lit(4), "color": color(ACENTOS[i % 5])},
+        acentos.append({"properties": {"show": lit(True), "position": lit("Top"), "width": lit(7), "color": color(ACENTOS[i % 5])},
                         "selector": {"metadata": ref}})
     return visual(nombre, "cardVisual", pos, {"Data": {"projections": [proy(M(m)) for m in medidas]}},
                   objetos={"value": valores, "accentBar": acentos})
@@ -344,8 +344,8 @@ CATEG = col("Productos", "Categoría")
 def encabezado(pagina, titulo, sub):
     return [
         texto(f"{pagina}_titulo", (16, 8, 700, 70), [
-            (titulo, {"fontSize": "18pt", "fontWeight": "bold", "color": "#1F2240"}),
-            (sub, {"fontSize": "9pt", "color": "#8A8FAD"})]),
+            (titulo, {"fontSize": "18pt", "fontWeight": "bold", "color": "#10302F"}),
+            (sub, {"fontSize": "9pt", "color": "#8CA2A1"})]),
         botones(f"{pagina}_f_anio", (850, 16, 220, 58), CAL_ANIO),
         segmentador(f"{pagina}_f_region", (1086, 10, 170, 66), REGION, "Región"),
     ]
@@ -389,27 +389,27 @@ PAGINAS = [
 
 TEMA = {
     "name": "Comercial 360",
-    "dataColors": ["#4338CA", "#2EC4B6", "#7C3AED", "#38BDF8", "#A5B4CB", "#F59E0B", "#14B8A6", "#C4B5FD", "#64748B", "#FB7185"],
-    "background": "#FFFFFF", "foreground": "#1F2240", "tableAccent": "#4338CA",
-    "good": "#14B8A6", "neutral": "#A5B4CB", "bad": "#F43F5E",
+    "dataColors": ["#2F9E8F", "#8CC152", "#E07A80", "#7F86E3", "#E9A15F", "#A9DDD4", "#C9CBF6", "#F6C6C8", "#D5DCDC", "#0F3B3A"],
+    "background": "#FFFFFF", "foreground": "#10302F", "tableAccent": "#2F9E8F",
+    "good": "#2F9E8F", "neutral": "#D5DCDC", "bad": "#E07A80",
     "textClasses": {
-        "callout": {"fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#1F2240"},
-        "title": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2240"},
-        "header": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2240"},
-        "label": {"fontSize": 10, "fontFace": "Segoe UI", "color": "#6B7194"},
+        "callout": {"fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#10302F"},
+        "title": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#10302F"},
+        "header": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#10302F"},
+        "label": {"fontSize": 10, "fontFace": "Segoe UI", "color": "#4F6968"},
     },
     "visualStyles": {
         "page": {"*": {
-            "background": [{"color": {"solid": {"color": "#EEF0F8"}}, "transparency": 0}],
-            "outspace": [{"color": {"solid": {"color": "#E3E6F3"}}, "transparency": 0}],
+            "background": [{"color": {"solid": {"color": "#EAF3F2"}}, "transparency": 0}],
+            "outspace": [{"color": {"solid": {"color": "#E2F0EF"}}, "transparency": 0}],
         }},
         "*": {"*": {
             "background": [{"show": True, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
-            "border": [{"show": True, "color": {"solid": {"color": "#E4E7F2"}}, "radius": 16}],
-            "dropShadow": [{"show": True, "color": {"solid": {"color": "#4338CA"}}, "transparency": 92, "position": "Outer",
+            "border": [{"show": True, "color": {"solid": {"color": "#E3ECEB"}}, "radius": 20}],
+            "dropShadow": [{"show": True, "color": {"solid": {"color": "#0F3B3A"}}, "transparency": 84, "position": "Outer",
                             "preset": "Custom", "shadowSpread": 0, "shadowBlur": 18, "angle": 90, "shadowDistance": 6}],
             "padding": [{"top": 10, "bottom": 10, "left": 12, "right": 12}],
-            "title": [{"fontSize": 12, "fontColor": {"solid": {"color": "#1F2240"}}}],
+            "title": [{"fontSize": 12, "fontColor": {"solid": {"color": "#10302F"}}}],
             "visualHeader": [{"show": False}],
         }},
     },

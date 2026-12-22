@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Barras, Chispa, Columnas, Dona, Lineas } from './graficos.jsx'
+import { Barras, Columnas, Dona, Lineas, MiniBarras } from './graficos.jsx'
 import { METRICAS } from './metricas.js'
 import { MES_CORTO, dec, entero, mesCorto, pct, reales } from './formato.js'
 
 const REGIONES = ['Sudeste', 'Sur', 'Nordeste', 'Centro-Oeste', 'Norte']
-const PALETA = ['#4338CA', '#2EC4B6', '#7C3AED', '#38BDF8', '#F59E0B']
-const OTROS = '#C3C9DB'
+// Colores de las marcas (validados para daltonismo) y fondos pastel de las tarjetas
+const C = { agua: '#2F9E8F', lima: '#8CC152', rosa: '#E07A80', lavanda: '#7F86E3', durazno: '#E9A15F' }
+const PALETA = [C.agua, C.lima, C.rosa, C.lavanda, C.durazno]
+const PASTEL = ['#DDF1BD', '#A9DDD4', '#F6C6C8', '#C9CBF6', '#F8DBBD']
+const OTROS = '#D5DCDC'
 const REPO = 'https://github.com/LeslieDCh/dashboard-comercial-360'
 
 const ICONOS = {
@@ -13,6 +16,15 @@ const ICONOS = {
   clientes: <path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M21 19v-1a4 4 0 0 0-3-3.9M15.5 3.1a3.5 3.5 0 0 1 0 6.8" />,
   entregas: <path d="M2 6h11v10H2zM13 10h4l4 4v2h-8M6.5 19a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6M17.5 19a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6" />,
   info: <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18M12 11v5M12 8h.01" />,
+  bolsa: <path d="M6 7h12l-1 13H7zM9 7V5a3 3 0 0 1 6 0v2" />,
+  caja: <path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10" />,
+  tendencia: <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />,
+  reloj: <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18M12 7v5l3 2" />,
+  estrella: <path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z" />,
+  repetir: <path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3" />,
+  recibo: <path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6" />,
+  alerta: <path d="M12 9v4M12 17h.01M10.3 3.9L2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0" />,
+  cancelar: <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18M15 9l-6 6M9 9l6 6" />,
   github: <path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.3 1.3a11.4 11.4 0 0 0-6 0C6.6 2.1 5.6 2.4 5.6 2.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 8.8c0 4.6 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V21" />,
 }
 const Icono = ({ n, t = 20 }) => (
@@ -55,15 +67,20 @@ export default function App() {
   return (
     <div className="app">
       <nav className="lateral">
-        <div className="logo" title="Dashboard Comercial 360°"><span /></div>
+        <div className="marca"><span className="logo"><span /></span><b>Comercial <em>360°</em></b></div>
+        <small className="seccion">Menú</small>
         {PAGINAS.map((p) => (
-          <button key={p.id} className={pagina === p.id ? 'on' : ''} onClick={() => setPagina(p.id)} aria-label={p.nombre}>
-            <Icono n={p.id} /><small>{p.nombre}</small>
+          <button key={p.id} className={'nav' + (pagina === p.id ? ' on' : '')} onClick={() => setPagina(p.id)} aria-label={p.nombre}>
+            <span className="nav-ico"><Icono n={p.id} t={18} /></span><span className="nav-txt">{p.nombre}</span>
           </button>
         ))}
         <div className="lateral-pie">
-          <button onClick={() => setDetalle({ tipo: 'fuente' })} aria-label="Datos y modelo"><Icono n="info" /></button>
-          <a href={REPO} target="_blank" rel="noreferrer" aria-label="Código en GitHub"><Icono n="github" /></a>
+          <button className="nav" onClick={() => setDetalle({ tipo: 'fuente' })} aria-label="Datos y modelo">
+            <span className="nav-ico"><Icono n="info" t={18} /></span><span className="nav-txt">Datos</span>
+          </button>
+          <a className="nav" href={REPO} target="_blank" rel="noreferrer" aria-label="Código en GitHub">
+            <span className="nav-ico"><Icono n="github" t={18} /></span><span className="nav-txt">Código</span>
+          </a>
         </div>
       </nav>
 
@@ -100,25 +117,22 @@ export default function App() {
 
 /* ---------- piezas ---------- */
 
-function Kpi({ m, v, abrir, acento }) {
-  const M = METRICAS[m]
-  return (
-    <button className="kpi" onClick={() => abrir({ tipo: 'metrica', m })}>
-      <span className="kpi-acento" style={{ background: acento }} />
-      <span className="kpi-nombre">{M.nombre}</span>
-      <strong>{M.fmt(v.kpis[m])}</strong>
-    </button>
-  )
+const ICONO_METRICA = {
+  ventas: 'bolsa', pedidos: 'caja', crecimiento: 'tendencia', a_tiempo: 'reloj', nota: 'estrella', clientes: 'clientes',
+  recompra: 'repetir', pedidos_recompra: 'repetir', ticket: 'recibo', dias: 'entregas', notas_bajas: 'alerta', cancelados: 'cancelar',
 }
+const SERIE_METRICA = { pedidos_recompra: 'recompra' }
 
-function Heroe({ m, v, abrir, clase, serie, pie }) {
+function Kpi({ m, v, abrir, i }) {
   const M = METRICAS[m]
+  const campo = SERIE_METRICA[m] ?? m
+  const serie = v.mensual.map((x) => x[campo]).filter((x) => x != null)
   return (
-    <button className={`heroe ${clase}`} onClick={() => abrir({ tipo: 'metrica', m })}>
+    <button className="kpi" style={{ '--pastel': PASTEL[i % PASTEL.length] }} onClick={() => abrir({ tipo: 'metrica', m })}>
+      <span className="kpi-ico"><Icono n={ICONO_METRICA[m]} t={16} /></span>
       <span className="kpi-nombre">{M.nombre}</span>
       <strong>{M.fmt(v.kpis[m])}</strong>
-      <Chispa valores={serie} />
-      <span className="heroe-pie">{pie}</span>
+      {serie.length > 1 && <MiniBarras valores={serie} />}
     </button>
   )
 }
@@ -143,7 +157,7 @@ function Resumen({ v, anio, region, setRegion, abrir, colorGrupo, irA }) {
   const k = v.kpis
   const anios = anio === 'todo' ? ['2017', '2018'] : [anio]
   const series = anios.map((a, i) => ({
-    nombre: a, color: a === '2018' ? PALETA[1] : PALETA[0],
+    nombre: a, color: a === '2018' ? C.agua : C.lavanda,
     valores: MES_CORTO.map((_, mi) => v.mensual.find((x) => x.mes === `${a}-${String(mi + 1).padStart(2, '0')}`)?.ventas ?? null),
   }))
   const hasta = anio === '2018' ? 8 : 12
@@ -151,29 +165,25 @@ function Resumen({ v, anio, region, setRegion, abrir, colorGrupo, irA }) {
   const grupos = []
   let otros = 0
   for (const g of v.grupos) colorGrupo[g.grupo] ? grupos.push({ nombre: g.grupo, valor: g.ventas, color: colorGrupo[g.grupo] }) : (otros += g.ventas)
-  if (otros) grupos.push({ nombre: 'Otros', valor: otros, color: OTROS })
+  if (otros) grupos.push({ nombre: 'Otros', valor: otros, color: OTROS, patron: true })
   const gSel = v.grupos.find((g) => g.grupo === grupo)
   const entrega = Object.fromEntries(v.entrega.map((e) => [e.entrega, e.nota]))
 
   return (
     <div className="rejilla">
       <div className="fila kpis-resumen">
-        <Heroe m="ventas" v={v} abrir={abrir} clase="indigo" serie={v.mensual.map((x) => x.ventas)} pie={`Ticket ${METRICAS.ticket.fmt(k.ticket)}`} />
-        <Heroe m="pedidos" v={v} abrir={abrir} clase="turquesa" serie={v.mensual.map((x) => x.nuevos + x.recompra)} pie={`${entero(k.clientes)} clientes`} />
-        <Kpi m="crecimiento" v={v} abrir={abrir} acento={PALETA[2]} />
-        <Kpi m="a_tiempo" v={v} abrir={abrir} acento={PALETA[3]} />
-        <Kpi m="nota" v={v} abrir={abrir} acento={PALETA[4]} />
+        {['ventas', 'pedidos', 'crecimiento', 'a_tiempo', 'nota'].map((m, i) => <Kpi key={m} m={m} v={v} abrir={abrir} i={i} />)}
       </div>
 
       <div className="fila dos-uno">
         <Tarjeta titulo="Ventas por mes" extra={anios.length > 1 && <Leyenda items={series.map((s) => [s.nombre, s.color])} />}>
           <Lineas series={series} etiquetas={MES_CORTO.slice(0, hasta)} formato={(x) => reales(x, 2)} formatoEje={(x) => reales(x, 1)}
-            alto={250} area={anios.length === 1} />
+            alto={250} />
         </Tarjeta>
         <Tarjeta titulo={gSel ? gSel.grupo : 'Ventas por grupo'}
           extra={gSel && <button className="volver" onClick={() => setGrupo(null)}>×</button>}>
           <div className="grupo">
-            <Dona items={grupos} total={reales(k.ventas)} etiquetaTotal="ventas" formato={(x) => reales(x)} tam={176}
+            <Dona items={grupos} total={reales(k.ventas)} etiquetaTotal="Total" formato={(x) => reales(x)} tam={164}
               seleccion={grupo} onSeleccion={(g) => setGrupo(g === 'Otros' ? null : g)} />
             {gSel ? (
               <ul className="lista">
@@ -189,7 +199,7 @@ function Resumen({ v, anio, region, setRegion, abrir, colorGrupo, irA }) {
               <ul className="lista">
                 {grupos.map((g) => (
                   <li key={g.nombre} className={g.nombre !== 'Otros' ? 'clic' : ''} onClick={() => g.nombre !== 'Otros' && setGrupo(g.nombre)}>
-                    <i className="punto" style={{ background: g.color }} />
+                    <i className={`punto${g.patron ? " rayas" : ""}`} style={g.patron ? undefined : { background: g.color }} />
                     <span>{g.nombre}</span>
                     <b>{pct(g.valor / k.ventas, 0)}</b>
                   </li>
@@ -202,7 +212,7 @@ function Resumen({ v, anio, region, setRegion, abrir, colorGrupo, irA }) {
 
       <div className="fila dos-uno">
         <Tarjeta titulo="Ventas por región" extra={region !== 'todas' && <button className="chip" onClick={() => setRegion('todas')}>{region} ×</button>}>
-          <Barras items={v.regiones.map((r) => ({ nombre: r.region, valor: r.ventas }))} formato={(x) => reales(x)}
+          <Barras items={v.regiones.map((r) => ({ nombre: r.region, valor: r.ventas }))} formato={(x) => reales(x)} color={C.agua}
             onClic={(r) => setRegion(region === r ? 'todas' : r)} activo={region} />
         </Tarjeta>
         <button className="insight" onClick={() => irA('entregas')}>
@@ -224,16 +234,16 @@ function Clientes({ v, region, setRegion, abrir }) {
   return (
     <div className="rejilla">
       <div className="fila kpis-4">
-        {['clientes', 'recompra', 'pedidos_recompra', 'ticket'].map((m, i) => <Kpi key={m} m={m} v={v} abrir={abrir} acento={PALETA[i]} />)}
+        {['clientes', 'recompra', 'pedidos_recompra', 'ticket'].map((m, i) => <Kpi key={m} m={m} v={v} abrir={abrir} i={i} />)}
       </div>
       <div className="fila dos-uno">
-        <Tarjeta titulo="Pedidos por mes" extra={<Leyenda items={[['Clientes nuevos', PALETA[0]], ['Recompra', PALETA[1]]]} />}>
-          <Columnas datos={meses} series={[{ nombre: 'Clientes nuevos', color: PALETA[0] }, { nombre: 'Recompra', color: PALETA[1] }]}
+        <Tarjeta titulo="Pedidos por mes" extra={<Leyenda items={[['Clientes nuevos', C.agua], ['Recompra', C.lima]]} />}>
+          <Columnas datos={meses} series={[{ nombre: 'Clientes nuevos', color: C.agua }, { nombre: 'Recompra', color: C.lima }]}
             formato={entero} formatoEje={(x) => (x >= 1000 ? `${dec(x / 1000, x % 1000 ? 1 : 0)} mil` : entero(x))} alto={250}
             cadaEtiqueta={meses.length > 12 ? 3 : 2} etiquetaTip={(d) => mesCorto(d.mes)} />
         </Tarjeta>
         <Tarjeta titulo="Estados con más ventas">
-          <Barras items={top.map((e) => ({ nombre: e.estado, valor: e.ventas }))} formato={(x) => reales(x)} color={PALETA[2]} />
+          <Barras items={top.map((e) => ({ nombre: e.estado, valor: e.ventas }))} formato={(x) => reales(x)} color={C.lavanda} />
         </Tarjeta>
       </div>
       <Tarjeta titulo="Por región">
@@ -259,8 +269,8 @@ function Clientes({ v, region, setRegion, abrir }) {
 
 /* ---------- Entregas ---------- */
 
-const COLOR_ENTREGA = { 'A tiempo': PALETA[1], 'Con retraso': PALETA[4], 'Sin entregar': '#E11D48' }
-const COLOR_PAGO = { 'Tarjeta de crédito': PALETA[0], Boleto: PALETA[1], Vale: PALETA[2], 'Tarjeta de débito': PALETA[3] }
+const COLOR_ENTREGA = { 'A tiempo': C.agua, 'Con retraso': C.durazno, 'Sin entregar': C.rosa }
+const COLOR_PAGO = { 'Tarjeta de crédito': C.agua, Boleto: C.lima, Vale: C.lavanda, 'Tarjeta de débito': C.durazno }
 
 function Entregas({ v, abrir }) {
   const lentos = [...v.estados].filter((e) => e.dias != null).sort((a, b) => b.dias - a.dias).slice(0, 7)
@@ -269,7 +279,7 @@ function Entregas({ v, abrir }) {
   return (
     <div className="rejilla">
       <div className="fila kpis-5">
-        {['dias', 'a_tiempo', 'nota', 'notas_bajas', 'cancelados'].map((m, i) => <Kpi key={m} m={m} v={v} abrir={abrir} acento={PALETA[i]} />)}
+        {['dias', 'a_tiempo', 'nota', 'notas_bajas', 'cancelados'].map((m, i) => <Kpi key={m} m={m} v={v} abrir={abrir} i={i} />)}
       </div>
       <div className="fila uno-dos">
         <Tarjeta titulo="Nota según la entrega">
@@ -277,26 +287,26 @@ function Entregas({ v, abrir }) {
             {v.entrega.map((e) => (
               <div key={e.entrega} title={`${entero(e.pedidos)} pedidos`}>
                 <b>{dec(e.nota, 2)}</b>
-                <span className="col-pista"><span style={{ height: `${(e.nota / 5) * 100}%`, background: COLOR_ENTREGA[e.entrega] }} /></span>
+                <span className="col-pista"><span style={{ height: `${(e.nota / 5) * 100}%`, '--color': COLOR_ENTREGA[e.entrega] }} /></span>
                 <small>{e.entrega}</small>
               </div>
             ))}
           </div>
         </Tarjeta>
         <Tarjeta titulo="Entregas a tiempo por mes">
-          <Lineas series={[{ nombre: 'A tiempo', color: PALETA[0], valores: v.mensual.map((x) => x.a_tiempo) }]}
+          <Lineas series={[{ nombre: 'A tiempo', color: C.lavanda, valores: v.mensual.map((x) => x.a_tiempo) }]}
             etiquetas={v.mensual.map((x) => mesCorto(x.mes))} formato={(x) => pct(x)} formatoEje={(x) => pct(x, 0)}
-            min="auto" alto={250} area cadaEtiqueta={v.mensual.length > 12 ? 3 : 2} />
+            min="auto" alto={250} cadaEtiqueta={v.mensual.length > 12 ? 3 : 2} />
         </Tarjeta>
       </div>
       <div className="fila tres">
         <Tarjeta titulo="Estados más lentos">
-          <Barras items={lentos.map((e) => ({ nombre: e.estado, valor: e.dias }))} formato={(x) => `${dec(x, 1)} d`} color={PALETA[2]} />
+          <Barras items={lentos.map((e) => ({ nombre: e.estado, valor: e.dias }))} formato={(x) => `${dec(x, 1)} d`} color={C.durazno} />
         </Tarjeta>
         <Tarjeta titulo="Medio de pago">
           <div className="pago">
             <Dona items={v.pago.map((p) => ({ nombre: p.medio, valor: p.pedidos, color: COLOR_PAGO[p.medio] ?? OTROS }))}
-              total={entero(v.pago.reduce((a, b) => a + b.pedidos, 0))} etiquetaTotal="pedidos" formato={entero} tam={168} />
+              total={entero(v.pago.reduce((a, b) => a + b.pedidos, 0))} etiquetaTotal="Pedidos" formato={entero} tam={176} />
             <Leyenda items={v.pago.map((p) => [p.medio, COLOR_PAGO[p.medio] ?? OTROS])} />
           </div>
         </Tarjeta>
@@ -305,7 +315,7 @@ function Entregas({ v, abrir }) {
             {[...v.notas].reverse().map((n) => (
               <li key={n.nota}>
                 <span>{'★'.repeat(n.nota)}<em>{'★'.repeat(5 - n.nota)}</em></span>
-                <span className="b-pista"><span style={{ width: `${(n.pedidos / maxNotas) * 100}%`, background: n.nota <= 2 ? '#E11D48' : PALETA[0] }} /></span>
+                <span className="b-pista"><span style={{ width: `${(n.pedidos / maxNotas) * 100}%`, '--color': n.nota <= 2 ? C.rosa : n.nota === 3 ? C.durazno : C.agua }} /></span>
                 <b>{pct(n.pedidos / totalNotas, 0)}</b>
               </li>
             ))}

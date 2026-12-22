@@ -126,7 +126,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "4D"
+                  "Value": "7D"
                 }
               }
             },
@@ -135,7 +135,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#4338CA'"
+                      "Value": "'#8CC152'"
                     }
                   }
                 }
@@ -165,7 +165,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "4D"
+                  "Value": "7D"
                 }
               }
             },
@@ -174,7 +174,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2EC4B6'"
+                      "Value": "'#2F9E8F'"
                     }
                   }
                 }

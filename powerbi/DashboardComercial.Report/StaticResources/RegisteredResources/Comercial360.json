@@ -1,43 +1,43 @@
 {
   "name": "Comercial 360",
   "dataColors": [
-    "#4338CA",
-    "#2EC4B6",
-    "#7C3AED",
-    "#38BDF8",
-    "#A5B4CB",
-    "#F59E0B",
-    "#14B8A6",
-    "#C4B5FD",
-    "#64748B",
-    "#FB7185"
+    "#2F9E8F",
+    "#8CC152",
+    "#E07A80",
+    "#7F86E3",
+    "#E9A15F",
+    "#A9DDD4",
+    "#C9CBF6",
+    "#F6C6C8",
+    "#D5DCDC",
+    "#0F3B3A"
   ],
   "background": "#FFFFFF",
-  "foreground": "#1F2240",
-  "tableAccent": "#4338CA",
-  "good": "#14B8A6",
-  "neutral": "#A5B4CB",
-  "bad": "#F43F5E",
+  "foreground": "#10302F",
+  "tableAccent": "#2F9E8F",
+  "good": "#2F9E8F",
+  "neutral": "#D5DCDC",
+  "bad": "#E07A80",
   "textClasses": {
     "callout": {
       "fontSize": 26,
       "fontFace": "Segoe UI Semibold",
-      "color": "#1F2240"
+      "color": "#10302F"
     },
     "title": {
       "fontSize": 12,
       "fontFace": "Segoe UI Semibold",
-      "color": "#1F2240"
+      "color": "#10302F"
     },
     "header": {
       "fontSize": 12,
       "fontFace": "Segoe UI Semibold",
-      "color": "#1F2240"
+      "color": "#10302F"
     },
     "label": {
       "fontSize": 10,
       "fontFace": "Segoe UI",
-      "color": "#6B7194"
+      "color": "#4F6968"
     }
   },
   "visualStyles": {
@@ -47,7 +47,7 @@
           {
             "color": {
               "solid": {
-                "color": "#EEF0F8"
+                "color": "#EAF3F2"
               }
             },
             "transparency": 0
@@ -57,7 +57,7 @@
           {
             "color": {
               "solid": {
-                "color": "#E3E6F3"
+                "color": "#E2F0EF"
               }
             },
             "transparency": 0
@@ -83,10 +83,10 @@
             "show": true,
             "color": {
               "solid": {
-                "color": "#E4E7F2"
+                "color": "#E3ECEB"
               }
             },
-            "radius": 16
+            "radius": 20
           }
         ],
         "dropShadow": [
@@ -94,10 +94,10 @@
             "show": true,
             "color": {
               "solid": {
-                "color": "#4338CA"
+                "color": "#0F3B3A"
               }
             },
-            "transparency": 92,
+            "transparency": 84,
             "position": "Outer",
             "preset": "Custom",
             "shadowSpread": 0,
@@ -119,7 +119,7 @@
             "fontSize": 12,
             "fontColor": {
               "solid": {
-                "color": "#1F2240"
+                "color": "#10302F"
               }
             }
           }

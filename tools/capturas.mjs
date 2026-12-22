@@ -5,11 +5,11 @@ import { mkdirSync } from 'node:fs'
 const BASE = process.env.URL || 'http://localhost:5186/'
 const OUT = process.argv[2] || 'capturas'
 mkdirSync(OUT, { recursive: true })
-const ir = (n) => async (p) => { await p.locator('.lateral button', { hasText: n }).click(); await p.waitForTimeout(500) }
+const ir = (n) => async (p) => { await p.locator('.lateral .nav', { hasText: n }).click(); await p.waitForTimeout(500) }
 const vistas = [
   ['resumen', null],
   ['grupo', async (p) => { await p.locator('.lista li.clic').first().click(); await p.waitForTimeout(500) }],
-  ['kpi', async (p) => { await p.locator('.heroe').first().click(); await p.waitForTimeout(600) }],
+  ['kpi', async (p) => { await p.locator('.kpi').first().click(); await p.waitForTimeout(600) }],
   ['clientes', ir('Clientes')],
   ['entregas', ir('Entregas')],
   ['nordeste-2018', async (p) => { await ir('Entregas')(p); await p.locator('.pildoras button', { hasText: '2018' }).click(); await p.selectOption('select', 'Nordeste'); await p.waitForTimeout(500) }],

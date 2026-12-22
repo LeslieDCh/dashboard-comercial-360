@@ -25,18 +25,18 @@ const capa = () => p.evaluate(() => {
   const st = document.createElement('style'); st.id = 'demo-css'
   st.textContent = `
   #demo-cursor{position:fixed;z-index:99999;width:22px;height:22px;border-radius:50%;pointer-events:none;
-    background:rgba(27,30,60,.85);border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.35);transform:translate(-50%,-50%);transition:width .15s,height .15s}
-  #demo-cursor.click{width:34px;height:34px;background:rgba(46,196,182,.85)}
+    background:rgba(15,59,58,.85);border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.35);transform:translate(-50%,-50%);transition:width .15s,height .15s}
+  #demo-cursor.click{width:34px;height:34px;background:rgba(140,193,82,.9)}
   #demo-cap{position:fixed;z-index:99998;left:50%;bottom:30px;transform:translate(-50%,20px);opacity:0;transition:all .45s cubic-bezier(.2,.8,.2,1);
-    background:#1B1E3C;color:#fff;padding:15px 26px;border-radius:999px;font:600 20px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.01em;
+    background:#0F3B3A;color:#fff;padding:15px 26px;border-radius:999px;font:600 20px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.01em;
     box-shadow:0 20px 40px -12px rgba(0,0,0,.45);white-space:nowrap;display:flex;gap:12px;align-items:center;pointer-events:none}
   #demo-cap.on{opacity:1;transform:translate(-50%,0)}
-  #demo-cap i{width:12px;height:12px;border-radius:50%;background:#2EC4B6;flex:none}
+  #demo-cap i{width:12px;height:12px;border-radius:50%;background:#DDF1BD;flex:none}
   #demo-title{position:fixed;inset:0;z-index:100000;display:grid;place-content:center;text-align:center;gap:18px;
-    background:radial-gradient(120% 90% at 85% 100%,#0D9488 0%,#3730A3 45%,#1E1B4B 100%);opacity:0;transition:opacity .6s;pointer-events:none;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+    background:radial-gradient(120% 90% at 85% 100%,#2F9E8F 0%,#0F3B3A 50%,#0A2827 100%);opacity:0;transition:opacity .6s;pointer-events:none;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
   #demo-title.on{opacity:1}
   #demo-title h1{font-size:66px;font-weight:800;letter-spacing:-.04em;margin:0;color:#fff}
-  #demo-title h1 span{color:#5EEAD4}
+  #demo-title h1 span{color:#DDF1BD}
   #demo-title p{font-size:25px;font-weight:500;color:rgba(255,255,255,.8);margin:0}
   #demo-title .tag{justify-self:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;font-weight:600;padding:10px 22px;border-radius:999px;font-size:17px}`
   document.head.appendChild(st)
@@ -63,19 +63,19 @@ const mover = async (x, y, ms = 700) => { await p.mouse.move(x, y, { steps: Math
 const centro = async (loc) => { const bb = await loc.boundingBox(); return { x: bb.x + bb.width / 2, y: bb.y + bb.height / 2 } }
 const clic = async (loc, ms = 650) => { await loc.scrollIntoViewIfNeeded(); const q = await centro(loc); await mover(q.x, q.y, ms); await espera(150); await p.mouse.down(); await espera(90); await p.mouse.up(); await espera(250) }
 const scroll = async (dy, pasos = 30) => { for (let i = 0; i < pasos; i++) { await p.mouse.wheel(0, dy / pasos); await espera(22) } }
-const pagina = (n) => clic(p.locator('.lateral button', { hasText: n }), 600)
+const pagina = (n) => clic(p.locator('.lateral .nav', { hasText: n }), 600)
 const recorrerLinea = async (sel, desde, hasta, y) => {
   const bb = await p.locator(sel).first().boundingBox()
   for (let k = 0; k <= 12; k++) { await mover(bb.x + bb.width * (desde + ((hasta - desde) * k) / 12), bb.y + y, 160) }
 }
 
 async function powerbi(img, cap, ms) {
-  await p.setContent(`<html><body style="margin:0;background:#E3E6F3;display:grid;place-items:center;height:100vh">
-    <img src="${img}" style="max-width:96vw;max-height:94vh;border-radius:14px;box-shadow:0 30px 60px -30px rgba(55,48,163,.5)"></body></html>`)
+  await p.setContent(`<html><body style="margin:0;background:#EAF3F2;display:grid;place-items:center;height:100vh">
+    <img src="${img}" style="max-width:96vw;max-height:94vh;border-radius:14px;box-shadow:0 30px 60px -30px rgba(15,59,58,.4)"></body></html>`)
   await capa(); await texto(cap); await espera(ms)
 }
 
-await p.goto(WEB); await p.waitForSelector('.heroe'); await capa()
+await p.goto(WEB); await p.waitForSelector('.kpi'); await capa()
 
 if (SOLO_GIF) {
   await espera(600)
@@ -95,7 +95,7 @@ if (SOLO_GIF) {
   await powerbi(png('powerbi-3.png'), 'Entregas y satisfacción: la nota cae cuando el pedido llega tarde', 3200)
 
   // 3. Web: resumen
-  await p.goto(WEB); await p.waitForSelector('.heroe'); await capa()
+  await p.goto(WEB); await p.waitForSelector('.kpi'); await capa()
   await texto('La misma lectura en una web: R$ 13.4 M en ventas y +138% en 2018')
   await mover(260, 180, 800); await espera(1400)
   await recorrerLinea('.tarjeta .grafico', 0.08, 0.9, 140)
@@ -112,7 +112,7 @@ if (SOLO_GIF) {
 
   // 5. Detalle con DAX
   await texto('Cada indicador muestra su definición, el desglose y la medida DAX')
-  await clic(p.locator('.heroe').first()); await espera(3600)
+  await clic(p.locator('.kpi').first()); await espera(3600)
   await p.keyboard.press('Escape'); await espera(500)
   await clic(p.locator('.pildoras button', { hasText: 'Todo' }), 500)
   await p.selectOption('.selector select', 'todas'); await espera(700)
