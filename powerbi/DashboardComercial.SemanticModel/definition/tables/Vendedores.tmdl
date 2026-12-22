@@ -1,0 +1,47 @@
+table Vendedores
+	lineageTag: 1ee23053-b937-5a81-b1a0-27ab82cf0cc7
+
+	column vendedor_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 217685a5-84ed-5cc0-b3b0-6503ff5dbf61
+		summarizeBy: none
+		sourceColumn: vendedor_id
+
+	column 'Ciudad del vendedor'
+		dataType: string
+		lineageTag: a017759a-9ea9-5c30-8813-4d3822c28afa
+		summarizeBy: none
+		sourceColumn: Ciudad del vendedor
+
+	column 'UF del vendedor'
+		dataType: string
+		lineageTag: 2f321d4a-29b5-5c3a-8665-6789f9dbf80e
+		summarizeBy: none
+		sourceColumn: UF del vendedor
+
+	column 'Estado del vendedor'
+		dataType: string
+		lineageTag: ec72d7eb-74e6-5b80-9a5c-7edf67db2b74
+		summarizeBy: none
+		sourceColumn: Estado del vendedor
+
+	column 'Región del vendedor'
+		dataType: string
+		lineageTag: 04bb33c0-0dc4-5580-adfe-f8349f348deb
+		summarizeBy: none
+		sourceColumn: Región del vendedor
+
+	partition Vendedores = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "vendedores.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"vendedor_id", Int64.Type}, {"ciudad", type text}, {"uf", type text}, {"estado", type text}, {"region", type text}}, "en-US"),
+				    Nombres = Table.RenameColumns(Tipos, {{"ciudad", "Ciudad del vendedor"}, {"uf", "UF del vendedor"}, {"estado", "Estado del vendedor"}, {"region", "Región del vendedor"}})
+				in
+				    Nombres
+
+	annotation PBI_ResultType = Table

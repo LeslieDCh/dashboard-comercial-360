@@ -1,0 +1,49 @@
+table Productos
+	lineageTag: 84a422ce-cd05-5485-bfed-d79c3b943bd8
+
+	column producto_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 664d0308-ea7a-5be5-baaa-f089e1d4d344
+		summarizeBy: none
+		sourceColumn: producto_id
+
+	column 'Categoría'
+		dataType: string
+		lineageTag: c327ffc5-e34d-5ba0-89fb-cb7ccc035302
+		summarizeBy: none
+		sourceColumn: Categoría
+
+	column Grupo
+		dataType: string
+		lineageTag: bc4bd0d6-ccd9-5d78-9e1d-0ac2536aeb5e
+		summarizeBy: none
+		sourceColumn: Grupo
+
+	column 'Peso (g)'
+		dataType: int64
+		formatString: 0
+		lineageTag: d102e003-455e-56a7-a162-aeb4d9eed0c4
+		summarizeBy: none
+		sourceColumn: Peso (g)
+
+	column Fotos
+		dataType: int64
+		formatString: 0
+		lineageTag: 63f49c18-5cc4-5ae5-9521-afa7dc9d8e67
+		summarizeBy: none
+		sourceColumn: Fotos
+
+	partition Productos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "productos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"producto_id", Int64.Type}, {"categoria", type text}, {"grupo", type text}, {"peso_g", Int64.Type}, {"fotos", Int64.Type}}, "en-US"),
+				    Nombres = Table.RenameColumns(Tipos, {{"categoria", "Categoría"}, {"grupo", "Grupo"}, {"peso_g", "Peso (g)"}, {"fotos", "Fotos"}})
+				in
+				    Nombres
+
+	annotation PBI_ResultType = Table

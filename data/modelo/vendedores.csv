@@ -1,0 +1,3030 @@
+vendedor_id,ciudad,uf,estado,region
+1,Santo Andre,SP,São Paulo,Sudeste
+2,Cariacica,ES,Espírito Santo,Sudeste
+3,Franca,SP,São Paulo,Sudeste
+4,Goiania,GO,Goiás,Centro-Oeste
+5,Ibitinga,SP,São Paulo,Sudeste
+6,Guarulhos,SP,São Paulo,Sudeste
+7,Sao Paulo,SP,São Paulo,Sudeste
+8,Belo Horizonte,MG,Minas Gerais,Sudeste
+9,Sao Paulo,SP,São Paulo,Sudeste
+10,Maringa,PR,Paraná,Sur
+11,Sao Paulo,SP,São Paulo,Sudeste
+12,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+13,Curitiba,PR,Paraná,Sur
+14,Curitiba,PR,Paraná,Sur
+15,Timoteo,MG,Minas Gerais,Sudeste
+16,Maringa,PR,Paraná,Sur
+17,Ibitinga,SP,São Paulo,Sudeste
+18,Uruacu,GO,Goiás,Centro-Oeste
+19,Catanduva,SP,São Paulo,Sudeste
+20,Francisco Beltrao,PR,Paraná,Sur
+21,Mogi Das Cruzes,SP,São Paulo,Sudeste
+22,Ribeirao Preto / Sao Paulo,SP,São Paulo,Sudeste
+23,Londrina,PR,Paraná,Sur
+24,Curitiba,PR,Paraná,Sur
+25,Sao Paulo,SP,São Paulo,Sudeste
+26,Sao Paulo,SP,São Paulo,Sudeste
+27,Ribeirao Das Neves,MG,Minas Gerais,Sudeste
+28,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+29,Ibitinga,SP,São Paulo,Sudeste
+30,Americana,SP,São Paulo,Sudeste
+31,Natal,RN,Río Grande del Norte,Nordeste
+32,Contagem,MG,Minas Gerais,Sudeste
+33,Santo Andre,SP,São Paulo,Sudeste
+34,Curitiba,PR,Paraná,Sur
+35,Botucatu,SP,São Paulo,Sudeste
+36,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+37,Blumenau,SC,Santa Catarina,Sur
+38,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+39,Ribeirao Pires,SP,São Paulo,Sudeste
+40,Sao Paulo,SP,São Paulo,Sudeste
+41,Maua,SP,São Paulo,Sudeste
+42,Uberlandia,MG,Minas Gerais,Sudeste
+43,Sao Bento Do Sul,SC,Santa Catarina,Sur
+44,Sorocaba,SP,São Paulo,Sudeste
+45,Bombinhas,SC,Santa Catarina,Sur
+46,Maua,SP,São Paulo,Sudeste
+47,Osasco,SP,São Paulo,Sudeste
+48,Ivoti,RS,Río Grande del Sur,Sur
+49,Franca,SP,São Paulo,Sudeste
+50,Cosmopolis,SP,São Paulo,Sudeste
+51,Santo Antonio De Padua,RJ,Río de Janeiro,Sudeste
+52,Sao Paulo,SP,São Paulo,Sudeste
+53,Lajeado,RS,Río Grande del Sur,Sur
+54,Sao Paulo,SP,São Paulo,Sudeste
+55,Belo Horizonte,MG,Minas Gerais,Sudeste
+56,Rodeio,SC,Santa Catarina,Sur
+57,Itajobi,SP,São Paulo,Sudeste
+58,Queimados,RJ,Río de Janeiro,Sudeste
+59,Sao Paulo,SP,São Paulo,Sudeste
+60,Criciuma,SC,Santa Catarina,Sur
+61,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+62,Santo Andre,SP,São Paulo,Sudeste
+63,Sao Paulo,SP,São Paulo,Sudeste
+64,Goiania,GO,Goiás,Centro-Oeste
+65,Sao Paulo,SP,São Paulo,Sudeste
+66,Barueri,SP,São Paulo,Sudeste
+67,Alfenas,MG,Minas Gerais,Sudeste
+68,Sao Paulo - Sp,SP,São Paulo,Sudeste
+69,Belo Horizonte,MG,Minas Gerais,Sudeste
+70,Mogi Das Cruzes,SP,São Paulo,Sudeste
+71,Santo Angelo,RS,Río Grande del Sur,Sur
+72,Sao Paulo,SP,São Paulo,Sudeste
+73,Lajeado,RS,Río Grande del Sur,Sur
+74,Paincandu,PR,Paraná,Sur
+75,Sao Paulo - Sp,SP,São Paulo,Sudeste
+76,Foz Do Iguacu,PR,Paraná,Sur
+77,Londrina,PR,Paraná,Sur
+78,Sao Paulo,SP,São Paulo,Sudeste
+79,Sao Luis,MA,Maranhão,Nordeste
+80,Belo Horizonte,MG,Minas Gerais,Sudeste
+81,Maringa,PR,Paraná,Sur
+82,Porto Alegre,RS,Río Grande del Sur,Sur
+83,Joao Pessoa,PB,Paraíba,Nordeste
+84,Sao Paulo,SP,São Paulo,Sudeste
+85,Guarulhos,SP,São Paulo,Sudeste
+86,Sao Paulo,SP,São Paulo,Sudeste
+87,Saquarema,RJ,Río de Janeiro,Sudeste
+88,Ribeirao Preto,SP,São Paulo,Sudeste
+89,Sorocaba,SP,São Paulo,Sudeste
+90,Belo Horizonte,MG,Minas Gerais,Sudeste
+91,Sao Paulo,SP,São Paulo,Sudeste
+92,Sao Paulo,SP,São Paulo,Sudeste
+93,Sao Paulo,SP,São Paulo,Sudeste
+94,Sao Paulo,SP,São Paulo,Sudeste
+95,Ibitinga,SP,São Paulo,Sudeste
+96,Sao Paulo,SP,São Paulo,Sudeste
+97,Belo Horizonte,MG,Minas Gerais,Sudeste
+98,Osasco,SP,São Paulo,Sudeste
+99,Osasco,SP,São Paulo,Sudeste
+100,Sao Paulo,SP,São Paulo,Sudeste
+101,Vespasiano,MG,Minas Gerais,Sudeste
+102,Botucatu,SP,São Paulo,Sudeste
+103,Taubate,SP,São Paulo,Sudeste
+104,Ribeirao Pires,SP,São Paulo,Sudeste
+105,Barueri,SP,São Paulo,Sudeste
+106,Ferraz De Vasconcelos,SP,São Paulo,Sudeste
+107,Cananeia,SP,São Paulo,Sudeste
+108,Itapevi,SP,São Paulo,Sudeste
+109,Uba,MG,Minas Gerais,Sudeste
+110,Cascavel,PR,Paraná,Sur
+111,Belo Horizonte,MG,Minas Gerais,Sudeste
+112,Marilia,SP,São Paulo,Sudeste
+113,Santos,SP,São Paulo,Sudeste
+114,Canoas,RS,Río Grande del Sur,Sur
+115,Sao Paulo,SP,São Paulo,Sudeste
+116,Osasco,SP,São Paulo,Sudeste
+117,Ribeirao Preto,SP,São Paulo,Sudeste
+118,Taboao Da Serra,SP,São Paulo,Sudeste
+119,Sao Paulo,SP,São Paulo,Sudeste
+120,Sao Paulo,SP,São Paulo,Sudeste
+121,Sao Paulo,SP,São Paulo,Sudeste
+122,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+123,Contagem,MG,Minas Gerais,Sudeste
+124,Sao Paulo,SP,São Paulo,Sudeste
+125,Jundiai,SP,São Paulo,Sudeste
+126,Alfenas,MG,Minas Gerais,Sudeste
+127,Sao Paulo,SP,São Paulo,Sudeste
+128,Sao Paulo,SP,São Paulo,Sudeste
+129,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+130,Louveira,SP,São Paulo,Sudeste
+131,Curitiba,PR,Paraná,Sur
+132,Sorocaba,SP,São Paulo,Sudeste
+133,Sao Paulo,SP,São Paulo,Sudeste
+134,Santos,SP,São Paulo,Sudeste
+135,Uberlandia,MG,Minas Gerais,Sudeste
+136,Sao Paulo,SP,São Paulo,Sudeste
+137,Guarulhos,SP,São Paulo,Sudeste
+138,Sp,SP,São Paulo,Sudeste
+139,Sao Roque,SP,São Paulo,Sudeste
+140,Teixeira Soares,PR,Paraná,Sur
+141,Jaragua Do Sul,SC,Santa Catarina,Sur
+142,Aruja,SP,São Paulo,Sudeste
+143,Belo Horizonte,MG,Minas Gerais,Sudeste
+144,Canoas,RS,Río Grande del Sur,Sur
+145,Maringa,PR,Paraná,Sur
+146,Itajai,SP,São Paulo,Sudeste
+147,Sao Paulo,SP,São Paulo,Sudeste
+148,Sao Roque,SP,São Paulo,Sudeste
+149,Sao Paulo,SP,São Paulo,Sudeste
+150,Sao Paulo,SP,São Paulo,Sudeste
+151,Sao Paulo,SP,São Paulo,Sudeste
+152,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+153,Valinhos,SP,São Paulo,Sudeste
+154,Ponta Grossa,PR,Paraná,Sur
+155,Tres Coracoes,MG,Minas Gerais,Sudeste
+156,Curitiba,PR,Paraná,Sur
+157,Tres Coracoes,MG,Minas Gerais,Sudeste
+158,Sao Paulo,SP,São Paulo,Sudeste
+159,Ribeirao Preto,SP,São Paulo,Sudeste
+160,Porto Alegre,RS,Río Grande del Sur,Sur
+161,Uberlandia,MG,Minas Gerais,Sudeste
+162,Goiania,GO,Goiás,Centro-Oeste
+163,Santos,SP,São Paulo,Sudeste
+164,Guarulhos,SP,São Paulo,Sudeste
+165,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+166,Betim,MG,Minas Gerais,Sudeste
+167,Porto Ferreira,SP,São Paulo,Sudeste
+168,Francisco Morato,SP,São Paulo,Sudeste
+169,Sao Paulo,SP,São Paulo,Sudeste
+170,Itajai,SC,Santa Catarina,Sur
+171,Sete Lagoas,MG,Minas Gerais,Sudeste
+172,Santo Andre,SP,São Paulo,Sudeste
+173,Contagem,MG,Minas Gerais,Sudeste
+174,Goiania,GO,Goiás,Centro-Oeste
+175,Americana,SP,São Paulo,Sudeste
+176,Santana De Parnaiba,SP,São Paulo,Sudeste
+177,Curitiba,PR,Paraná,Sur
+178,Franca,SP,São Paulo,Sudeste
+179,Ibitinga,SP,São Paulo,Sudeste
+180,Pedrinhas Paulista,SP,São Paulo,Sudeste
+181,Lencois Paulista,SP,São Paulo,Sudeste
+182,Florianopolis,SC,Santa Catarina,Sur
+183,Ourinhos,SP,São Paulo,Sudeste
+184,Caxias Do Sul,RS,Río Grande del Sur,Sur
+185,Presidente Prudente,SP,São Paulo,Sudeste
+186,Batatais,SP,São Paulo,Sudeste
+187,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+188,Rio Claro,SP,São Paulo,Sudeste
+189,Rio Claro,SP,São Paulo,Sudeste
+190,Sao Paulo,SP,São Paulo,Sudeste
+191,Campinas,SP,São Paulo,Sudeste
+192,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+193,Santa Rita Do Sapucai,MG,Minas Gerais,Sudeste
+194,Pederneiras,SP,São Paulo,Sudeste
+195,Sao Paulo,SP,São Paulo,Sudeste
+196,Campinas,SP,São Paulo,Sudeste
+197,Uba,MG,Minas Gerais,Sudeste
+198,Aparecida,SP,São Paulo,Sudeste
+199,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+200,Catanduva,SP,São Paulo,Sudeste
+201,Sao Joao De Meriti,RJ,Río de Janeiro,Sudeste
+202,Sao Miguel D'Oeste,SC,Santa Catarina,Sur
+203,Sao Paulo,SP,São Paulo,Sudeste
+204,Pedreira,SP,São Paulo,Sudeste
+205,Ribeirao Preto,SP,São Paulo,Sudeste
+206,Ribeirao Preto,SP,São Paulo,Sudeste
+207,Sao Paulo,SP,São Paulo,Sudeste
+208,Sao Paulo,SP,São Paulo,Sudeste
+209,Angra Dos Reis,RJ,Río de Janeiro,Sudeste
+210,Laranjeiras Do Sul,SP,São Paulo,Sudeste
+211,Maringa,PR,Paraná,Sur
+212,Atibaia,SP,São Paulo,Sudeste
+213,Sao Paulo,SP,São Paulo,Sudeste
+214,Montenegro,RS,Río Grande del Sur,Sur
+215,Praia Grande,SP,São Paulo,Sudeste
+216,Bento Goncalves,RS,Río Grande del Sur,Sur
+217,Sao Paulo,SP,São Paulo,Sudeste
+218,Assis,SP,São Paulo,Sudeste
+219,Sao Paulo,SP,São Paulo,Sudeste
+220,Sao Paulo,SP,São Paulo,Sudeste
+221,Valinhos,SP,São Paulo,Sudeste
+222,Caxias Do Sul,RS,Río Grande del Sur,Sur
+223,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+224,Sao Paulo,SP,São Paulo,Sudeste
+225,Sao Paulo,SP,São Paulo,Sudeste
+226,Sao Paulo,SP,São Paulo,Sudeste
+227,Ponta Grossa,PR,Paraná,Sur
+228,Osasco,SP,São Paulo,Sudeste
+229,Goiania,GO,Goiás,Centro-Oeste
+230,Santa Barbara D'Oeste,SP,São Paulo,Sudeste
+231,Santos,SP,São Paulo,Sudeste
+232,Sao Paulo,SP,São Paulo,Sudeste
+233,Pitanga,PR,Paraná,Sur
+234,Sao Paulo,SP,São Paulo,Sudeste
+235,Lauro De Freitas,BA,Bahía,Nordeste
+236,Nova Friburgo,RJ,Río de Janeiro,Sudeste
+237,Sao Paulo,SP,São Paulo,Sudeste
+238,Santo Andre,SP,São Paulo,Sudeste
+239,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+240,Ipe,RS,Río Grande del Sur,Sur
+241,Garuva,SC,Santa Catarina,Sur
+242,Ibitinga,SP,São Paulo,Sudeste
+243,Monte Siao,MG,Minas Gerais,Sudeste
+244,Sao Paulo,SP,São Paulo,Sudeste
+245,Maringa,PR,Paraná,Sur
+246,Muqui,ES,Espírito Santo,Sudeste
+247,Sao Paulo,SP,São Paulo,Sudeste
+248,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+249,Bauru,SP,São Paulo,Sudeste
+250,Ouro Preto,MG,Minas Gerais,Sudeste
+251,Conselheiro Lafaiete,MG,Minas Gerais,Sudeste
+252,Sao Paulo,SP,São Paulo,Sudeste
+253,Garca,SP,São Paulo,Sudeste
+254,Atibaia,SP,São Paulo,Sudeste
+255,Colombo,PR,Paraná,Sur
+256,Guaira,PR,Paraná,Sur
+257,Ribeirao Preto,SP,São Paulo,Sudeste
+258,Maringa,PR,Paraná,Sur
+259,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+260,Imbituba,SC,Santa Catarina,Sur
+261,Franca,SP,São Paulo,Sudeste
+262,Sao Paulo,SP,São Paulo,Sudeste
+263,Sp,SP,São Paulo,Sudeste
+264,Minas Gerais,MG,Minas Gerais,Sudeste
+265,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+266,Bariri,SP,São Paulo,Sudeste
+267,Sao Vicente,SP,São Paulo,Sudeste
+268,Santana De Parnaiba,SP,São Paulo,Sudeste
+269,Guarulhos,SP,São Paulo,Sudeste
+270,Taboao Da Serra,SP,São Paulo,Sudeste
+271,Anapolis,GO,Goiás,Centro-Oeste
+272,Belo Horizonte,MG,Minas Gerais,Sudeste
+273,Ribeirao Pires,SP,São Paulo,Sudeste
+274,Mogi Guacu,SP,São Paulo,Sudeste
+275,Guarulhos,SP,São Paulo,Sudeste
+276,Betim,MG,Minas Gerais,Sudeste
+277,Riberao Preto,SP,São Paulo,Sudeste
+278,Sao Paulo,SP,São Paulo,Sudeste
+279,Sao Paulo,SP,São Paulo,Sudeste
+280,Sao Paulo,SP,São Paulo,Sudeste
+281,Ibitinga,SP,São Paulo,Sudeste
+282,Belo Horizonte,MG,Minas Gerais,Sudeste
+283,Maua,SP,São Paulo,Sudeste
+284,Joinville,SC,Santa Catarina,Sur
+285,Rio Negrinho,SC,Santa Catarina,Sur
+286,Sao Paulo,SP,São Paulo,Sudeste
+287,Sao Paulo,SP,São Paulo,Sudeste
+288,Varzea Paulista,SP,São Paulo,Sudeste
+289,Ibitinga,SP,São Paulo,Sudeste
+290,Brasilia,DF,Distrito Federal,Centro-Oeste
+291,Marilia,SP,São Paulo,Sudeste
+292,Valinhos,SP,São Paulo,Sudeste
+293,Guarulhos,SP,São Paulo,Sudeste
+294,Sao Paulo,SP,São Paulo,Sudeste
+295,Assis,SP,São Paulo,Sudeste
+296,Ouro Fino,MG,Minas Gerais,Sudeste
+297,Jacutinga,MG,Minas Gerais,Sudeste
+298,Pradopolis,SP,São Paulo,Sudeste
+299,Itaipulandia,PR,Paraná,Sur
+300,Gaspar,SC,Santa Catarina,Sur
+301,Americana,SP,São Paulo,Sudeste
+302,Joinville,SC,Santa Catarina,Sur
+303,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+304,Araquari,SC,Santa Catarina,Sur
+305,Sao Paulo,SP,São Paulo,Sudeste
+306,Sao Paulo,SP,São Paulo,Sudeste
+307,Sao Paulo,SP,São Paulo,Sudeste
+308,Bocaiuva Do Sul,PR,Paraná,Sur
+309,Maringa,PR,Paraná,Sur
+310,Piracicaba,SP,São Paulo,Sudeste
+311,Sao Ludgero,SC,Santa Catarina,Sur
+312,Maringa,PR,Paraná,Sur
+313,Rio Do Sul,SC,Santa Catarina,Sur
+314,Sao Paulo,SP,São Paulo,Sudeste
+315,Sao Paulo,SP,São Paulo,Sudeste
+316,Sao Paulo,SP,São Paulo,Sudeste
+317,Penapolis,SP,São Paulo,Sudeste
+318,Sao Paulo,SP,São Paulo,Sudeste
+319,Sao Paulo,SP,São Paulo,Sudeste
+320,Joinville,SC,Santa Catarina,Sur
+321,Sao Paulo,SP,São Paulo,Sudeste
+322,Limeira,SP,São Paulo,Sudeste
+323,Sao Carlos,SP,São Paulo,Sudeste
+324,Santos,SP,São Paulo,Sudeste
+325,Sarandi,PR,Paraná,Sur
+326,Belo Horizonte,MG,Minas Gerais,Sudeste
+327,Sao Paulo,SP,São Paulo,Sudeste
+328,Cataguases,MG,Minas Gerais,Sudeste
+329,Santana De Parnaiba,SP,São Paulo,Sudeste
+330,Nova Iguacu,RJ,Río de Janeiro,Sudeste
+331,Curitiba,PR,Paraná,Sur
+332,Sp / Sp,SP,São Paulo,Sudeste
+333,Fazenda Rio Grande,PR,Paraná,Sur
+334,Lambari,MG,Minas Gerais,Sudeste
+335,Sao Paulo,SP,São Paulo,Sudeste
+336,Jaguaruna,SC,Santa Catarina,Sur
+337,Joinville,SC,Santa Catarina,Sur
+338,Recife,PE,Pernambuco,Nordeste
+339,Barrinha,SP,São Paulo,Sudeste
+340,Indaial,SC,Santa Catarina,Sur
+341,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+342,Vicosa,MG,Minas Gerais,Sudeste
+343,Sao Paulo,SP,São Paulo,Sudeste
+344,Sao Paulo,SP,São Paulo,Sudeste
+345,Arapongas,PR,Paraná,Sur
+346,Belo Horizonte,MG,Minas Gerais,Sudeste
+347,Uba,MG,Minas Gerais,Sudeste
+348,Sao Paulo,SP,São Paulo,Sudeste
+349,Ibitinga,SP,São Paulo,Sudeste
+350,Birigui,SP,São Paulo,Sudeste
+351,Sao Paulo,SP,São Paulo,Sudeste
+352,Sp,SP,São Paulo,Sudeste
+353,Ibitinga,SP,São Paulo,Sudeste
+354,Jaguariuna,SP,São Paulo,Sudeste
+355,Campinas,SP,São Paulo,Sudeste
+356,Catanduva,SP,São Paulo,Sudeste
+357,Sao Paulo,SP,São Paulo,Sudeste
+358,Sao Paulo,SP,São Paulo,Sudeste
+359,Itatiba,SP,São Paulo,Sudeste
+360,Jaciara,MT,Mato Grosso,Centro-Oeste
+361,Sao Paulo,SP,São Paulo,Sudeste
+362,Sao Paulo,SP,São Paulo,Sudeste
+363,Sao Paulo,SP,São Paulo,Sudeste
+364,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+365,Sao Paulo,SP,São Paulo,Sudeste
+366,Venancio Aires,RS,Río Grande del Sur,Sur
+367,Curitiba,PR,Paraná,Sur
+368,Tupa,SP,São Paulo,Sudeste
+369,Sao Paulo,SP,São Paulo,Sudeste
+370,Maua,SP,São Paulo,Sudeste
+371,Limeira,SP,São Paulo,Sudeste
+372,Paraiba Do Sul,RJ,Río de Janeiro,Sudeste
+373,Santa Cecilia,SC,Santa Catarina,Sur
+374,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+375,Guaira,SP,São Paulo,Sudeste
+376,Borda Da Mata,MG,Minas Gerais,Sudeste
+377,Curitiba,PR,Paraná,Sur
+378,Porto Ferreira,SP,São Paulo,Sudeste
+379,Guarapuava,PR,Paraná,Sur
+380,Curitiba,PR,Paraná,Sur
+381,Sao Carlos,SP,São Paulo,Sudeste
+382,Laguna,SP,São Paulo,Sudeste
+383,Itu,SP,São Paulo,Sudeste
+384,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+385,Andira-Pr,PR,Paraná,Sur
+386,Santa Rita Do Sapucai,MG,Minas Gerais,Sudeste
+387,Sao Paulo,SP,São Paulo,Sudeste
+388,Santa Barbara D'Oeste,SP,São Paulo,Sudeste
+389,Colombo,PR,Paraná,Sur
+390,Sao Paulo,SP,São Paulo,Sudeste
+391,Salto,SP,São Paulo,Sudeste
+392,Sete Lagoas,MG,Minas Gerais,Sudeste
+393,Sp,SP,São Paulo,Sudeste
+394,Osasco,SP,São Paulo,Sudeste
+395,Ribeirao Preto,SP,São Paulo,Sudeste
+396,Sao Paulo,SP,São Paulo,Sudeste
+397,Registro,SP,São Paulo,Sudeste
+398,Fortaleza,CE,Ceará,Nordeste
+399,Itaquaquecetuba,SP,São Paulo,Sudeste
+400,Uberlandia,MG,Minas Gerais,Sudeste
+401,Sao Paulo,SP,São Paulo,Sudeste
+402,Curitiba,PR,Paraná,Sur
+403,Bandeirantes,PR,Paraná,Sur
+404,Belo Horizonte,MG,Minas Gerais,Sudeste
+405,Belo Horizonte,MG,Minas Gerais,Sudeste
+406,Maringa,PR,Paraná,Sur
+407,Sao Paulo,SP,São Paulo,Sudeste
+408,Cafelandia,SP,São Paulo,Sudeste
+409,Porto Ferreira,SP,São Paulo,Sudeste
+410,Caxias Do Sul,RS,Río Grande del Sur,Sur
+411,Mogi Mirim,SP,São Paulo,Sudeste
+412,Dois Corregos,SP,São Paulo,Sudeste
+413,Sao Pedro,SP,São Paulo,Sudeste
+414,Votorantim,SP,São Paulo,Sudeste
+415,Sao Paulo,SP,São Paulo,Sudeste
+416,Capivari,SP,São Paulo,Sudeste
+417,Itau De Minas,MG,Minas Gerais,Sudeste
+418,Niteroi,RJ,Río de Janeiro,Sudeste
+419,Jundiai,SP,São Paulo,Sudeste
+420,Mogi Das Cruzes,SP,São Paulo,Sudeste
+421,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+422,Brasilia,DF,Distrito Federal,Centro-Oeste
+423,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+424,Robeirao Preto,SP,São Paulo,Sudeste
+425,Serra Redonda,PB,Paraíba,Nordeste
+426,Osasco,SP,São Paulo,Sudeste
+427,Jundiai,SP,São Paulo,Sudeste
+428,Campinas,SP,São Paulo,Sudeste
+429,Curitiba,PR,Paraná,Sur
+430,Sao Paulo,SP,São Paulo,Sudeste
+431,Apucarana,PR,Paraná,Sur
+432,Cianorte,PR,Paraná,Sur
+433,Poa,SP,São Paulo,Sudeste
+434,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+435,Itauna,MG,Minas Gerais,Sudeste
+436,Cotia,SP,São Paulo,Sudeste
+437,Igaracu Do Tiete,SP,São Paulo,Sudeste
+438,Praia Grande,SP,São Paulo,Sudeste
+439,Sao Paulo,SP,São Paulo,Sudeste
+440,Brusque,SC,Santa Catarina,Sur
+441,Sao Paulo,SP,São Paulo,Sudeste
+442,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+443,Jaci,SP,São Paulo,Sudeste
+444,Sao Paulo,SP,São Paulo,Sudeste
+445,Guarulhos,SP,São Paulo,Sudeste
+446,Catanduva,SP,São Paulo,Sudeste
+447,Curitiba,PR,Paraná,Sur
+448,Santa Barbara D´Oeste,SP,São Paulo,Sudeste
+449,Pedregulho,SP,São Paulo,Sudeste
+450,Curitiba,PR,Paraná,Sur
+451,Apucarana,PR,Paraná,Sur
+452,Franca,SP,São Paulo,Sudeste
+453,Ibitinga,SP,São Paulo,Sudeste
+454,Sao Paulo,SP,São Paulo,Sudeste
+455,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+456,Sao Paulo,SP,São Paulo,Sudeste
+457,Maua,SP,São Paulo,Sudeste
+458,Sao Paulo,SP,São Paulo,Sudeste
+459,Carapicuiba,SP,São Paulo,Sudeste
+460,Praia Grande,SP,São Paulo,Sudeste
+461,Sao Paulo,SP,São Paulo,Sudeste
+462,Sao Paulo,SP,São Paulo,Sudeste
+463,Sao Paulo,SP,São Paulo,Sudeste
+464,Belo Horizonte,MG,Minas Gerais,Sudeste
+465,Campinas,SP,São Paulo,Sudeste
+466,Sao Paulo,SP,São Paulo,Sudeste
+467,Belo Horizonte,MG,Minas Gerais,Sudeste
+468,Sao Paulo,SP,São Paulo,Sudeste
+469,Caxias Do Sul,RS,Río Grande del Sur,Sur
+470,Belo Horizonte,SP,São Paulo,Sudeste
+471,Belo Horizonte,MG,Minas Gerais,Sudeste
+472,Itaporanga,SP,São Paulo,Sudeste
+473,Ribeirao Preto,SP,São Paulo,Sudeste
+474,Sao Paulo,SP,São Paulo,Sudeste
+475,Sao Paulo,SP,São Paulo,Sudeste
+476,Sao Jose Do Rio Pret,SP,São Paulo,Sudeste
+477,Brasilia,DF,Distrito Federal,Centro-Oeste
+478,Sao Paulo,SP,São Paulo,Sudeste
+479,Curitiba,SP,São Paulo,Sudeste
+480,Curitiba,PR,Paraná,Sur
+481,Varzea Alegre,CE,Ceará,Nordeste
+482,Santa Maria,RS,Río Grande del Sur,Sur
+483,Juiz De Fora,MG,Minas Gerais,Sudeste
+484,Balneario Camboriu,SC,Santa Catarina,Sur
+485,Belo Horizonte,MG,Minas Gerais,Sudeste
+486,Sao Paulo,SP,São Paulo,Sudeste
+487,Porto Ferreira,SP,São Paulo,Sudeste
+488,Brasilia,DF,Distrito Federal,Centro-Oeste
+489,Formiga,MG,Minas Gerais,Sudeste
+490,Santo Andre,SP,São Paulo,Sudeste
+491,Jaragua Do Sul,SC,Santa Catarina,Sur
+492,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+493,Maringa,PR,Paraná,Sur
+494,Sao Paulo,SP,São Paulo,Sudeste
+495,Belo Horizonte,MG,Minas Gerais,Sudeste
+496,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+497,Porto Alegre,RS,Río Grande del Sur,Sur
+498,Brasilia,DF,Distrito Federal,Centro-Oeste
+499,Sao Paulo,SP,São Paulo,Sudeste
+500,Divinopolis,MG,Minas Gerais,Sudeste
+501,Juiz De Fora,MG,Minas Gerais,Sudeste
+502,Sao Paulo,SP,São Paulo,Sudeste
+503,Sao Paulo,SP,São Paulo,Sudeste
+504,Irece,BA,Bahía,Nordeste
+505,Sao Paulo,SP,São Paulo,Sudeste
+506,Itu,SP,São Paulo,Sudeste
+507,Belo Horizonte,MG,Minas Gerais,Sudeste
+508,Sao Paulo,SP,São Paulo,Sudeste
+509,Tubarao,SC,Santa Catarina,Sur
+510,Londrina,PR,Paraná,Sur
+511,Nova Friburgo,RJ,Río de Janeiro,Sudeste
+512,Belo Horizonte,MG,Minas Gerais,Sudeste
+513,Santa Maria,RS,Río Grande del Sur,Sur
+514,Barueri,SP,São Paulo,Sudeste
+515,Belo Horizonte,MG,Minas Gerais,Sudeste
+516,Buritama,SP,São Paulo,Sudeste
+517,Castro Pires,MG,Minas Gerais,Sudeste
+518,Curitiba,PR,Paraná,Sur
+519,Cachoeiro De Itapemirim,ES,Espírito Santo,Sudeste
+520,Mogi Das Cruzes,SP,São Paulo,Sudeste
+521,Curitiba,PR,Paraná,Sur
+522,Sabara,MG,Minas Gerais,Sudeste
+523,Ribeirao Preto,SP,São Paulo,Sudeste
+524,Londrina,PR,Paraná,Sur
+525,Macae,RJ,Río de Janeiro,Sudeste
+526,Sao Paulo,SP,São Paulo,Sudeste
+527,Ribeirao Preto,SP,São Paulo,Sudeste
+528,Sao Paulo,SP,São Paulo,Sudeste
+529,Sao Francisco Do Sul,SC,Santa Catarina,Sur
+530,Uruacu,GO,Goiás,Centro-Oeste
+531,Ibitinga,SP,São Paulo,Sudeste
+532,Sao Paulo,SP,São Paulo,Sudeste
+533,Osasco,SP,São Paulo,Sudeste
+534,Jaci,SP,São Paulo,Sudeste
+535,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+536,Curitiba,PR,Paraná,Sur
+537,Sinop,MT,Mato Grosso,Centro-Oeste
+538,Santo Andre,SP,São Paulo,Sudeste
+539,Sao Paulo,SP,São Paulo,Sudeste
+540,Sao Paulo,SP,São Paulo,Sudeste
+541,Sao Paulo,SP,São Paulo,Sudeste
+542,Curitiba,PR,Paraná,Sur
+543,Belo Horizonte,MG,Minas Gerais,Sudeste
+544,Sao Paulo,SP,São Paulo,Sudeste
+545,Sao Paulo,SP,São Paulo,Sudeste
+546,Sao Paulo,SP,São Paulo,Sudeste
+547,Campinas,SP,São Paulo,Sudeste
+548,Porto Alegre,RS,Río Grande del Sur,Sur
+549,Presidente Prudente,SP,São Paulo,Sudeste
+550,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+551,Jaragua Do Sul,SC,Santa Catarina,Sur
+552,Ribeirao Preto,SP,São Paulo,Sudeste
+553,Blumenau,SC,Santa Catarina,Sur
+554,Sao Jose,SC,Santa Catarina,Sur
+555,Sao Paulo,SP,São Paulo,Sudeste
+556,Afonso Claudio,ES,Espírito Santo,Sudeste
+557,Cachoeiro De Itapemirim,ES,Espírito Santo,Sudeste
+558,Sao Paulo,SP,São Paulo,Sudeste
+559,Barueri,SP,São Paulo,Sudeste
+560,Sao Paulo,SP,São Paulo,Sudeste
+561,Volta Redonda,RJ,Río de Janeiro,Sudeste
+562,Joinville,SC,Santa Catarina,Sur
+563,Londrina,PR,Paraná,Sur
+564,Salto,SP,São Paulo,Sudeste
+565,Auriflama,SP,São Paulo,Sudeste
+566,Scao Jose Do Rio Pardo,SP,São Paulo,Sudeste
+567,Parai,RS,Río Grande del Sur,Sur
+568,Aruja,SP,São Paulo,Sudeste
+569,Santa Barbara D'Oeste,SP,São Paulo,Sudeste
+570,Sao Paulo,SP,São Paulo,Sudeste
+571,Niteroi,RJ,Río de Janeiro,Sudeste
+572,Guarulhos,SP,São Paulo,Sudeste
+573,Uba,MG,Minas Gerais,Sudeste
+574,Sao Paulo,SP,São Paulo,Sudeste
+575,Sao Paulo,SP,São Paulo,Sudeste
+576,Americana,SP,São Paulo,Sudeste
+577,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+578,Araras,SP,São Paulo,Sudeste
+579,Goiania,GO,Goiás,Centro-Oeste
+580,Cachoeiro De Itapemirim,ES,Espírito Santo,Sudeste
+581,Sao Paulo,SP,São Paulo,Sudeste
+582,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+583,Taboao Da Serra,SP,São Paulo,Sudeste
+584,Manaus,AM,Amazonas,Norte
+585,Praia Grande,SP,São Paulo,Sudeste
+586,Foz Do Iguacu,PR,Paraná,Sur
+587,Catanduva,SP,São Paulo,Sudeste
+588,Lages,SC,Santa Catarina,Sur
+589,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+590,Sao Paulo,SP,São Paulo,Sudeste
+591,Uruguaiana,RS,Río Grande del Sur,Sur
+592,Carmo Do Cajuru,MG,Minas Gerais,Sudeste
+593,Piracicaba,SP,São Paulo,Sudeste
+594,Vargem Grande Do Sul,SP,São Paulo,Sudeste
+595,Maringa,PR,Paraná,Sur
+596,Santo Andre,SP,São Paulo,Sudeste
+597,Curitiba,PR,Paraná,Sur
+598,Maringa,PR,Paraná,Sur
+599,Porto Velho,RO,Rondônia,Norte
+600,Porto Alegre,RS,Río Grande del Sur,Sur
+601,Guarulhos,SP,São Paulo,Sudeste
+602,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+603,Cotia,SP,São Paulo,Sudeste
+604,Londrina,PR,Paraná,Sur
+605,Bento Goncalves,RS,Río Grande del Sur,Sur
+606,Blumenau,SC,Santa Catarina,Sur
+607,Joinville,SC,Santa Catarina,Sur
+608,Vila Velha,ES,Espírito Santo,Sudeste
+609,Condor,RS,Río Grande del Sur,Sur
+610,Penapolis,SP,São Paulo,Sudeste
+611,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+612,Campinas,SP,São Paulo,Sudeste
+613,Sao Paulo,SP,São Paulo,Sudeste
+614,Gaspar,SC,Santa Catarina,Sur
+615,Campinas,SP,São Paulo,Sudeste
+616,Cascavael,PR,Paraná,Sur
+617,Capivari,SP,São Paulo,Sudeste
+618,Salto,SP,São Paulo,Sudeste
+619,Franca,SP,São Paulo,Sudeste
+620,Curitiba,PR,Paraná,Sur
+621,Congonhas,MG,Minas Gerais,Sudeste
+622,Campo Bom,RS,Río Grande del Sur,Sur
+623,Maua,SP,São Paulo,Sudeste
+624,Sao Paulo,SP,São Paulo,Sudeste
+625,Canoas,RS,Río Grande del Sur,Sur
+626,Ribeirao Preto,SP,São Paulo,Sudeste
+627,Araraquara,SP,São Paulo,Sudeste
+628,Sao Leopoldo,RS,Río Grande del Sur,Sur
+629,Sombrio,SC,Santa Catarina,Sur
+630,Londrina,PR,Paraná,Sur
+631,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+632,Sao Paulo,SP,São Paulo,Sudeste
+633,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+634,Osasco,SP,São Paulo,Sudeste
+635,Santos,SP,São Paulo,Sudeste
+636,Toledo,PR,Paraná,Sur
+637,Campinas,SP,São Paulo,Sudeste
+638,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+639,Dracena,SP,São Paulo,Sudeste
+640,Goiania,GO,Goiás,Centro-Oeste
+641,Sao Paulo,SP,São Paulo,Sudeste
+642,Sorocaba,SP,São Paulo,Sudeste
+643,Sao Jose Dos Pinhais,PR,Paraná,Sur
+644,Ampere,PR,Paraná,Sur
+645,Sao Paulo,SP,São Paulo,Sudeste
+646,Limeira,SP,São Paulo,Sudeste
+647,Mucambo,CE,Ceará,Nordeste
+648,Curitiba,PR,Paraná,Sur
+649,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+650,Sao Paulo,SP,São Paulo,Sudeste
+651,Itaquaquecetuba,SP,São Paulo,Sudeste
+652,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+653,Sao Paulo,SP,São Paulo,Sudeste
+654,Londrina,PR,Paraná,Sur
+655,Sao Paulo,SP,São Paulo,Sudeste
+656,Marilia,SP,São Paulo,Sudeste
+657,Carapicuiba,SP,São Paulo,Sudeste
+658,Campinas,SP,São Paulo,Sudeste
+659,Ibitinga,SP,São Paulo,Sudeste
+660,Blumenau,SC,Santa Catarina,Sur
+661,Cerqueira Cesar,SP,São Paulo,Sudeste
+662,Rio De Janeiro,RN,Río Grande del Norte,Nordeste
+663,Sao Paulo,SP,São Paulo,Sudeste
+664,Bauru,SP,São Paulo,Sudeste
+665,Sao Paulo,SP,São Paulo,Sudeste
+666,Santo Andre,SP,São Paulo,Sudeste
+667,Rolante,RS,Río Grande del Sur,Sur
+668,Curitiba,PR,Paraná,Sur
+669,Salvador,BA,Bahía,Nordeste
+670,Barretos,SP,São Paulo,Sudeste
+671,Goiania,GO,Goiás,Centro-Oeste
+672,Sao Paulo,SP,São Paulo,Sudeste
+673,Sao Paulo,SP,São Paulo,Sudeste
+674,Goiania,GO,Goiás,Centro-Oeste
+675,Sao Paulo,SP,São Paulo,Sudeste
+676,Uniao Da Vitoria,PR,Paraná,Sur
+677,Sao Paulo,SP,São Paulo,Sudeste
+678,Sao Paulo,SP,São Paulo,Sudeste
+679,Belo Horizonte,MG,Minas Gerais,Sudeste
+680,Aguas Claras Df,SP,São Paulo,Sudeste
+681,Osasco,SP,São Paulo,Sudeste
+682,Campinas,SP,São Paulo,Sudeste
+683,Goiania,GO,Goiás,Centro-Oeste
+684,Sao Paulo,SP,São Paulo,Sudeste
+685,Limeira,SP,São Paulo,Sudeste
+686,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+687,Belo Horizonte,MG,Minas Gerais,Sudeste
+688,Ibitinga,SP,São Paulo,Sudeste
+689,Santo Andre,SP,São Paulo,Sudeste
+690,Ibitinga,SP,São Paulo,Sudeste
+691,Porto Belo,SC,Santa Catarina,Sur
+692,Maringa,PR,Paraná,Sur
+693,Sao Paulo,SP,São Paulo,Sudeste
+694,Barueri,SP,São Paulo,Sudeste
+695,Sao Paulo,SP,São Paulo,Sudeste
+696,Osasco,SP,São Paulo,Sudeste
+697,Londrina,PR,Paraná,Sur
+698,Mandirituba,PR,Paraná,Sur
+699,Sao Joao De Meriti,RJ,Río de Janeiro,Sudeste
+700,Jaragua Do Sul,SC,Santa Catarina,Sur
+701,Gama,DF,Distrito Federal,Centro-Oeste
+702,Colombo,PR,Paraná,Sur
+703,Sao Paulo,SP,São Paulo,Sudeste
+704,Cosmopolis,SP,São Paulo,Sudeste
+705,Curitiba,PR,Paraná,Sur
+706,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+707,Campinas,SP,São Paulo,Sudeste
+708,Joinville,SC,Santa Catarina,Sur
+709,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+710,Contagem,MG,Minas Gerais,Sudeste
+711,Itapevi,SP,São Paulo,Sudeste
+712,Campinas,SP,São Paulo,Sudeste
+713,Ibitinga,SP,São Paulo,Sudeste
+714,Sorocaba,SP,São Paulo,Sudeste
+715,Montes Claros,MG,Minas Gerais,Sudeste
+716,Sao Paulo,SP,São Paulo,Sudeste
+717,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+718,Sao Paulo,SP,São Paulo,Sudeste
+719,Jacarei,SP,São Paulo,Sudeste
+720,Nova Trento,SC,Santa Catarina,Sur
+721,Sertanopolis,SP,São Paulo,Sudeste
+722,Campo Limpo Paulista,SP,São Paulo,Sudeste
+723,Sao Paulo,SP,São Paulo,Sudeste
+724,Fortaleza,CE,Ceará,Nordeste
+725,Ponte Nova,MG,Minas Gerais,Sudeste
+726,Curitiba,PR,Paraná,Sur
+727,Sao Paulo,SP,São Paulo,Sudeste
+728,Pouso Alegre,MG,Minas Gerais,Sudeste
+729,Jales,SP,São Paulo,Sudeste
+730,Sao Paulo,SP,São Paulo,Sudeste
+731,Sao Paulo,SP,São Paulo,Sudeste
+732,Sorocaba,SP,São Paulo,Sudeste
+733,Sao Paulo,SP,São Paulo,Sudeste
+734,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+735,Curitiba,PR,Paraná,Sur
+736,Barbacena,MG,Minas Gerais,Sudeste
+737,Sao Paulo,SP,São Paulo,Sudeste
+738,Curitiba,PR,Paraná,Sur
+739,Terra Boa,PR,Paraná,Sur
+740,Sao Paulo,SP,São Paulo,Sudeste
+741,Curitiba,PR,Paraná,Sur
+742,Joinville,SC,Santa Catarina,Sur
+743,Fazenda Rio Grande,PR,Paraná,Sur
+744,Itapecerica Da Serra,SP,São Paulo,Sudeste
+745,Londrina,PR,Paraná,Sur
+746,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+747,Sao Paulo,SP,São Paulo,Sudeste
+748,Caxias Do Sul,RS,Río Grande del Sur,Sur
+749,Holambra,SP,São Paulo,Sudeste
+750,Araraquara,SP,São Paulo,Sudeste
+751,Governador Valadares,MG,Minas Gerais,Sudeste
+752,Curitiba,PR,Paraná,Sur
+753,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+754,Osvaldo Cruz,SP,São Paulo,Sudeste
+755,Guanhaes,MG,Minas Gerais,Sudeste
+756,Belo Horizonte,MG,Minas Gerais,Sudeste
+757,Belo Horizonte,MG,Minas Gerais,Sudeste
+758,Juiz De Fora,MG,Minas Gerais,Sudeste
+759,Caieiras,SP,São Paulo,Sudeste
+760,Vitoria,ES,Espírito Santo,Sudeste
+761,Tatui,SP,São Paulo,Sudeste
+762,Sao Paulo,SP,São Paulo,Sudeste
+763,Santo Andre,SP,São Paulo,Sudeste
+764,Recife,PE,Pernambuco,Nordeste
+765,Francisco Beltrao,PR,Paraná,Sur
+766,Ribeirao Pires,SP,São Paulo,Sudeste
+767,Santos,SP,São Paulo,Sudeste
+768,Campinas,SP,São Paulo,Sudeste
+769,Brasilia Df,DF,Distrito Federal,Centro-Oeste
+770,Imigrante,RS,Río Grande del Sur,Sur
+771,Sao Paulo,SP,São Paulo,Sudeste
+772,Belo Horizonte,MG,Minas Gerais,Sudeste
+773,Santo Andre,SP,São Paulo,Sudeste
+774,Santo Andre,SP,São Paulo,Sudeste
+775,Sao Paulo,SP,São Paulo,Sudeste
+776,Natal,RN,Río Grande del Norte,Nordeste
+777,Araxa,MG,Minas Gerais,Sudeste
+778,Domingos Martins,ES,Espírito Santo,Sudeste
+779,Guaruja,SP,São Paulo,Sudeste
+780,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+781,Bahia,BA,Bahía,Nordeste
+782,Ibitinga,SP,São Paulo,Sudeste
+783,Americana,SP,São Paulo,Sudeste
+784,Maringa,PR,Paraná,Sur
+785,Sao Paulo,SP,São Paulo,Sudeste
+786,Brasilia,DF,Distrito Federal,Centro-Oeste
+787,Goiania,GO,Goiás,Centro-Oeste
+788,Santo Andre,SP,São Paulo,Sudeste
+789,Caxias Do Sul,RS,Río Grande del Sur,Sur
+790,Pinhalzinho,SP,São Paulo,Sudeste
+791,Sao Paulo,SP,São Paulo,Sudeste
+792,Coronel Fabriciano,MG,Minas Gerais,Sudeste
+793,Sao Paulo,SP,São Paulo,Sudeste
+794,Ribeirao Preto,SP,São Paulo,Sudeste
+795,Sao Jose Do Rio Pardo,SP,São Paulo,Sudeste
+796,Brasilia,DF,Distrito Federal,Centro-Oeste
+797,Sao Paulo,SP,São Paulo,Sudeste
+798,Ribeirao Pires,SP,São Paulo,Sudeste
+799,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+800,Campinas,SP,São Paulo,Sudeste
+801,Sao Paulo,SP,São Paulo,Sudeste
+802,Barro Alto,BA,Bahía,Nordeste
+803,Porto Alegre,RS,Río Grande del Sur,Sur
+804,Mogi Das Cruzes,SP,São Paulo,Sudeste
+805,Maringa,PR,Paraná,Sur
+806,Varginha,MG,Minas Gerais,Sudeste
+807,Brasilia,DF,Distrito Federal,Centro-Oeste
+808,Carapicuiba,SP,São Paulo,Sudeste
+809,Brasilia,DF,Distrito Federal,Centro-Oeste
+810,Votuporanga,SP,São Paulo,Sudeste
+811,Marilia,SP,São Paulo,Sudeste
+812,Cotia,SP,São Paulo,Sudeste
+813,Sao Paulo,SP,São Paulo,Sudeste
+814,Santa Rosa,RS,Río Grande del Sur,Sur
+815,Carazinho,RS,Río Grande del Sur,Sur
+816,Canoas,RS,Río Grande del Sur,Sur
+817,Sao Paulo,SP,São Paulo,Sudeste
+818,Araras,SP,São Paulo,Sudeste
+819,Presidente Prudente,SP,São Paulo,Sudeste
+820,Resende,RJ,Río de Janeiro,Sudeste
+821,Luiz Alves,SC,Santa Catarina,Sur
+822,Sorocaba,SP,São Paulo,Sudeste
+823,Paulinia,SP,São Paulo,Sudeste
+824,Catanduva,SP,São Paulo,Sudeste
+825,Porto Alegre,RS,Río Grande del Sur,Sur
+826,Guarulhos,SP,São Paulo,Sudeste
+827,Sao Roque,SP,São Paulo,Sudeste
+828,Cordeiropolis,SP,São Paulo,Sudeste
+829,Sorocaba,SP,São Paulo,Sudeste
+830,Pinhais,PR,Paraná,Sur
+831,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+832,Japira,PR,Paraná,Sur
+833,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+834,Claudio,MG,Minas Gerais,Sudeste
+835,Piracicaba,SP,São Paulo,Sudeste
+836,Diadema,SP,São Paulo,Sudeste
+837,Pedro Leopoldo,MG,Minas Gerais,Sudeste
+838,Teresina,PI,Piauí,Nordeste
+839,Dores De Campos,MG,Minas Gerais,Sudeste
+840,Piracicaba,SP,São Paulo,Sudeste
+841,Sao Paulo,SP,São Paulo,Sudeste
+842,Canoas,RS,Río Grande del Sur,Sur
+843,Mogi Mirim,SP,São Paulo,Sudeste
+844,Volta Redonda,SP,São Paulo,Sudeste
+845,Taio,SC,Santa Catarina,Sur
+846,Jau,SP,São Paulo,Sudeste
+847,Guariba,SP,São Paulo,Sudeste
+848,Porto Alegre,RS,Río Grande del Sur,Sur
+849,Osvaldo Cruz,SP,São Paulo,Sudeste
+850,Sao Paulo,SP,São Paulo,Sudeste
+851,Oliveira,MG,Minas Gerais,Sudeste
+852,Porto Alegre,RS,Río Grande del Sur,Sur
+853,Curitiba,PR,Paraná,Sur
+854,Barra Mansa,RJ,Río de Janeiro,Sudeste
+855,Juiz De Fora,MG,Minas Gerais,Sudeste
+856,Blumenau,SC,Santa Catarina,Sur
+857,Sao Paulo,SP,São Paulo,Sudeste
+858,Taubate,SP,São Paulo,Sudeste
+859,Sorocaba,SP,São Paulo,Sudeste
+860,Diadema,SP,São Paulo,Sudeste
+861,Sao Paulo,SP,São Paulo,Sudeste
+862,Porto Alegre,RS,Río Grande del Sur,Sur
+863,Sao Paulo,SP,São Paulo,Sudeste
+864,Sao Paulo,SP,São Paulo,Sudeste
+865,Sao Paulo,SP,São Paulo,Sudeste
+866,Formiga,MG,Minas Gerais,Sudeste
+867,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+868,Brasilia,DF,Distrito Federal,Centro-Oeste
+869,Pedreira,SP,São Paulo,Sudeste
+870,Sao Paulo,SP,São Paulo,Sudeste
+871,Ibitinga,SP,São Paulo,Sudeste
+872,Marilia,SP,São Paulo,Sudeste
+873,Sao Goncalo,RJ,Río de Janeiro,Sudeste
+874,Irati,PR,Paraná,Sur
+875,Lagoa Da Prata,MG,Minas Gerais,Sudeste
+876,Arraial D'Ajuda (Porto Seguro),BA,Bahía,Nordeste
+877,Canoinhas,SC,Santa Catarina,Sur
+878,Ibitinga,SP,São Paulo,Sudeste
+879,Ribeirao Preto,SP,São Paulo,Sudeste
+880,Aracaju,SE,Sergipe,Nordeste
+881,Vendas@Creditparts.Com.Br,PR,Paraná,Sur
+882,Limeira,SP,São Paulo,Sudeste
+883,Taboao Da Serra,SP,São Paulo,Sudeste
+884,Mogi Das Cruzes,SP,São Paulo,Sudeste
+885,Santo Andre,SP,São Paulo,Sudeste
+886,Sao Carlos,SP,São Paulo,Sudeste
+887,Divinopolis,MG,Minas Gerais,Sudeste
+888,Assis,SP,São Paulo,Sudeste
+889,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+890,Sao Paulo,SP,São Paulo,Sudeste
+891,Campo Limpo Paulista,SP,São Paulo,Sudeste
+892,Sao Paulo,SP,São Paulo,Sudeste
+893,Marilia,SP,São Paulo,Sudeste
+894,Sao Paulo,SP,São Paulo,Sudeste
+895,Carapicuiba,SP,São Paulo,Sudeste
+896,Maringa,PR,Paraná,Sur
+897,Atibaia,SP,São Paulo,Sudeste
+898,Niteroi,RJ,Río de Janeiro,Sudeste
+899,Fernandopolis,SP,São Paulo,Sudeste
+900,Ibitinga,SP,São Paulo,Sudeste
+901,Ribeirao Preto,SP,São Paulo,Sudeste
+902,Toledo,PR,Paraná,Sur
+903,Fazenda Rio Grande,PR,Paraná,Sur
+904,Tabatinga,SP,São Paulo,Sudeste
+905,Juiz De Fora,MG,Minas Gerais,Sudeste
+906,Belo Horizonte,MG,Minas Gerais,Sudeste
+907,Entre Rios Do Oeste,PR,Paraná,Sur
+908,Jau,SP,São Paulo,Sudeste
+909,Embu Das Artes,SP,São Paulo,Sudeste
+910,Sao Paulo,SP,São Paulo,Sudeste
+911,Cornelio Procopio,PR,Paraná,Sur
+912,Porto Alegre,RS,Río Grande del Sur,Sur
+913,Curitiba,PR,Paraná,Sur
+914,Itapui,SP,São Paulo,Sudeste
+915,Valinhos,SP,São Paulo,Sudeste
+916,Sao Paulo,SP,São Paulo,Sudeste
+917,Colombo,PR,Paraná,Sur
+918,Sao Paulo,SP,São Paulo,Sudeste
+919,Betim,MG,Minas Gerais,Sudeste
+920,Sao Joao De Meriti,RJ,Río de Janeiro,Sudeste
+921,Suzano,SP,São Paulo,Sudeste
+922,Belo Horizonte,MG,Minas Gerais,Sudeste
+923,Sao Paulo,SP,São Paulo,Sudeste
+924,Portoferreira,SP,São Paulo,Sudeste
+925,Tres Coracoes,MG,Minas Gerais,Sudeste
+926,Ribeirao Preto,SP,São Paulo,Sudeste
+927,Guaruja,SP,São Paulo,Sudeste
+928,Jaboticabal,SP,São Paulo,Sudeste
+929,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+930,Sao Paulo,SP,São Paulo,Sudeste
+931,Jacarei,SP,São Paulo,Sudeste
+932,Cachoeirinha,RS,Río Grande del Sur,Sur
+933,Sao Paulo,SP,São Paulo,Sudeste
+934,Sao Paulo,SP,São Paulo,Sudeste
+935,Sao Paulo,SP,São Paulo,Sudeste
+936,Embu Das Artes,SP,São Paulo,Sudeste
+937,Sao Paulo,SP,São Paulo,Sudeste
+938,Taboao Da Serra,SP,São Paulo,Sudeste
+939,Belo Horizonte,MG,Minas Gerais,Sudeste
+940,Sao Paulo,SP,São Paulo,Sudeste
+941,Ronda Alta,RS,Río Grande del Sur,Sur
+942,Feira De Santana,BA,Bahía,Nordeste
+943,Maringa,PR,Paraná,Sur
+944,Santos,SP,São Paulo,Sudeste
+945,Sao Paulo,SP,São Paulo,Sudeste
+946,Itaquaquecetuba,SP,São Paulo,Sudeste
+947,Pocos De Caldas,MG,Minas Gerais,Sudeste
+948,Santo Andre,SP,São Paulo,Sudeste
+949,Sao Paulo,SP,São Paulo,Sudeste
+950,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+951,Jaci,SP,São Paulo,Sudeste
+952,Claudio,MG,Minas Gerais,Sudeste
+953,Vila Velha,ES,Espírito Santo,Sudeste
+954,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+955,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+956,Curitiba,PR,Paraná,Sur
+957,Marilia,SP,São Paulo,Sudeste
+958,Campo Grande,MS,Mato Grosso do Sul,Centro-Oeste
+959,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+960,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+961,Conchal,SP,São Paulo,Sudeste
+962,Santa Rita Do Sapucai,MG,Minas Gerais,Sudeste
+963,Rio Do Oeste,SC,Santa Catarina,Sur
+964,Braganca Paulista,SP,São Paulo,Sudeste
+965,Belo Horizonte,MG,Minas Gerais,Sudeste
+966,Rio Grande,RS,Río Grande del Sur,Sur
+967,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+968,Cascavel,PR,Paraná,Sur
+969,Dois Corregos,SP,São Paulo,Sudeste
+970,Santos,SP,São Paulo,Sudeste
+971,Cascavel,PR,Paraná,Sur
+972,Sao Paulo,SP,São Paulo,Sudeste
+973,Campinas,SP,São Paulo,Sudeste
+974,Parnamirim,RN,Río Grande del Norte,Nordeste
+975,Barueri,SP,São Paulo,Sudeste
+976,Guarulhos,SP,São Paulo,Sudeste
+977,Garca,SP,São Paulo,Sudeste
+978,Tupa,SP,São Paulo,Sudeste
+979,Sao Paulo,SP,São Paulo,Sudeste
+980,Sao Roque,SP,São Paulo,Sudeste
+981,Maringa,PR,Paraná,Sur
+982,Monte Alegre Do Sul,SP,São Paulo,Sudeste
+983,Sao Carlos,SP,São Paulo,Sudeste
+984,Pinhais,PR,Paraná,Sur
+985,Itajai,SP,São Paulo,Sudeste
+986,Osasco,SP,São Paulo,Sudeste
+987,Novo Hamburgo,RS,Río Grande del Sur,Sur
+988,Sao Paulo,SP,São Paulo,Sudeste
+989,Curitiba,PR,Paraná,Sur
+990,California,PR,Paraná,Sur
+991,Echapora,SP,São Paulo,Sudeste
+992,Penapolis,SP,São Paulo,Sudeste
+993,Triunfo,RS,Río Grande del Sur,Sur
+994,Cascavel,PR,Paraná,Sur
+995,Lauro De Freitas,BA,Bahía,Nordeste
+996,Sao Paulo,SP,São Paulo,Sudeste
+997,Itapetininga,SP,São Paulo,Sudeste
+998,Santo Andre,SP,São Paulo,Sudeste
+999,Jundiai,SP,São Paulo,Sudeste
+1000,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1001,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1002,Sao Paulo,SP,São Paulo,Sudeste
+1003,Belo Horizonte,MG,Minas Gerais,Sudeste
+1004,Indaiatuba,SP,São Paulo,Sudeste
+1005,Ibitinga,SP,São Paulo,Sudeste
+1006,Pedreira,SP,São Paulo,Sudeste
+1007,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1008,Belo Horizonte,MG,Minas Gerais,Sudeste
+1009,Sorocaba,SP,São Paulo,Sudeste
+1010,Curitiba,PR,Paraná,Sur
+1011,Sao Pauo,SP,São Paulo,Sudeste
+1012,Serra,ES,Espírito Santo,Sudeste
+1013,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+1014,Foz Do Iguacu,PR,Paraná,Sur
+1015,Santa Barbara D'Oeste,SP,São Paulo,Sudeste
+1016,Belo Horizonte,MG,Minas Gerais,Sudeste
+1017,Florianopolis,SC,Santa Catarina,Sur
+1018,Contagem,MG,Minas Gerais,Sudeste
+1019,Limeira,SP,São Paulo,Sudeste
+1020,Guarulhos,SP,São Paulo,Sudeste
+1021,Sao Jose Dos Pinhais,PR,Paraná,Sur
+1022,Curitiba,PR,Paraná,Sur
+1023,Morrinhos,GO,Goiás,Centro-Oeste
+1024,Sao Paulo,SP,São Paulo,Sudeste
+1025,Joinville,SC,Santa Catarina,Sur
+1026,Sao Joao Del Rei,MG,Minas Gerais,Sudeste
+1027,Bauru,SP,São Paulo,Sudeste
+1028,Tabatinga,SP,São Paulo,Sudeste
+1029,Sao Paulo,SP,São Paulo,Sudeste
+1030,Sao Paulo,SP,São Paulo,Sudeste
+1031,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1032,Osasco,SP,São Paulo,Sudeste
+1033,Belo Horizonte,MG,Minas Gerais,Sudeste
+1034,Campinas,SP,São Paulo,Sudeste
+1035,Brasilia,DF,Distrito Federal,Centro-Oeste
+1036,Taubate,SP,São Paulo,Sudeste
+1037,Sao Paulo,SP,São Paulo,Sudeste
+1038,Sao Paulo,SP,São Paulo,Sudeste
+1039,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+1040,Palhoca,SC,Santa Catarina,Sur
+1041,Guarulhos,SP,São Paulo,Sudeste
+1042,Sorocaba,SP,São Paulo,Sudeste
+1043,Sao Paulo,SP,São Paulo,Sudeste
+1044,Sao Paulo,SP,São Paulo,Sudeste
+1045,Chapeco,SP,São Paulo,Sudeste
+1046,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1047,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1048,Nova Petropolis,RS,Río Grande del Sur,Sur
+1049,Goiania,GO,Goiás,Centro-Oeste
+1050,Fortaleza,CE,Ceará,Nordeste
+1051,Palhoca,SC,Santa Catarina,Sur
+1052,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1053,Santa Rosa,RS,Río Grande del Sur,Sur
+1054,Ribeirao Preto,SP,São Paulo,Sudeste
+1055,Sao Bento Do Sul,SC,Santa Catarina,Sur
+1056,Santa Rita Do Sapucai,MG,Minas Gerais,Sudeste
+1057,Navegantes,SC,Santa Catarina,Sur
+1058,Capivari,SP,São Paulo,Sudeste
+1059,Bertioga,SP,São Paulo,Sudeste
+1060,Montes Claros,MG,Minas Gerais,Sudeste
+1061,Porto Alegre,RS,Río Grande del Sur,Sur
+1062,Caxias Do Sul,RS,Río Grande del Sur,Sur
+1063,Sao Paulo,SP,São Paulo,Sudeste
+1064,Rio Claro,SP,São Paulo,Sudeste
+1065,Colombo,PR,Paraná,Sur
+1066,Conselheiro Lafaiete,MG,Minas Gerais,Sudeste
+1067,Limeira,SP,São Paulo,Sudeste
+1068,Contagem,MG,Minas Gerais,Sudeste
+1069,Curitiba,PR,Paraná,Sur
+1070,Mogi Das Cruses,SP,São Paulo,Sudeste
+1071,Presidente Prudente,SP,São Paulo,Sudeste
+1072,Uberlandia,MG,Minas Gerais,Sudeste
+1073,Campinas,SP,São Paulo,Sudeste
+1074,Praia Grande,SP,São Paulo,Sudeste
+1075,Maringa,PR,Paraná,Sur
+1076,Curitiba,PR,Paraná,Sur
+1077,Sao Paulo,SP,São Paulo,Sudeste
+1078,Caxias Do Sul,RS,Río Grande del Sur,Sur
+1079,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1080,Sao Paulo,SP,São Paulo,Sudeste
+1081,Sao Paulo,SP,São Paulo,Sudeste
+1082,Londrina,PR,Paraná,Sur
+1083,Americana,SP,São Paulo,Sudeste
+1084,Campinas,SP,São Paulo,Sudeste
+1085,Monteiro Lobato,SP,São Paulo,Sudeste
+1086,Salto,SP,São Paulo,Sudeste
+1087,Treze Tilias,SC,Santa Catarina,Sur
+1088,Petropolis,RJ,Río de Janeiro,Sudeste
+1089,Assis,SP,São Paulo,Sudeste
+1090,Joinville,SC,Santa Catarina,Sur
+1091,Jundiai,SP,São Paulo,Sudeste
+1092,Guarulhos,SP,São Paulo,Sudeste
+1093,Ibitinga,SP,São Paulo,Sudeste
+1094,Sao Paulo,SP,São Paulo,Sudeste
+1095,Sao Paulo,SP,São Paulo,Sudeste
+1096,Paranavai,PR,Paraná,Sur
+1097,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1098,Borda Da Mata,MG,Minas Gerais,Sudeste
+1099,Florianopolis,SC,Santa Catarina,Sur
+1100,Petropolis,RJ,Río de Janeiro,Sudeste
+1101,Umuarama,PR,Paraná,Sur
+1102,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1103,Presidente Prudente,SP,São Paulo,Sudeste
+1104,Sao Paulo,SP,São Paulo,Sudeste
+1105,Sorocaba,SP,São Paulo,Sudeste
+1106,Joao Pinheiro,MG,Minas Gerais,Sudeste
+1107,Uberlandia,MG,Minas Gerais,Sudeste
+1108,Campo Do Meio,MG,Minas Gerais,Sudeste
+1109,Coronel Fabriciano,MG,Minas Gerais,Sudeste
+1110,Sao Paulo,SP,São Paulo,Sudeste
+1111,Nilopolis,RJ,Río de Janeiro,Sudeste
+1112,Sao Jose,SC,Santa Catarina,Sur
+1113,Sao Paulo,SP,São Paulo,Sudeste
+1114,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1115,Varginha,MG,Minas Gerais,Sudeste
+1116,Sao Paulo,SP,São Paulo,Sudeste
+1117,Cotia,SP,São Paulo,Sudeste
+1118,Sao Paulo,SP,São Paulo,Sudeste
+1119,Pinhais,PR,Paraná,Sur
+1120,Patos De Minas,MG,Minas Gerais,Sudeste
+1121,Sao Paulo,SP,São Paulo,Sudeste
+1122,Atibaia,SP,São Paulo,Sudeste
+1123,Sao Paulo,SP,São Paulo,Sudeste
+1124,Sao Paulo,SP,São Paulo,Sudeste
+1125,Assis,SP,São Paulo,Sudeste
+1126,Birigui,SP,São Paulo,Sudeste
+1127,Sao Paulo,SP,São Paulo,Sudeste
+1128,Santana De Parnaiba,SP,São Paulo,Sudeste
+1129,Sao Paulo,SP,São Paulo,Sudeste
+1130,Vitoria,ES,Espírito Santo,Sudeste
+1131,Pompeia,SP,São Paulo,Sudeste
+1132,Santa Barbara D´Oeste,SP,São Paulo,Sudeste
+1133,Florianopolis,SC,Santa Catarina,Sur
+1134,Apucarana,PR,Paraná,Sur
+1135,Sao Paulo,SP,São Paulo,Sudeste
+1136,Sao Paulo,SP,São Paulo,Sudeste
+1137,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1138,Santa Terezinha De Itaipu,PR,Paraná,Sur
+1139,Chapeco,SC,Santa Catarina,Sur
+1140,Balenario Camboriu,SC,Santa Catarina,Sur
+1141,Porto Alegre,RS,Río Grande del Sur,Sur
+1142,Vargem Grande Do Sul,SP,São Paulo,Sudeste
+1143,Ribeirao Preto,SP,São Paulo,Sudeste
+1144,Ribeirao Preto,SP,São Paulo,Sudeste
+1145,Sao Paulo,SP,São Paulo,Sudeste
+1146,Marilia,SP,São Paulo,Sudeste
+1147,Sao Paulo,SP,São Paulo,Sudeste
+1148,Sao Paulo,SP,São Paulo,Sudeste
+1149,Arapongas,PR,Paraná,Sur
+1150,Sao Paulo,SP,São Paulo,Sudeste
+1151,Viana,ES,Espírito Santo,Sudeste
+1152,Ribeirao Preto,SP,São Paulo,Sudeste
+1153,Sao Paulo,SP,São Paulo,Sudeste
+1154,Maringa,PR,Paraná,Sur
+1155,Canoas,RS,Río Grande del Sur,Sur
+1156,Sao Paulo,SP,São Paulo,Sudeste
+1157,Ibitinga,SP,São Paulo,Sudeste
+1158,Pinhais/Pr,PR,Paraná,Sur
+1159,Osasco,SP,São Paulo,Sudeste
+1160,Sao Paulo,SP,São Paulo,Sudeste
+1161,Campinas,SP,São Paulo,Sudeste
+1162,Campinas,SP,São Paulo,Sudeste
+1163,Brusque,SC,Santa Catarina,Sur
+1164,Carapicuiba,SP,São Paulo,Sudeste
+1165,Fernando Prestes,SP,São Paulo,Sudeste
+1166,Sao Paulo,SP,São Paulo,Sudeste
+1167,Novo Hamburgo,RS,Río Grande del Sur,Sur
+1168,Curitiba,PR,Paraná,Sur
+1169,Itu,SP,São Paulo,Sudeste
+1170,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1171,Varginha,MG,Minas Gerais,Sudeste
+1172,Osasco,SP,São Paulo,Sudeste
+1173,Araraquara,SP,São Paulo,Sudeste
+1174,Guarulhos,SP,São Paulo,Sudeste
+1175,Serra,ES,Espírito Santo,Sudeste
+1176,Petropolis,RJ,Río de Janeiro,Sudeste
+1177,Sao Paulo,SP,São Paulo,Sudeste
+1178,Treze Tilias,SC,Santa Catarina,Sur
+1179,Claudio,MG,Minas Gerais,Sudeste
+1180,Sao Paulo,SP,São Paulo,Sudeste
+1181,Sao Paulo,SP,São Paulo,Sudeste
+1182,Salto,SP,São Paulo,Sudeste
+1183,Santo Andre,SP,São Paulo,Sudeste
+1184,Sao Paulo,SP,São Paulo,Sudeste
+1185,Curitiba,PR,Paraná,Sur
+1186,Ibitinga,SP,São Paulo,Sudeste
+1187,Sao Paulo,SP,São Paulo,Sudeste
+1188,Jundiai,SP,São Paulo,Sudeste
+1189,Sao Paulo,SP,São Paulo,Sudeste
+1190,Farroupilha,RS,Río Grande del Sur,Sur
+1191,Sao Paulo,SP,São Paulo,Sudeste
+1192,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1193,Jundiai,SP,São Paulo,Sudeste
+1194,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1195,Patos De Minas,MG,Minas Gerais,Sudeste
+1196,Sao Paulo,SP,São Paulo,Sudeste
+1197,Sao Jose Do Rio Pardo,SP,São Paulo,Sudeste
+1198,Sao Paulo,SP,São Paulo,Sudeste
+1199,Itaborai,RJ,Río de Janeiro,Sudeste
+1200,Ibitinga,SP,São Paulo,Sudeste
+1201,Ribeirao Preto,SP,São Paulo,Sudeste
+1202,Sao Paulo,SP,São Paulo,Sudeste
+1203,Joinville,SC,Santa Catarina,Sur
+1204,Sorocaba,SP,São Paulo,Sudeste
+1205,Presidente Bernardes,SP,São Paulo,Sudeste
+1206,Curitiba,PR,Paraná,Sur
+1207,Curitiba,PR,Paraná,Sur
+1208,Ipira,BA,Bahía,Nordeste
+1209,Alvorada,RS,Río Grande del Sur,Sur
+1210,Campinas,SP,São Paulo,Sudeste
+1211,Diadema,SP,São Paulo,Sudeste
+1212,Diadema,SP,São Paulo,Sudeste
+1213,Sao Paulo,SP,São Paulo,Sudeste
+1214,Franco Da Rocha,SP,São Paulo,Sudeste
+1215,Maringa,PR,Paraná,Sur
+1216,Santo Andre,SP,São Paulo,Sudeste
+1217,Taboao Da Serra,SP,São Paulo,Sudeste
+1218,Estancia Velha,RS,Río Grande del Sur,Sur
+1219,Eunapolis,BA,Bahía,Nordeste
+1220,Sao Paulo,SP,São Paulo,Sudeste
+1221,Morrinhos,GO,Goiás,Centro-Oeste
+1222,Sao Paulo,SP,São Paulo,Sudeste
+1223,Sao Paulo,SP,São Paulo,Sudeste
+1224,Ribeirao Pretp,SP,São Paulo,Sudeste
+1225,Macatuba,SP,São Paulo,Sudeste
+1226,Balneario Camboriu,SC,Santa Catarina,Sur
+1227,Belo Horizonte,MG,Minas Gerais,Sudeste
+1228,Sao Paulo,SP,São Paulo,Sudeste
+1229,Pinhais,PR,Paraná,Sur
+1230,Belo Horizonte,MG,Minas Gerais,Sudeste
+1231,Rio Do Sul,SC,Santa Catarina,Sur
+1232,Jau,SP,São Paulo,Sudeste
+1233,Sao Paulo,SP,São Paulo,Sudeste
+1234,Campina Das Missoes,RS,Río Grande del Sur,Sur
+1235,Ribeirao Preto,SP,São Paulo,Sudeste
+1236,Maringa,PR,Paraná,Sur
+1237,Curitiba,PR,Paraná,Sur
+1238,Marechal Candido Rondon,PA,Pará,Norte
+1239,Sorocaba,SP,São Paulo,Sudeste
+1240,Rio Bonito,RJ,Río de Janeiro,Sudeste
+1241,Sao Paulo,SP,São Paulo,Sudeste
+1242,Ipatinga,MG,Minas Gerais,Sudeste
+1243,Curitiba,PR,Paraná,Sur
+1244,Guarulhos,SP,São Paulo,Sudeste
+1245,Guaratuba,PR,Paraná,Sur
+1246,Araucaria,PR,Paraná,Sur
+1247,Formiga,MG,Minas Gerais,Sudeste
+1248,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+1249,Capivari,SP,São Paulo,Sudeste
+1250,Curitiba,PR,Paraná,Sur
+1251,Pedreira,SP,São Paulo,Sudeste
+1252,Osasco,SP,São Paulo,Sudeste
+1253,Guarulhos,SP,São Paulo,Sudeste
+1254,Guaratuba,PR,Paraná,Sur
+1255,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1256,Sao Paulo,SP,São Paulo,Sudeste
+1257,Santo Andre,SP,São Paulo,Sudeste
+1258,Osasco,SP,São Paulo,Sudeste
+1259,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1260,Sao Paulo,SP,São Paulo,Sudeste
+1261,Curitiba,PR,Paraná,Sur
+1262,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1263,Apucarana,PR,Paraná,Sur
+1264,Birigui,SP,São Paulo,Sudeste
+1265,Batatais,SP,São Paulo,Sudeste
+1266,Sao Sebastiao Da Grama/Sp,SP,São Paulo,Sudeste
+1267,Anapolis,GO,Goiás,Centro-Oeste
+1268,Marilia,SP,São Paulo,Sudeste
+1269,Curitiba,PR,Paraná,Sur
+1270,Sao Paulo,SP,São Paulo,Sudeste
+1271,Bebedouro,SP,São Paulo,Sudeste
+1272,Nova Iguacu,RJ,Río de Janeiro,Sudeste
+1273,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1274,Porto Alegre,RS,Río Grande del Sur,Sur
+1275,Curitiba,PR,Paraná,Sur
+1276,Marialva,PR,Paraná,Sur
+1277,Brasilia,DF,Distrito Federal,Centro-Oeste
+1278,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1279,Niteroi,RJ,Río de Janeiro,Sudeste
+1280,Sao Paulo,SP,São Paulo,Sudeste
+1281,Piracanjuba,GO,Goiás,Centro-Oeste
+1282,Guarulhos,SP,São Paulo,Sudeste
+1283,Belo Horizonte,SP,São Paulo,Sudeste
+1284,Torres,RS,Río Grande del Sur,Sur
+1285,Cotia,SP,São Paulo,Sudeste
+1286,Jundiai,SP,São Paulo,Sudeste
+1287,Sao Paulo,SP,São Paulo,Sudeste
+1288,Blumenau,SC,Santa Catarina,Sur
+1289,Maringa,PR,Paraná,Sur
+1290,Morrinhos,GO,Goiás,Centro-Oeste
+1291,Sao Paulo,SP,São Paulo,Sudeste
+1292,Timbo,SC,Santa Catarina,Sur
+1293,Castro,PR,Paraná,Sur
+1294,Curitiba,PR,Paraná,Sur
+1295,Franca,SP,São Paulo,Sudeste
+1296,Sao Paulo,SP,São Paulo,Sudeste
+1297,Santa Maria,RS,Río Grande del Sur,Sur
+1298,Maringa,PR,Paraná,Sur
+1299,Marilia,SP,São Paulo,Sudeste
+1300,Presidente Prudente,SP,São Paulo,Sudeste
+1301,Brotas,SP,São Paulo,Sudeste
+1302,Uberlandia,MG,Minas Gerais,Sudeste
+1303,Belo Horizonte,MG,Minas Gerais,Sudeste
+1304,Sao Paulo,SP,São Paulo,Sudeste
+1305,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1306,Curitiba,PR,Paraná,Sur
+1307,Joinville,SC,Santa Catarina,Sur
+1308,Guarulhos,SP,São Paulo,Sudeste
+1309,Sao Paulo,SP,São Paulo,Sudeste
+1310,Curitiba,PR,Paraná,Sur
+1311,Sao Joaquim Da Barra,SP,São Paulo,Sudeste
+1312,Maringa,PR,Paraná,Sur
+1313,Sao Paulo,SP,São Paulo,Sudeste
+1314,Sao Paulo,SP,São Paulo,Sudeste
+1315,Palhoca,SC,Santa Catarina,Sur
+1316,Sao Paulo,SP,São Paulo,Sudeste
+1317,Belo Horizonte,MG,Minas Gerais,Sudeste
+1318,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1319,Sao Paulo,SP,São Paulo,Sudeste
+1320,Rio Claro,SP,São Paulo,Sudeste
+1321,Sao Paulo,SP,São Paulo,Sudeste
+1322,Sorocaba,SP,São Paulo,Sudeste
+1323,Flores Da Cunha,RS,Río Grande del Sur,Sur
+1324,Sao Paulo,SP,São Paulo,Sudeste
+1325,Jundiai,SP,São Paulo,Sudeste
+1326,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1327,Santos,SP,São Paulo,Sudeste
+1328,Guarulhos,SP,São Paulo,Sudeste
+1329,Sao Paulo,SP,São Paulo,Sudeste
+1330,Sao Paulo,SP,São Paulo,Sudeste
+1331,Sao Paulop,SP,São Paulo,Sudeste
+1332,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1333,Curitiba,PR,Paraná,Sur
+1334,Pinhalao,PR,Paraná,Sur
+1335,Sao Paulo,SP,São Paulo,Sudeste
+1336,Sorocaba,SP,São Paulo,Sudeste
+1337,Fernandopolis,SP,São Paulo,Sudeste
+1338,Sao Paulo,SP,São Paulo,Sudeste
+1339,Canoinhas,SC,Santa Catarina,Sur
+1340,Barretos,SP,São Paulo,Sudeste
+1341,Goiania,GO,Goiás,Centro-Oeste
+1342,Barueri,SP,São Paulo,Sudeste
+1343,S Jose Do Rio Preto,SP,São Paulo,Sudeste
+1344,Juiz De Fora,MG,Minas Gerais,Sudeste
+1345,Sao Paulo,SP,São Paulo,Sudeste
+1346,Belo Horizonte,MG,Minas Gerais,Sudeste
+1347,Birigui,SP,São Paulo,Sudeste
+1348,Jacarei,SP,São Paulo,Sudeste
+1349,Sao Paulo,SP,São Paulo,Sudeste
+1350,Franco Da Rocha,SP,São Paulo,Sudeste
+1351,Caruaru,PE,Pernambuco,Nordeste
+1352,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1353,Sao Paulo,SP,São Paulo,Sudeste
+1354,Mogi Das Cruzes,SP,São Paulo,Sudeste
+1355,Itatiba,SP,São Paulo,Sudeste
+1356,Sao Paulo,SP,São Paulo,Sudeste
+1357,Sete Lagoas,MG,Minas Gerais,Sudeste
+1358,Sao Paulo,SP,São Paulo,Sudeste
+1359,Rolandia,PR,Paraná,Sur
+1360,Porto Alegre,RS,Río Grande del Sur,Sur
+1361,Videira,SC,Santa Catarina,Sur
+1362,Curitiba,PR,Paraná,Sur
+1363,Amparo,SP,São Paulo,Sudeste
+1364,Curitiba,PR,Paraná,Sur
+1365,Penapolis,SP,São Paulo,Sudeste
+1366,Monte Alto,SP,São Paulo,Sudeste
+1367,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1368,Sao Paulo / Sao Paulo,SP,São Paulo,Sudeste
+1369,Serra Negra,SP,São Paulo,Sudeste
+1370,Tatui,SP,São Paulo,Sudeste
+1371,Videira,SC,Santa Catarina,Sur
+1372,Alambari,SP,São Paulo,Sudeste
+1373,Campinas,SP,São Paulo,Sudeste
+1374,Curitiba,PR,Paraná,Sur
+1375,Franca,SP,São Paulo,Sudeste
+1376,Mogi Das Cruzes / Sp,SP,São Paulo,Sudeste
+1377,Sao Paulo,SP,São Paulo,Sudeste
+1378,Marechal Candido Rondon,PR,Paraná,Sur
+1379,Limeira,SP,São Paulo,Sudeste
+1380,Santana De Parnaiba,SP,São Paulo,Sudeste
+1381,"Novo Hamburgo, Rio Grande Do Sul, Brasil",RS,Río Grande del Sur,Sur
+1382,Ibitinga,SP,São Paulo,Sudeste
+1383,Rio Das Pedras,SP,São Paulo,Sudeste
+1384,Claudio,MG,Minas Gerais,Sudeste
+1385,Sao Paulo,SP,São Paulo,Sudeste
+1386,Araguari,MG,Minas Gerais,Sudeste
+1387,Mineiros Do Tiete,SP,São Paulo,Sudeste
+1388,Limeira,SP,São Paulo,Sudeste
+1389,Sao Paulo,SP,São Paulo,Sudeste
+1390,Cascavel,PR,Paraná,Sur
+1391,Guarulhos,SP,São Paulo,Sudeste
+1392,Sao Paulo,SP,São Paulo,Sudeste
+1393,Rio Claro,SP,São Paulo,Sudeste
+1394,Sao Carlos,SP,São Paulo,Sudeste
+1395,Lages - Sc,SC,Santa Catarina,Sur
+1396,Araras,SP,São Paulo,Sudeste
+1397,Brasilia,DF,Distrito Federal,Centro-Oeste
+1398,Lagoa Santa,MG,Minas Gerais,Sudeste
+1399,Campina Grande,PB,Paraíba,Nordeste
+1400,Curitiba,PR,Paraná,Sur
+1401,Campinas,SP,São Paulo,Sudeste
+1402,Sao Carlos,SP,São Paulo,Sudeste
+1403,Caxias Do Sul,SP,São Paulo,Sudeste
+1404,Cambe,PR,Paraná,Sur
+1405,Santo Andre,SP,São Paulo,Sudeste
+1406,Colombo,PR,Paraná,Sur
+1407,Sao Paulo,SP,São Paulo,Sudeste
+1408,Ibitinga,SP,São Paulo,Sudeste
+1409,Vitoria De Santo Antao,PE,Pernambuco,Nordeste
+1410,Sao Paulo,SP,São Paulo,Sudeste
+1411,Santos,SP,São Paulo,Sudeste
+1412,Guarulhos,SP,São Paulo,Sudeste
+1413,Sao Paulo,SP,São Paulo,Sudeste
+1414,Sao Paulo,SP,São Paulo,Sudeste
+1415,Mogi Guacu,SP,São Paulo,Sudeste
+1416,Goiania,GO,Goiás,Centro-Oeste
+1417,Ribeirao Pires,SP,São Paulo,Sudeste
+1418,Campinas,SP,São Paulo,Sudeste
+1419,Brasilia,DF,Distrito Federal,Centro-Oeste
+1420,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1421,Caxias Do Sul,RS,Río Grande del Sur,Sur
+1422,Salvador,BA,Bahía,Nordeste
+1423,Goiania,GO,Goiás,Centro-Oeste
+1424,Maua,SP,São Paulo,Sudeste
+1425,Sao Paulo,SP,São Paulo,Sudeste
+1426,Londrina,PR,Paraná,Sur
+1427,Itu,SP,São Paulo,Sudeste
+1428,Guarulhos,SP,São Paulo,Sudeste
+1429,Guarulhos,SP,São Paulo,Sudeste
+1430,Birigui,SP,São Paulo,Sudeste
+1431,Sao Paulo,SP,São Paulo,Sudeste
+1432,Brasilia,DF,Distrito Federal,Centro-Oeste
+1433,Ribeirao Preto,SP,São Paulo,Sudeste
+1434,Sorocaba,SP,São Paulo,Sudeste
+1435,Sao Paulo,SP,São Paulo,Sudeste
+1436,Curitiba,PR,Paraná,Sur
+1437,Xaxim,SC,Santa Catarina,Sur
+1438,Sao Paulo,SP,São Paulo,Sudeste
+1439,Sao Paulo,SP,São Paulo,Sudeste
+1440,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+1441,Curitiba,PR,Paraná,Sur
+1442,Guarulhos,SP,São Paulo,Sudeste
+1443,Sao Paulo,SP,São Paulo,Sudeste
+1444,Sao Paulo,SP,São Paulo,Sudeste
+1445,Diadema,SP,São Paulo,Sudeste
+1446,Lajeado,RS,Río Grande del Sur,Sur
+1447,Brasilia,DF,Distrito Federal,Centro-Oeste
+1448,Campos Dos Goytacazes,RJ,Río de Janeiro,Sudeste
+1449,Osasco,SP,São Paulo,Sudeste
+1450,Araraquara,SP,São Paulo,Sudeste
+1451,Campinas,SP,São Paulo,Sudeste
+1452,Campinas,SP,São Paulo,Sudeste
+1453,Sao Paulo,SP,São Paulo,Sudeste
+1454,Recife,PE,Pernambuco,Nordeste
+1455,Bento Goncalves,RS,Río Grande del Sur,Sur
+1456,Sao Paulo,SP,São Paulo,Sudeste
+1457,Sao Paulo,SP,São Paulo,Sudeste
+1458,Bauru,SP,São Paulo,Sudeste
+1459,Mogi Das Cruzes,SP,São Paulo,Sudeste
+1460,Marilia,SP,São Paulo,Sudeste
+1461,Santa Cruz Do Sul,RS,Río Grande del Sur,Sur
+1462,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1463,Ribeirao Preto,SP,São Paulo,Sudeste
+1464,Araraquara,SP,São Paulo,Sudeste
+1465,Curitiba,PR,Paraná,Sur
+1466,Sao Paulo,SP,São Paulo,Sudeste
+1467,Sao Paulo,SP,São Paulo,Sudeste
+1468,Cariacica / Es,ES,Espírito Santo,Sudeste
+1469,Sao Paulo,SP,São Paulo,Sudeste
+1470,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1471,Cascavel,PR,Paraná,Sur
+1472,Rio Claro,SP,São Paulo,Sudeste
+1473,Bauru,SP,São Paulo,Sudeste
+1474,Sao Paulo,SP,São Paulo,Sudeste
+1475,Jacutinga,MG,Minas Gerais,Sudeste
+1476,Curitiba,PR,Paraná,Sur
+1477,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1478,Sao Paulo,SP,São Paulo,Sudeste
+1479,Francisco Beltrao,PR,Paraná,Sur
+1480,Mesquita,RJ,Río de Janeiro,Sudeste
+1481,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1482,Laranjal Paulista,SP,São Paulo,Sudeste
+1483,Catanduva,SP,São Paulo,Sudeste
+1484,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1485,Ibitinga,SP,São Paulo,Sudeste
+1486,Rio Bonito,SP,São Paulo,Sudeste
+1487,Sao Paulo,SP,São Paulo,Sudeste
+1488,Bauru,SP,São Paulo,Sudeste
+1489,Sao Paulo,SP,São Paulo,Sudeste
+1490,Braganca Paulista,SP,São Paulo,Sudeste
+1491,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1492,Sao Paulo,SP,São Paulo,Sudeste
+1493,Tambau,SP,São Paulo,Sudeste
+1494,Goiania,GO,Goiás,Centro-Oeste
+1495,Osasco,SP,São Paulo,Sudeste
+1496,Tubarao,SC,Santa Catarina,Sur
+1497,Loanda,PR,Paraná,Sur
+1498,Sao Paulo,SP,São Paulo,Sudeste
+1499,Bauru,SP,São Paulo,Sudeste
+1500,Sao Paulo,SP,São Paulo,Sudeste
+1501,Boituva,SP,São Paulo,Sudeste
+1502,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1503,Sao Roque,SP,São Paulo,Sudeste
+1504,Campinas,SP,São Paulo,Sudeste
+1505,Sao Goncalo,RJ,Río de Janeiro,Sudeste
+1506,Picarras,SC,Santa Catarina,Sur
+1507,Sao Paulo,SP,São Paulo,Sudeste
+1508,Itaquaquecetuba,SP,São Paulo,Sudeste
+1509,Garca,SP,São Paulo,Sudeste
+1510,Sao Paulo,SP,São Paulo,Sudeste
+1511,Sete Lagoas,MG,Minas Gerais,Sudeste
+1512,Sao Paulo,SP,São Paulo,Sudeste
+1513,Ribeirao Preto,SP,São Paulo,Sudeste
+1514,Barra Velha,SC,Santa Catarina,Sur
+1515,Mogi Das Cruzes,SP,São Paulo,Sudeste
+1516,Campo Grande,MS,Mato Grosso do Sul,Centro-Oeste
+1517,Sao Paulo,SP,São Paulo,Sudeste
+1518,Sao Paulo,SP,São Paulo,Sudeste
+1519,Ibitinga,SP,São Paulo,Sudeste
+1520,Sao Paulo,SP,São Paulo,Sudeste
+1521,Guaruja,SP,São Paulo,Sudeste
+1522,Tanabi,SP,São Paulo,Sudeste
+1523,Sao Paulo,SP,São Paulo,Sudeste
+1524,Dores De Campos,MG,Minas Gerais,Sudeste
+1525,Sao Paulo,SP,São Paulo,Sudeste
+1526,Cascavel,PR,Paraná,Sur
+1527,Campo Grande,MS,Mato Grosso do Sul,Centro-Oeste
+1528,Franca,SP,São Paulo,Sudeste
+1529,Belo Horizonte,MG,Minas Gerais,Sudeste
+1530,Cambe,PR,Paraná,Sur
+1531,Sao Paulo,SP,São Paulo,Sudeste
+1532,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1533,Barueri,SP,São Paulo,Sudeste
+1534,Sao Paulo,SP,São Paulo,Sudeste
+1535,Belo Horizonte,MG,Minas Gerais,Sudeste
+1536,Brasilia,DF,Distrito Federal,Centro-Oeste
+1537,Campinas,SP,São Paulo,Sudeste
+1538,Sao Paulo,SP,São Paulo,Sudeste
+1539,Criciuma,SC,Santa Catarina,Sur
+1540,Sao Paulo,SP,São Paulo,Sudeste
+1541,Valinhos,SP,São Paulo,Sudeste
+1542,Rio Claro,SP,São Paulo,Sudeste
+1543,Jacarei / Sao Paulo,SP,São Paulo,Sudeste
+1544,Mogi Mirim,SP,São Paulo,Sudeste
+1545,Guarulhos,SP,São Paulo,Sudeste
+1546,Toledo,PR,Paraná,Sur
+1547,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1548,Guarulhos,SP,São Paulo,Sudeste
+1549,Jaragua Do Sul,SC,Santa Catarina,Sur
+1550,Taboao Da Serra,SP,São Paulo,Sudeste
+1551,Maringa,PR,Paraná,Sur
+1552,Blumenau,SP,São Paulo,Sudeste
+1553,Sao Paulo,SP,São Paulo,Sudeste
+1554,Sao Paulo - Sp,SP,São Paulo,Sudeste
+1555,Sao Paulo,SP,São Paulo,Sudeste
+1556,Londrina,PR,Paraná,Sur
+1557,Sao Paulo,SP,São Paulo,Sudeste
+1558,Pinhais,PR,Paraná,Sur
+1559,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1560,Florianopolis,SC,Santa Catarina,Sur
+1561,Jundiai,SP,São Paulo,Sudeste
+1562,Sao Carlos,SP,São Paulo,Sudeste
+1563,Ibitinga,SP,São Paulo,Sudeste
+1564,Bauru,SP,São Paulo,Sudeste
+1565,Sorocaba,SP,São Paulo,Sudeste
+1566,Tiete,SP,São Paulo,Sudeste
+1567,Tabao Da Serra,SP,São Paulo,Sudeste
+1568,Sao Paulo,SP,São Paulo,Sudeste
+1569,Sao Jose Dos Pinhais,PR,Paraná,Sur
+1570,Divinopolis,MG,Minas Gerais,Sudeste
+1571,Presidente Prudente,SP,São Paulo,Sudeste
+1572,Sao Paulo,SP,São Paulo,Sudeste
+1573,Maringa,PR,Paraná,Sur
+1574,Sao Paulo,SP,São Paulo,Sudeste
+1575,Tres Rios,RJ,Río de Janeiro,Sudeste
+1576,Mogi Guacu,SP,São Paulo,Sudeste
+1577,Balneario Camboriu,SC,Santa Catarina,Sur
+1578,Curitiba,PR,Paraná,Sur
+1579,Sao Paulo,SP,São Paulo,Sudeste
+1580,Marilia,SP,São Paulo,Sudeste
+1581,Caxias Do Sul,RS,Río Grande del Sur,Sur
+1582,Sao Paulo,SP,São Paulo,Sudeste
+1583,Sao Paulo,SP,São Paulo,Sudeste
+1584,Sao Paulo,SP,São Paulo,Sudeste
+1585,Araraquara,SP,São Paulo,Sudeste
+1586,Sao Paulo,SP,São Paulo,Sudeste
+1587,Sao Paulo,SP,São Paulo,Sudeste
+1588,Santa Terezinha De Itaipu,PR,Paraná,Sur
+1589,Itajai,SC,Santa Catarina,Sur
+1590,Amparo,SP,São Paulo,Sudeste
+1591,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1592,Sao Carlos,SP,São Paulo,Sudeste
+1593,Francisco Beltrao,PR,Paraná,Sur
+1594,Vila Velha,SP,São Paulo,Sudeste
+1595,Cotia,SP,São Paulo,Sudeste
+1596,Florianopolis,SC,Santa Catarina,Sur
+1597,Mage,RJ,Río de Janeiro,Sudeste
+1598,Ribeirao Preto,SP,São Paulo,Sudeste
+1599,Congonhal,MG,Minas Gerais,Sudeste
+1600,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1601,Campo Bom,RS,Río Grande del Sur,Sur
+1602,Sao Paulo,SP,São Paulo,Sudeste
+1603,Curitiba,PR,Paraná,Sur
+1604,Osasco,SP,São Paulo,Sudeste
+1605,Cascavel,PR,Paraná,Sur
+1606,Atibaia,SP,São Paulo,Sudeste
+1607,Sao Paulo,SP,São Paulo,Sudeste
+1608,Lencois Paulista,SP,São Paulo,Sudeste
+1609,Itatiba,SP,São Paulo,Sudeste
+1610,Guarulhos,SP,São Paulo,Sudeste
+1611,Barra Mansa,RJ,Río de Janeiro,Sudeste
+1612,Belo Horizonte,MG,Minas Gerais,Sudeste
+1613,Itapema,SC,Santa Catarina,Sur
+1614,Sao Paulo,SP,São Paulo,Sudeste
+1615,Sao Paulo,SP,São Paulo,Sudeste
+1616,Garopaba,SC,Santa Catarina,Sur
+1617,Goiania,GO,Goiás,Centro-Oeste
+1618,Ribeirao Preto,SP,São Paulo,Sudeste
+1619,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1620,Jacarei,SP,São Paulo,Sudeste
+1621,Arapongas,PR,Paraná,Sur
+1622,Franca,SP,São Paulo,Sudeste
+1623,Viamao,RS,Río Grande del Sur,Sur
+1624,Blumenau,SC,Santa Catarina,Sur
+1625,Palhoca,SC,Santa Catarina,Sur
+1626,Pocos De Caldas,MG,Minas Gerais,Sudeste
+1627,Porto Alegre,RS,Río Grande del Sur,Sur
+1628,Santo Andre,SP,São Paulo,Sudeste
+1629,Sao Paulo,SP,São Paulo,Sudeste
+1630,Guaimbe,SP,São Paulo,Sudeste
+1631,Suzano,SP,São Paulo,Sudeste
+1632,Sao Paulo,SP,São Paulo,Sudeste
+1633,Sao Paulo,SP,São Paulo,Sudeste
+1634,Nhandeara,SP,São Paulo,Sudeste
+1635,Sao Paulo,SP,São Paulo,Sudeste
+1636,Bom Jesus Dos Perdoes,SP,São Paulo,Sudeste
+1637,Belo Horizont,MG,Minas Gerais,Sudeste
+1638,Curitiba,PR,Paraná,Sur
+1639,Maringa,PR,Paraná,Sur
+1640,Braco Do Norte,SC,Santa Catarina,Sur
+1641,Lencois Paulista,SP,São Paulo,Sudeste
+1642,Sao Paulo,SP,São Paulo,Sudeste
+1643,Taboao Da Serra,SP,São Paulo,Sudeste
+1644,Brusque,SC,Santa Catarina,Sur
+1645,Sao Carlos,SP,São Paulo,Sudeste
+1646,Guaratuba,PR,Paraná,Sur
+1647,Sao Paulo,SP,São Paulo,Sudeste
+1648,Sao Paulo,SP,São Paulo,Sudeste
+1649,Sao Paulo,SP,São Paulo,Sudeste
+1650,Ribeirao Preto,SP,São Paulo,Sudeste
+1651,Sao Paulo,SP,São Paulo,Sudeste
+1652,Brasilia,DF,Distrito Federal,Centro-Oeste
+1653,Sao Paulo,SP,São Paulo,Sudeste
+1654,Sao Paulo,SP,São Paulo,Sudeste
+1655,Osasco,SP,São Paulo,Sudeste
+1656,Sao Paulo,SP,São Paulo,Sudeste
+1657,Maua/Sao Paulo,SP,São Paulo,Sudeste
+1658,Londrina,PR,Paraná,Sur
+1659,Vassouras,RJ,Río de Janeiro,Sudeste
+1660,Sao Paulo,SP,São Paulo,Sudeste
+1661,Sao  Jose Dos Pinhais,PR,Paraná,Sur
+1662,Jaci,SP,São Paulo,Sudeste
+1663,Curitiba,PR,Paraná,Sur
+1664,Sao Paulo,SP,São Paulo,Sudeste
+1665,Curitiba,PR,Paraná,Sur
+1666,Sao Paulo,SP,São Paulo,Sudeste
+1667,Presidente Prudente,SP,São Paulo,Sudeste
+1668,Curitiba,PR,Paraná,Sur
+1669,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1670,Contagem,MG,Minas Gerais,Sudeste
+1671,Goiania,GO,Goiás,Centro-Oeste
+1672,Navegantes,SC,Santa Catarina,Sur
+1673,Goioere,SP,São Paulo,Sudeste
+1674,Sao Goncalo,RJ,Río de Janeiro,Sudeste
+1675,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1676,Fazenda Rio Grande,PR,Paraná,Sur
+1677,Sao Paulo,SP,São Paulo,Sudeste
+1678,Osasco,SP,São Paulo,Sudeste
+1679,Sao Paulo,SP,São Paulo,Sudeste
+1680,Londrina,PR,Paraná,Sur
+1681,Mesquita,RJ,Río de Janeiro,Sudeste
+1682,Assis,SP,São Paulo,Sudeste
+1683,Tres De Maio,RS,Río Grande del Sur,Sur
+1684,Sao Paulo,SP,São Paulo,Sudeste
+1685,Sao Paulo,SP,São Paulo,Sudeste
+1686,Sumare,SP,São Paulo,Sudeste
+1687,Blumenau,SC,Santa Catarina,Sur
+1688,Praia Grande,SP,São Paulo,Sudeste
+1689,Belo Horizonte,MG,Minas Gerais,Sudeste
+1690,Indaiatuba,SP,São Paulo,Sudeste
+1691,Horizontina,RS,Río Grande del Sur,Sur
+1692,Carapicuiba,SP,São Paulo,Sudeste
+1693,Campo Largo,PR,Paraná,Sur
+1694,Maua,SP,São Paulo,Sudeste
+1695,Anapolis,GO,Goiás,Centro-Oeste
+1696,Jaragua Do Sul,SC,Santa Catarina,Sur
+1697,Andradas,MG,Minas Gerais,Sudeste
+1698,Rio Claro,SP,São Paulo,Sudeste
+1699,Sao Jose,SC,Santa Catarina,Sur
+1700,Campinas,SP,São Paulo,Sudeste
+1701,Caucaia,CE,Ceará,Nordeste
+1702,Sao Roque,SP,São Paulo,Sudeste
+1703,Sao Paulo,SP,São Paulo,Sudeste
+1704,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+1705,Sao Paulo,SP,São Paulo,Sudeste
+1706,Paulo Lopes,SC,Santa Catarina,Sur
+1707,Sao Paulo,SP,São Paulo,Sudeste
+1708,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1709,Curitiba,PR,Paraná,Sur
+1710,Mirassol,SP,São Paulo,Sudeste
+1711,Campinas,SP,São Paulo,Sudeste
+1712,Sao Paulo,SP,São Paulo,Sudeste
+1713,Porto Alegre,RS,Río Grande del Sur,Sur
+1714,Juiz De Fora,MG,Minas Gerais,Sudeste
+1715,Araguari,MG,Minas Gerais,Sudeste
+1716,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1717,Sao Goncalo,RJ,Río de Janeiro,Sudeste
+1718,Sorocaba,SP,São Paulo,Sudeste
+1719,Cacador,SC,Santa Catarina,Sur
+1720,Criciuma,SC,Santa Catarina,Sur
+1721,Blumenau,SC,Santa Catarina,Sur
+1722,Sao Paulo,SP,São Paulo,Sudeste
+1723,Barueri,SP,São Paulo,Sudeste
+1724,Sao Paulo,SP,São Paulo,Sudeste
+1725,Pirituba,SP,São Paulo,Sudeste
+1726,Ipatinga,MG,Minas Gerais,Sudeste
+1727,Ribeirao Preto,SP,São Paulo,Sudeste
+1728,Tiradentes,MG,Minas Gerais,Sudeste
+1729,Toledo,PR,Paraná,Sur
+1730,Sao Paulo,SP,São Paulo,Sudeste
+1731,Santo Andre,SP,São Paulo,Sudeste
+1732,Sorocaba,SP,São Paulo,Sudeste
+1733,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1734,Sao Paulo,SP,São Paulo,Sudeste
+1735,Paulo Lopes,SC,Santa Catarina,Sur
+1736,Laranjal Paulista,SP,São Paulo,Sudeste
+1737,Marilia,SP,São Paulo,Sudeste
+1738,Sao Paulo,SP,São Paulo,Sudeste
+1739,Sao Paulo,SP,São Paulo,Sudeste
+1740,Salto,SP,São Paulo,Sudeste
+1741,Porto Alegre,RS,Río Grande del Sur,Sur
+1742,Mogi Guacu,SP,São Paulo,Sudeste
+1743,Sao Paulo,SP,São Paulo,Sudeste
+1744,Conchal,SP,São Paulo,Sudeste
+1745,Curitiba,PR,Paraná,Sur
+1746,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1747,Blumenau,SC,Santa Catarina,Sur
+1748,Amparo,SP,São Paulo,Sudeste
+1749,Maringa,PR,Paraná,Sur
+1750,Blumenau,SC,Santa Catarina,Sur
+1751,Sorocaba,SP,São Paulo,Sudeste
+1752,Curitiba,PR,Paraná,Sur
+1753,Sao Paulo,SP,São Paulo,Sudeste
+1754,Valinhos,SP,São Paulo,Sudeste
+1755,Rodeio,SC,Santa Catarina,Sur
+1756,Tubarao,SC,Santa Catarina,Sur
+1757,Barra Mansa,RJ,Río de Janeiro,Sudeste
+1758,Sao Paulo,SP,São Paulo,Sudeste
+1759,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1760,Sao Paulo,SP,São Paulo,Sudeste
+1761,Palhoca,SC,Santa Catarina,Sur
+1762,Londrina,PR,Paraná,Sur
+1763,Sao Paulo,SP,São Paulo,Sudeste
+1764,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+1765,Sao Paulo,SP,São Paulo,Sudeste
+1766,Londrina,PR,Paraná,Sur
+1767,Curitiba,PR,Paraná,Sur
+1768,Curitiba,PR,Paraná,Sur
+1769,Conselheiro Lafaiete,MG,Minas Gerais,Sudeste
+1770,Mairipora,SP,São Paulo,Sudeste
+1771,Sao Paulo,SP,São Paulo,Sudeste
+1772,Belo Horizonte,MG,Minas Gerais,Sudeste
+1773,Viamao,RS,Río Grande del Sur,Sur
+1774,Sao Paulo,SP,São Paulo,Sudeste
+1775,Uberlandia,MG,Minas Gerais,Sudeste
+1776,Porto Alegre,SP,São Paulo,Sudeste
+1777,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1778,Santo Andre,SP,São Paulo,Sudeste
+1779,Guarulhos,SP,São Paulo,Sudeste
+1780,Sorocaba,SP,São Paulo,Sudeste
+1781,Clementina,SP,São Paulo,Sudeste
+1782,Sao Roque,SP,São Paulo,Sudeste
+1783,Votuporanga,SP,São Paulo,Sudeste
+1784,Ibitinga,SP,São Paulo,Sudeste
+1785,Sao Paulo,SP,São Paulo,Sudeste
+1786,Sao Paulo,SP,São Paulo,Sudeste
+1787,Sao Paulo,SP,São Paulo,Sudeste
+1788,Joao Monlevade,MG,Minas Gerais,Sudeste
+1789,Apucarana,PR,Paraná,Sur
+1790,Sao Paulo,SP,São Paulo,Sudeste
+1791,Sao Paulo,SP,São Paulo,Sudeste
+1792,Varginha,MG,Minas Gerais,Sudeste
+1793,Sao Paulo,SP,São Paulo,Sudeste
+1794,Sao Paulo,SP,São Paulo,Sudeste
+1795,Palotina,PR,Paraná,Sur
+1796,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1797,Limeira,SP,São Paulo,Sudeste
+1798,Borda Da Mata,MG,Minas Gerais,Sudeste
+1799,Sao Paulo,SP,São Paulo,Sudeste
+1800,Umuarama,PR,Paraná,Sur
+1801,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1802,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1803,Sao Paulo,SP,São Paulo,Sudeste
+1804,Sao Paulo,SP,São Paulo,Sudeste
+1805,Diadema,SP,São Paulo,Sudeste
+1806,Sao Paulo,SP,São Paulo,Sudeste
+1807,Ibia,MG,Minas Gerais,Sudeste
+1808,Sao Paulo,SP,São Paulo,Sudeste
+1809,Erechim,RS,Río Grande del Sur,Sur
+1810,Bom Jardim,RJ,Río de Janeiro,Sudeste
+1811,Cravinhos,SP,São Paulo,Sudeste
+1812,Brusque,SC,Santa Catarina,Sur
+1813,Claudio,MG,Minas Gerais,Sudeste
+1814,Araraquara,SP,São Paulo,Sudeste
+1815,Sao Paulo,SP,São Paulo,Sudeste
+1816,Tabatinga,SP,São Paulo,Sudeste
+1817,Sao Paulo,SP,São Paulo,Sudeste
+1818,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1819,Sao Paulo,SP,São Paulo,Sudeste
+1820,Lorena,SP,São Paulo,Sudeste
+1821,Rio Verde,GO,Goiás,Centro-Oeste
+1822,Rio Claro,SP,São Paulo,Sudeste
+1823,Ao Bernardo Do Campo,SP,São Paulo,Sudeste
+1824,Americana,SP,São Paulo,Sudeste
+1825,Campo Largo,PR,Paraná,Sur
+1826,Sao Joao Del Rei,MG,Minas Gerais,Sudeste
+1827,Curitiba,PR,Paraná,Sur
+1828,Sao Paulo,SP,São Paulo,Sudeste
+1829,Sarandi,PR,Paraná,Sur
+1830,Sao Paulo,SP,São Paulo,Sudeste
+1831,Macae,RJ,Río de Janeiro,Sudeste
+1832,Cuiaba,MT,Mato Grosso,Centro-Oeste
+1833,Maringa,PR,Paraná,Sur
+1834,Jaguariuna,SP,São Paulo,Sudeste
+1835,Tupa,SP,São Paulo,Sudeste
+1836,Sao Paulo,SP,São Paulo,Sudeste
+1837,Sao Paulo,SP,São Paulo,Sudeste
+1838,Sao Paulo,SP,São Paulo,Sudeste
+1839,Sao Paulo,SP,São Paulo,Sudeste
+1840,Franca,SP,São Paulo,Sudeste
+1841,Catanduva,SP,São Paulo,Sudeste
+1842,Catanduva,SP,São Paulo,Sudeste
+1843,Belford Roxo,RJ,Río de Janeiro,Sudeste
+1844,Luziania,GO,Goiás,Centro-Oeste
+1845,Muriae,MG,Minas Gerais,Sudeste
+1846,Jaragua,GO,Goiás,Centro-Oeste
+1847,Sao Paulo,SP,São Paulo,Sudeste
+1848,Fazenda Rio Grande,PR,Paraná,Sur
+1849,Janauba,MG,Minas Gerais,Sudeste
+1850,Sao Paulo,SP,São Paulo,Sudeste
+1851,Vicente De Carvalho,SP,São Paulo,Sudeste
+1852,Montes Claros,MG,Minas Gerais,Sudeste
+1853,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1854,Pitanga,PR,Paraná,Sur
+1855,Santos,SP,São Paulo,Sudeste
+1856,Sao Paulo,SP,São Paulo,Sudeste
+1857,Boituva,SP,São Paulo,Sudeste
+1858,Sao Jose Dos Pinhais,PR,Paraná,Sur
+1859,Indaiatuba,SP,São Paulo,Sudeste
+1860,Sao Paulo,SP,São Paulo,Sudeste
+1861,Blumenau,SC,Santa Catarina,Sur
+1862,Contagem,MG,Minas Gerais,Sudeste
+1863,Coxim,MS,Mato Grosso do Sul,Centro-Oeste
+1864,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1865,Praia Grande,SP,São Paulo,Sudeste
+1866,Sao Paulo,SP,São Paulo,Sudeste
+1867,Carmo Da Mata,MG,Minas Gerais,Sudeste
+1868,Caxias Do Sul,RS,Río Grande del Sur,Sur
+1869,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1870,Loanda,PR,Paraná,Sur
+1871,Curitiba,PR,Paraná,Sur
+1872,Camanducaia,MG,Minas Gerais,Sudeste
+1873,Osasco,SP,São Paulo,Sudeste
+1874,Birigui,SP,São Paulo,Sudeste
+1875,Araucaria,PR,Paraná,Sur
+1876,Franca,SP,São Paulo,Sudeste
+1877,Ibitinga,SP,São Paulo,Sudeste
+1878,Sao Paulo,SP,São Paulo,Sudeste
+1879,Leme,SP,São Paulo,Sudeste
+1880,Sorocaba,SP,São Paulo,Sudeste
+1881,Florianopolis,SP,São Paulo,Sudeste
+1882,Aparecida De Goiania,GO,Goiás,Centro-Oeste
+1883,Curitiba,PR,Paraná,Sur
+1884,Ribeirao Preto,SP,São Paulo,Sudeste
+1885,Franca,SP,São Paulo,Sudeste
+1886,Osasco,SP,São Paulo,Sudeste
+1887,Votuporanga,SP,São Paulo,Sudeste
+1888,Sao Paulo,SP,São Paulo,Sudeste
+1889,Sao Paulo,SP,São Paulo,Sudeste
+1890,Foz Do Iguacu,PR,Paraná,Sur
+1891,Santa Rita Do Sapucai,MG,Minas Gerais,Sudeste
+1892,Joinville,SC,Santa Catarina,Sur
+1893,Sao Leopoldo,RS,Río Grande del Sur,Sur
+1894,Ribeirao Preto,SP,São Paulo,Sudeste
+1895,Taubate,SP,São Paulo,Sudeste
+1896,Mirandopolis,SP,São Paulo,Sudeste
+1897,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1898,Sao Paulo,SP,São Paulo,Sudeste
+1899,Sao Carlos,SP,São Paulo,Sudeste
+1900,Contagem,MG,Minas Gerais,Sudeste
+1901,Sao Paulo,SP,São Paulo,Sudeste
+1902,Ibitinga,SP,São Paulo,Sudeste
+1903,Taubate,SP,São Paulo,Sudeste
+1904,Sao Paulo,SP,São Paulo,Sudeste
+1905,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1906,Sao Paulo,SP,São Paulo,Sudeste
+1907,Belo Horizonte,MG,Minas Gerais,Sudeste
+1908,Sao Paulo,SP,São Paulo,Sudeste
+1909,Bofete,SP,São Paulo,Sudeste
+1910,Nova Iguacu,RJ,Río de Janeiro,Sudeste
+1911,Franca,SP,São Paulo,Sudeste
+1912,Divinopolis,MG,Minas Gerais,Sudeste
+1913,Sao Paulo,SP,São Paulo,Sudeste
+1914,Sao Paulo,SP,São Paulo,Sudeste
+1915,Sapiranga,RS,Río Grande del Sur,Sur
+1916,Curitiba,PR,Paraná,Sur
+1917,Ferraz De Vasconcelos,SP,São Paulo,Sudeste
+1918,Sao Jose Dos Pinhais,PR,Paraná,Sur
+1919,Jundiai,SP,São Paulo,Sudeste
+1920,Ilicinea,MG,Minas Gerais,Sudeste
+1921,Indaiatuba,SP,São Paulo,Sudeste
+1922,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1923,Joinville,SC,Santa Catarina,Sur
+1924,Pinhais,SP,São Paulo,Sudeste
+1925,Sorocaba,SP,São Paulo,Sudeste
+1926,Jundiai,SP,São Paulo,Sudeste
+1927,Sao Paulo,SP,São Paulo,Sudeste
+1928,Sorocaba,SP,São Paulo,Sudeste
+1929,Carapicuiba / Sao Paulo,SP,São Paulo,Sudeste
+1930,Pinhais,PR,Paraná,Sur
+1931,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+1932,Maringa,PR,Paraná,Sur
+1933,Araraquara,SP,São Paulo,Sudeste
+1934,Santana De Parnaiba,SP,São Paulo,Sudeste
+1935,Porto Alegre,RS,Río Grande del Sur,Sur
+1936,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1937,Cafelandia,SP,São Paulo,Sudeste
+1938,Sao Paulo,SP,São Paulo,Sudeste
+1939,Osasco,SP,São Paulo,Sudeste
+1940,Barra Mansa,RJ,Río de Janeiro,Sudeste
+1941,Sao Paulo,SP,São Paulo,Sudeste
+1942,Miguelopolis,SP,São Paulo,Sudeste
+1943,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1944,Florianopolis,SC,Santa Catarina,Sur
+1945,Curitiba,SP,São Paulo,Sudeste
+1946,Sao Paulo,SP,São Paulo,Sudeste
+1947,Cariacica,ES,Espírito Santo,Sudeste
+1948,Novo Hamburgo,RS,Río Grande del Sur,Sur
+1949,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+1950,Barueri,SP,São Paulo,Sudeste
+1951,Ribeirao Preto,SP,São Paulo,Sudeste
+1952,Sao Paulo,SP,São Paulo,Sudeste
+1953,Joinville,SC,Santa Catarina,Sur
+1954,Sao Bernardo Do Capo,SP,São Paulo,Sudeste
+1955,Orlandia,SP,São Paulo,Sudeste
+1956,Salvador,BA,Bahía,Nordeste
+1957,Ibitinga,SP,São Paulo,Sudeste
+1958,Curitiba,PR,Paraná,Sur
+1959,SãO Paulo,SP,São Paulo,Sudeste
+1960,Sao Paulo,SP,São Paulo,Sudeste
+1961,Sao Paulo,SP,São Paulo,Sudeste
+1962,Sao Paulo,SP,São Paulo,Sudeste
+1963,Curitiba,PR,Paraná,Sur
+1964,Franca,SP,São Paulo,Sudeste
+1965,Porto Alegre,RS,Río Grande del Sur,Sur
+1966,Mirassol,SP,São Paulo,Sudeste
+1967,Sao Paulo,SP,São Paulo,Sudeste
+1968,Blumenau,SC,Santa Catarina,Sur
+1969,Sao Paulo,SP,São Paulo,Sudeste
+1970,Florianopolis,SC,Santa Catarina,Sur
+1971,Sumare,SP,São Paulo,Sudeste
+1972,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+1973,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+1974,Sao Paulo,SP,São Paulo,Sudeste
+1975,Ji Parana,RO,Rondônia,Norte
+1976,Uberlandia,MG,Minas Gerais,Sudeste
+1977,Joinville,SC,Santa Catarina,Sur
+1978,Itajai,SC,Santa Catarina,Sur
+1979,Socorro,SP,São Paulo,Sudeste
+1980,Sao Paulo,SP,São Paulo,Sudeste
+1981,Campo Mourao,PR,Paraná,Sur
+1982,Caruaru,PE,Pernambuco,Nordeste
+1983,Sao Paulo,SP,São Paulo,Sudeste
+1984,Jarinu,SP,São Paulo,Sudeste
+1985,Niteroi,RJ,Río de Janeiro,Sudeste
+1986,Sao Paulo,SP,São Paulo,Sudeste
+1987,Sao Paulo,SP,São Paulo,Sudeste
+1988,Sao Paulo,SP,São Paulo,Sudeste
+1989,Presidente Prudente,SP,São Paulo,Sudeste
+1990,Carapicuiba,SP,São Paulo,Sudeste
+1991,Mamanguape,PB,Paraíba,Nordeste
+1992,Franca,SP,São Paulo,Sudeste
+1993,Mandaguari,PR,Paraná,Sur
+1994,Flores Da Cunha,RS,Río Grande del Sur,Sur
+1995,Marilia,SP,São Paulo,Sudeste
+1996,Itirapina,SP,São Paulo,Sudeste
+1997,Sao Paulo,SP,São Paulo,Sudeste
+1998,Barretos,SP,São Paulo,Sudeste
+1999,Mogi Das Cruzes,SP,São Paulo,Sudeste
+2000,Sao Paulo,SP,São Paulo,Sudeste
+2001,Sao Paulo,SP,São Paulo,Sudeste
+2002,Vila Velha,ES,Espírito Santo,Sudeste
+2003,Itaquaquecetuba,SP,São Paulo,Sudeste
+2004,Serra,ES,Espírito Santo,Sudeste
+2005,Sao Ludgero,SC,Santa Catarina,Sur
+2006,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2007,Umuarama,PR,Paraná,Sur
+2008,Limeira,SP,São Paulo,Sudeste
+2009,Ponta Grossa,PR,Paraná,Sur
+2010,Nilopolis,RJ,Río de Janeiro,Sudeste
+2011,Prados,MG,Minas Gerais,Sudeste
+2012,Batatais,SP,São Paulo,Sudeste
+2013,Santo Andre,SP,São Paulo,Sudeste
+2014,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2015,Jundiai,SP,São Paulo,Sudeste
+2016,Sao Paulo,SP,São Paulo,Sudeste
+2017,Sao Paulo,SP,São Paulo,Sudeste
+2018,Curitiba,PR,Paraná,Sur
+2019,Betim,MG,Minas Gerais,Sudeste
+2020,Uberlandia,MG,Minas Gerais,Sudeste
+2021,Sao Paulo,SP,São Paulo,Sudeste
+2022,Goiania,GO,Goiás,Centro-Oeste
+2023,Santo Andre,SP,São Paulo,Sudeste
+2024,Belo Horizonte,MG,Minas Gerais,Sudeste
+2025,Sao Jose Dos Pinhas,PR,Paraná,Sur
+2026,Timbo,SC,Santa Catarina,Sur
+2027,Sao Jose,SC,Santa Catarina,Sur
+2028,Tatui,SP,São Paulo,Sudeste
+2029,Colorado,PR,Paraná,Sur
+2030,Tupa,SP,São Paulo,Sudeste
+2031,Sao Paulo,SP,São Paulo,Sudeste
+2032,Paraiso Do Sul,RS,Río Grande del Sur,Sur
+2033,Sao Paulo,SP,São Paulo,Sudeste
+2034,Xanxere,SC,Santa Catarina,Sur
+2035,Ribeirao Preto,SP,São Paulo,Sudeste
+2036,Cuiaba,MT,Mato Grosso,Centro-Oeste
+2037,Curitiba,PR,Paraná,Sur
+2038,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2039,Sao Paulo,SP,São Paulo,Sudeste
+2040,Sao Paulo,SP,São Paulo,Sudeste
+2041,Canoas,RS,Río Grande del Sur,Sur
+2042,Ribeirao Preto,SP,São Paulo,Sudeste
+2043,Aruja,SP,São Paulo,Sudeste
+2044,Mogi Das Cruzes,SP,São Paulo,Sudeste
+2045,Santa Rosa De Viterbo,SP,São Paulo,Sudeste
+2046,Sao Paulo,SP,São Paulo,Sudeste
+2047,Contagem,MG,Minas Gerais,Sudeste
+2048,Sao Paulo,SP,São Paulo,Sudeste
+2049,Sao Paulo,SP,São Paulo,Sudeste
+2050,Caxias Do Sul,RS,Río Grande del Sur,Sur
+2051,Tubarao,SC,Santa Catarina,Sur
+2052,Curitiba,PR,Paraná,Sur
+2053,Fronteira,MG,Minas Gerais,Sudeste
+2054,Novo Hamburgo,RS,Río Grande del Sur,Sur
+2055,Santa Terezinha De Goias,GO,Goiás,Centro-Oeste
+2056,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2057,Jaguariuna,SP,São Paulo,Sudeste
+2058,Araguari,MG,Minas Gerais,Sudeste
+2059,Castro,PR,Paraná,Sur
+2060,Brusque,SC,Santa Catarina,Sur
+2061,Curitiba,PR,Paraná,Sur
+2062,Maua,SP,São Paulo,Sudeste
+2063,Claudio,MG,Minas Gerais,Sudeste
+2064,Umuarama,PR,Paraná,Sur
+2065,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2066,Franca,SP,São Paulo,Sudeste
+2067,Sao Paulo,SP,São Paulo,Sudeste
+2068,Arapongas,PR,Paraná,Sur
+2069,Toledo,PR,Paraná,Sur
+2070,Santo Andre,SP,São Paulo,Sudeste
+2071,Colombo,PR,Paraná,Sur
+2072,Araraquara,SP,São Paulo,Sudeste
+2073,Mateus Leme,MG,Minas Gerais,Sudeste
+2074,Laranjal Paulista,SP,São Paulo,Sudeste
+2075,Descalvado,SP,São Paulo,Sudeste
+2076,Lagoa Da Prata,MG,Minas Gerais,Sudeste
+2077,Salvador,BA,Bahía,Nordeste
+2078,Venancio Aires,RS,Río Grande del Sur,Sur
+2079,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2080,Colatina,ES,Espírito Santo,Sudeste
+2081,Birigui,SP,São Paulo,Sudeste
+2082,Belo Horizonte,MG,Minas Gerais,Sudeste
+2083,Campinas,SP,São Paulo,Sudeste
+2084,Curitiba,PR,Paraná,Sur
+2085,Guarulhos,SP,São Paulo,Sudeste
+2086,Sao Paulo,SP,São Paulo,Sudeste
+2087,Cascavel,PR,Paraná,Sur
+2088,Sorocaba,SP,São Paulo,Sudeste
+2089,Estancia Velha,RS,Río Grande del Sur,Sur
+2090,Ribeirao Preto,SP,São Paulo,Sudeste
+2091,Sao Paulo,SP,São Paulo,Sudeste
+2092,Diadema,SP,São Paulo,Sudeste
+2093,Sao Paulo,SP,São Paulo,Sudeste
+2094,Divinopolis,MG,Minas Gerais,Sudeste
+2095,Carazinho,RS,Río Grande del Sur,Sur
+2096,Sao Paulo,SP,São Paulo,Sudeste
+2097,Canoas,RS,Río Grande del Sur,Sur
+2098,Sao Paulo,SP,São Paulo,Sudeste
+2099,Sao Goncalo,RJ,Río de Janeiro,Sudeste
+2100,Campo Grande,MS,Mato Grosso do Sul,Centro-Oeste
+2101,Ibitinga,SP,São Paulo,Sudeste
+2102,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2103,Florianopolis,SC,Santa Catarina,Sur
+2104,Montenegro,RS,Río Grande del Sur,Sur
+2105,Ribeirao Preto,SP,São Paulo,Sudeste
+2106,Sao Paulo,SP,São Paulo,Sudeste
+2107,Curitiba,PR,Paraná,Sur
+2108,Sao Paulo,SP,São Paulo,Sudeste
+2109,Vargem Grande Do Sul,SP,São Paulo,Sudeste
+2110,Botucatu,SP,São Paulo,Sudeste
+2111,Sao Paulo,SP,São Paulo,Sudeste
+2112,Armacao Dos Buzios,RJ,Río de Janeiro,Sudeste
+2113,Caxias Do Sul,RS,Río Grande del Sur,Sur
+2114,Araguari,MG,Minas Gerais,Sudeste
+2115,Limeira,SP,São Paulo,Sudeste
+2116,Pradopolis,SP,São Paulo,Sudeste
+2117,Curitiba,PR,Paraná,Sur
+2118,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2119,Sao Paulo,SP,São Paulo,Sudeste
+2120,Sao Paulo,SP,São Paulo,Sudeste
+2121,Ibitinga,SP,São Paulo,Sudeste
+2122,Londrina,PR,Paraná,Sur
+2123,Ribeirao Preto,SP,São Paulo,Sudeste
+2124,Tanabi,SP,São Paulo,Sudeste
+2125,Goiania,GO,Goiás,Centro-Oeste
+2126,Franca,SP,São Paulo,Sudeste
+2127,Ipira,SP,São Paulo,Sudeste
+2128,Sao Paulo,SP,São Paulo,Sudeste
+2129,Sorocaba,SP,São Paulo,Sudeste
+2130,Belo Horizonte,MG,Minas Gerais,Sudeste
+2131,Sao Paulo,SP,São Paulo,Sudeste
+2132,Limeira,SP,São Paulo,Sudeste
+2133,Itapevi,SP,São Paulo,Sudeste
+2134,Sao Paulo,SP,São Paulo,Sudeste
+2135,Caxias Do Sul,RS,Río Grande del Sur,Sur
+2136,Sao Paulo,SP,São Paulo,Sudeste
+2137,Imbituba,SC,Santa Catarina,Sur
+2138,Sao Paulo,SP,São Paulo,Sudeste
+2139,Extrema,MG,Minas Gerais,Sudeste
+2140,Praia Grande,SP,São Paulo,Sudeste
+2141,Echapora,SP,São Paulo,Sudeste
+2142,Porto Alegre,RS,Río Grande del Sur,Sur
+2143,Rio Do Sul,SC,Santa Catarina,Sur
+2144,Brasilia,DF,Distrito Federal,Centro-Oeste
+2145,Sao Paulo,SP,São Paulo,Sudeste
+2146,Venancio Aires,RS,Río Grande del Sur,Sur
+2147,Itapecerica Da Serra,SP,São Paulo,Sudeste
+2148,Ribeirao Preto,SP,São Paulo,Sudeste
+2149,Florianopolis,SC,Santa Catarina,Sur
+2150,Sao Paulo,SP,São Paulo,Sudeste
+2151,Curitiba,PR,Paraná,Sur
+2152,Garulhos,SP,São Paulo,Sudeste
+2153,Sao Paulo,SP,São Paulo,Sudeste
+2154,Sao Paulo,SP,São Paulo,Sudeste
+2155,Santo Andre,SP,São Paulo,Sudeste
+2156,Arapongas,PR,Paraná,Sur
+2157,Piracicaba,SP,São Paulo,Sudeste
+2158,Sao Paulo,SP,São Paulo,Sudeste
+2159,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2160,Santos,SP,São Paulo,Sudeste
+2161,Sao Paulo,SP,São Paulo,Sudeste
+2162,Hortolandia,SP,São Paulo,Sudeste
+2163,Duque De Caxias,RJ,Río de Janeiro,Sudeste
+2164,Curitibanos,SC,Santa Catarina,Sur
+2165,Florianopolis,SC,Santa Catarina,Sur
+2166,Sao Paulo,SP,São Paulo,Sudeste
+2167,Jacarei,SP,São Paulo,Sudeste
+2168,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2169,Maua,SP,São Paulo,Sudeste
+2170,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2171,Sao Paulo,SP,São Paulo,Sudeste
+2172,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2173,Blumenau,SC,Santa Catarina,Sur
+2174,Duque De Caxias,RJ,Río de Janeiro,Sudeste
+2175,Passos,MG,Minas Gerais,Sudeste
+2176,Sao Paulo,SP,São Paulo,Sudeste
+2177,Curitiba,PR,Paraná,Sur
+2178,Ibitinga,SP,São Paulo,Sudeste
+2179,Itajai,SC,Santa Catarina,Sur
+2180,Curitiba,PR,Paraná,Sur
+2181,Parana,PR,Paraná,Sur
+2182,Sao Jose Dos Pinhais,PR,Paraná,Sur
+2183,Uba,MG,Minas Gerais,Sudeste
+2184,Macae,RJ,Río de Janeiro,Sudeste
+2185,Sao Paulo,SP,São Paulo,Sudeste
+2186,Formosa Do Oeste,PR,Paraná,Sur
+2187,Sao Paulo,SP,São Paulo,Sudeste
+2188,Sao Paulo,SP,São Paulo,Sudeste
+2189,Sao Paulo,SP,São Paulo,Sudeste
+2190,Brasilia,DF,Distrito Federal,Centro-Oeste
+2191,Sao Paulo,SP,São Paulo,Sudeste
+2192,Sao Paulo,SP,São Paulo,Sudeste
+2193,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2194,Belo Horizonte,MG,Minas Gerais,Sudeste
+2195,Sorocaba,SP,São Paulo,Sudeste
+2196,Sao Paulo,SP,São Paulo,Sudeste
+2197,Santa Catarina,SC,Santa Catarina,Sur
+2198,Guarulhos,SP,São Paulo,Sudeste
+2199,Sao Jose,SC,Santa Catarina,Sur
+2200,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2201,Porto Ferreira,SP,São Paulo,Sudeste
+2202,Blumenau,SC,Santa Catarina,Sur
+2203,Jacarei,SP,São Paulo,Sudeste
+2204,Americana,SP,São Paulo,Sudeste
+2205,Sao Paulo,SP,São Paulo,Sudeste
+2206,Belo Horizonte,MG,Minas Gerais,Sudeste
+2207,Sao Paulo,SP,São Paulo,Sudeste
+2208,Sao Paulo,SP,São Paulo,Sudeste
+2209,Sao Paulo,SP,São Paulo,Sudeste
+2210,Sao Paulo,SP,São Paulo,Sudeste
+2211,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2212,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2213,Floranopolis,SC,Santa Catarina,Sur
+2214,Sao Paulo,SP,São Paulo,Sudeste
+2215,Betim,MG,Minas Gerais,Sudeste
+2216,Goiania,GO,Goiás,Centro-Oeste
+2217,Sao Paulo,SP,São Paulo,Sudeste
+2218,Atibaia,SP,São Paulo,Sudeste
+2219,Santo Andre,SP,São Paulo,Sudeste
+2220,Sao Joao Da Boa Vista,SP,São Paulo,Sudeste
+2221,Curitiba,PR,Paraná,Sur
+2222,Fortaleza,CE,Ceará,Nordeste
+2223,Mogi Das Cruzes,SP,São Paulo,Sudeste
+2224,Campinas,SP,São Paulo,Sudeste
+2225,Campinas,SP,São Paulo,Sudeste
+2226,Pedreira,SP,São Paulo,Sudeste
+2227,Cajamar,SP,São Paulo,Sudeste
+2228,Santo Andre,SP,São Paulo,Sudeste
+2229,Birigui,SP,São Paulo,Sudeste
+2230,Sao Paulo,SP,São Paulo,Sudeste
+2231,Sao Paulo,SP,São Paulo,Sudeste
+2232,Ibitinga,SP,São Paulo,Sudeste
+2233,Assis,SP,São Paulo,Sudeste
+2234,Curitiba,PR,Paraná,Sur
+2235,Guarulhos,SP,São Paulo,Sudeste
+2236,Brasilia,DF,Distrito Federal,Centro-Oeste
+2237,Sao Paulo,SP,São Paulo,Sudeste
+2238,Guarulhos,SP,São Paulo,Sudeste
+2239,Ribeirao Preto,SP,São Paulo,Sudeste
+2240,Bauru,SP,São Paulo,Sudeste
+2241,Sao Paulo,SP,São Paulo,Sudeste
+2242,Sao Bento Do Sul,SC,Santa Catarina,Sur
+2243,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2244,Sao Paulo,SP,São Paulo,Sudeste
+2245,Santa Maria Da Serra,SP,São Paulo,Sudeste
+2246,Sao Paulo,SP,São Paulo,Sudeste
+2247,Sao Paulo,SP,São Paulo,Sudeste
+2248,Brasilia,DF,Distrito Federal,Centro-Oeste
+2249,Lencois Paulista,SP,São Paulo,Sudeste
+2250,Birigui,SP,São Paulo,Sudeste
+2251,Ribeirao Preto,SP,São Paulo,Sudeste
+2252,Imbituva,PR,Paraná,Sur
+2253,Ibirite,MG,Minas Gerais,Sudeste
+2254,Toledo,PR,Paraná,Sur
+2255,Piracicaba,SP,São Paulo,Sudeste
+2256,Jaragua Do Sul,SC,Santa Catarina,Sur
+2257,Guarulhos,SP,São Paulo,Sudeste
+2258,Sao Paulo,SP,São Paulo,Sudeste
+2259,Valinhos,SP,São Paulo,Sudeste
+2260,Sao Paulo,SP,São Paulo,Sudeste
+2261,Sao Paulo,SP,São Paulo,Sudeste
+2262,Sao Paulo,SP,São Paulo,Sudeste
+2263,Sao Jose Dos Pinhais,PR,Paraná,Sur
+2264,Sao Paulo,SP,São Paulo,Sudeste
+2265,Sao Paulo,SP,São Paulo,Sudeste
+2266,Ribeirao Preto,SP,São Paulo,Sudeste
+2267,Serra Negra,SP,São Paulo,Sudeste
+2268,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2269,Limeira,SP,São Paulo,Sudeste
+2270,Cajamar,SP,São Paulo,Sudeste
+2271,Campo Magro,PR,Paraná,Sur
+2272,Sao Paulo,SP,São Paulo,Sudeste
+2273,Ribeirao Preto,SP,São Paulo,Sudeste
+2274,Sao Carlos,SP,São Paulo,Sudeste
+2275,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2276,Curitiba,PR,Paraná,Sur
+2277,Niteroi,RJ,Río de Janeiro,Sudeste
+2278,Santo Andre,SP,São Paulo,Sudeste
+2279,Paracambi,RJ,Río de Janeiro,Sudeste
+2280,Florianopolis,SC,Santa Catarina,Sur
+2281,Laurentino,SC,Santa Catarina,Sur
+2282,Guaruja,SP,São Paulo,Sudeste
+2283,Sao Paulo,SP,São Paulo,Sudeste
+2284,Piracicaba,SP,São Paulo,Sudeste
+2285,Sao Paulo,SP,São Paulo,Sudeste
+2286,Garca,SP,São Paulo,Sudeste
+2287,Sao Paulo Sp,SP,São Paulo,Sudeste
+2288,Sao Paulo,SP,São Paulo,Sudeste
+2289,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+2290,Mairinque,SP,São Paulo,Sudeste
+2291,Sao Paulo,SP,São Paulo,Sudeste
+2292,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2293,Santo Andre,SP,São Paulo,Sudeste
+2294,Sao Paulo,SP,São Paulo,Sudeste
+2295,Sao Paulo,SP,São Paulo,Sudeste
+2296,Itajai,SC,Santa Catarina,Sur
+2297,Sao Paulo,SP,São Paulo,Sudeste
+2298,Almirante Tamandare,PR,Paraná,Sur
+2299,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2300,Sao Paulo,SP,São Paulo,Sudeste
+2301,Nova Friburgo,RJ,Río de Janeiro,Sudeste
+2302,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2303,Sao Paulo,SP,São Paulo,Sudeste
+2304,Curitiba,PR,Paraná,Sur
+2305,Sao Paulo,SP,São Paulo,Sudeste
+2306,Sao Paulo,SP,São Paulo,Sudeste
+2307,Salto,SP,São Paulo,Sudeste
+2308,Porto Ferreira,SP,São Paulo,Sudeste
+2309,Ribeirao Preto,SP,São Paulo,Sudeste
+2310,Brusque,SC,Santa Catarina,Sur
+2311,Criciuma,SC,Santa Catarina,Sur
+2312,Porto Alegre,RS,Río Grande del Sur,Sur
+2313,Mesquita,RJ,Río de Janeiro,Sudeste
+2314,Sao Paluo,SP,São Paulo,Sudeste
+2315,Lencois Paulista,SP,São Paulo,Sudeste
+2316,Sao Paulo,SP,São Paulo,Sudeste
+2317,Guara,SP,São Paulo,Sudeste
+2318,Sao Paulo,SP,São Paulo,Sudeste
+2319,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2320,Auriflama/Sp,SP,São Paulo,Sudeste
+2321,Sao Paulo,SP,São Paulo,Sudeste
+2322,Curitiba,PR,Paraná,Sur
+2323,Mogi Guacu,SP,São Paulo,Sudeste
+2324,Sao Paulo,SP,São Paulo,Sudeste
+2325,Sao Paulo,SP,São Paulo,Sudeste
+2326,Apucarana,PR,Paraná,Sur
+2327,Curitiba,PR,Paraná,Sur
+2328,Osasco,SP,São Paulo,Sudeste
+2329,Assis,SP,São Paulo,Sudeste
+2330,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2331,Mogi Das Cruzes,SP,São Paulo,Sudeste
+2332,Vera Cruz,SP,São Paulo,Sudeste
+2333,Presidente Prudente,SP,São Paulo,Sudeste
+2334,Sorocaba,SP,São Paulo,Sudeste
+2335,Fortaleza,CE,Ceará,Nordeste
+2336,Curitiba,PR,Paraná,Sur
+2337,Paulinia,SP,São Paulo,Sudeste
+2338,Indaiatuba,SP,São Paulo,Sudeste
+2339,Santana De Parnaiba,SP,São Paulo,Sudeste
+2340,Tiradentes,MG,Minas Gerais,Sudeste
+2341,Neopolis,SE,Sergipe,Nordeste
+2342,Sao Paulo,SP,São Paulo,Sudeste
+2343,Guaruja,SP,São Paulo,Sudeste
+2344,Sao Paulo,SP,São Paulo,Sudeste
+2345,Lajeado,RS,Río Grande del Sur,Sur
+2346,Curitiba,PR,Paraná,Sur
+2347,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2348,Guarulhos,SP,São Paulo,Sudeste
+2349,Atibaia,SP,São Paulo,Sudeste
+2350,Contagem,MG,Minas Gerais,Sudeste
+2351,Sao Paulo,SP,São Paulo,Sudeste
+2352,Portao,RS,Río Grande del Sur,Sur
+2353,Imbe,RS,Río Grande del Sur,Sur
+2354,Registro,SP,São Paulo,Sudeste
+2355,Caxias Do Sul,RS,Río Grande del Sur,Sur
+2356,Jaboticabal,SP,São Paulo,Sudeste
+2357,Sao Paulo,SP,São Paulo,Sudeste
+2358,Sao Paulo,SP,São Paulo,Sudeste
+2359,Sao Paulo,SP,São Paulo,Sudeste
+2360,Hortolandia,SP,São Paulo,Sudeste
+2361,Sao Paulo,SP,São Paulo,Sudeste
+2362,Rio De Janeiro,SP,São Paulo,Sudeste
+2363,Fortaleza,CE,Ceará,Nordeste
+2364,Guanambi,BA,Bahía,Nordeste
+2365,Concordia,SC,Santa Catarina,Sur
+2366,Pacatuba,CE,Ceará,Nordeste
+2367,Sao Miguel Do Oeste,SC,Santa Catarina,Sur
+2368,Taboao Da Serra,SP,São Paulo,Sudeste
+2369,Maringa,PR,Paraná,Sur
+2370,Artur Nogueira,SP,São Paulo,Sudeste
+2371,Laurentino,SC,Santa Catarina,Sur
+2372,Sao Paulo,SP,São Paulo,Sudeste
+2373,Joinville,SC,Santa Catarina,Sur
+2374,Braganca Paulista,SP,São Paulo,Sudeste
+2375,Santo Andre,SP,São Paulo,Sudeste
+2376,Porto Alegre,RS,Río Grande del Sur,Sur
+2377,Abadia De Goias,GO,Goiás,Centro-Oeste
+2378,Guarulhos,SP,São Paulo,Sudeste
+2379,Curitiba,PR,Paraná,Sur
+2380,Sao Paulo,SP,São Paulo,Sudeste
+2381,Sao Paulo,SP,São Paulo,Sudeste
+2382,Pocos De Caldas,MG,Minas Gerais,Sudeste
+2383,Uberaba,MG,Minas Gerais,Sudeste
+2384,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2385,Campo Largo,PR,Paraná,Sur
+2386,Sao Paulo,SP,São Paulo,Sudeste
+2387,Pitangueiras,SP,São Paulo,Sudeste
+2388,Tocantins,SP,São Paulo,Sudeste
+2389,Itaipulandia,PR,Paraná,Sur
+2390,Sao Paulo,SP,São Paulo,Sudeste
+2391,Arapongas,PR,Paraná,Sur
+2392,Petropolis,RJ,Río de Janeiro,Sudeste
+2393,Itaquaquecetuba,SP,São Paulo,Sudeste
+2394,Sao Paulo,SP,São Paulo,Sudeste
+2395,Porto Belo,SC,Santa Catarina,Sur
+2396,Sorocaba,SP,São Paulo,Sudeste
+2397,Sao Paulo,SP,São Paulo,Sudeste
+2398,Angra Dos Reis Rj,RJ,Río de Janeiro,Sudeste
+2399,Novo Hamburgo,RS,Río Grande del Sur,Sur
+2400,Paulinia,SP,São Paulo,Sudeste
+2401,Brasilia,DF,Distrito Federal,Centro-Oeste
+2402,Sao Paulo,SP,São Paulo,Sudeste
+2403,Itapecerica Da Serra,SP,São Paulo,Sudeste
+2404,Uberlandia,MG,Minas Gerais,Sudeste
+2405,Porto Alegre,RS,Río Grande del Sur,Sur
+2406,Sao Paulo,SP,São Paulo,Sudeste
+2407,Sando Andre,SP,São Paulo,Sudeste
+2408,Xanxere,SC,Santa Catarina,Sur
+2409,Maringa,PR,Paraná,Sur
+2410,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2411,Jacarei,SP,São Paulo,Sudeste
+2412,Sao Paulo,SP,São Paulo,Sudeste
+2413,Indaiatuba,SP,São Paulo,Sudeste
+2414,Brusque,SC,Santa Catarina,Sur
+2415,Sumare,SP,São Paulo,Sudeste
+2416,Cascavel,PR,Paraná,Sur
+2417,Avare,SP,São Paulo,Sudeste
+2418,Pocos De Caldas,MG,Minas Gerais,Sudeste
+2419,Sao Paulo,SP,São Paulo,Sudeste
+2420,Barueri,SP,São Paulo,Sudeste
+2421,Rio Claro,SP,São Paulo,Sudeste
+2422,Sao Paulo,SP,São Paulo,Sudeste
+2423,Sao Paulo,SP,São Paulo,Sudeste
+2424,Florianopolis,SC,Santa Catarina,Sur
+2425,Bady Bassitt,SP,São Paulo,Sudeste
+2426,Maringa,PR,Paraná,Sur
+2427,Vila Velha,ES,Espírito Santo,Sudeste
+2428,Niteroi,RJ,Río de Janeiro,Sudeste
+2429,Santa Rita Do Sapucai,MG,Minas Gerais,Sudeste
+2430,Sao Paulo,SP,São Paulo,Sudeste
+2431,Santana De Parnaiba,SP,São Paulo,Sudeste
+2432,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2433,Sbc/Sp,SP,São Paulo,Sudeste
+2434,Sao Paulo,SP,São Paulo,Sudeste
+2435,Curitiba,PR,Paraná,Sur
+2436,Santo Andre,SP,São Paulo,Sudeste
+2437,Divinopolis,MG,Minas Gerais,Sudeste
+2438,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2439,Curitiba,PR,Paraná,Sur
+2440,Ibitinga,SP,São Paulo,Sudeste
+2441,Pato Bragado,PR,Paraná,Sur
+2442,Sombrio,SC,Santa Catarina,Sur
+2443,Blumenau,SC,Santa Catarina,Sur
+2444,Curitiba,PR,Paraná,Sur
+2445,Curitiba,SP,São Paulo,Sudeste
+2446,Taubate,SP,São Paulo,Sudeste
+2447,Sao Paulo,SP,São Paulo,Sudeste
+2448,Nova Friburgo,RJ,Río de Janeiro,Sudeste
+2449,Birigui,SP,São Paulo,Sudeste
+2450,Nova Odessa,SP,São Paulo,Sudeste
+2451,Palhoca,SP,São Paulo,Sudeste
+2452,Ribeirao Preto,SP,São Paulo,Sudeste
+2453,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2454,Juiz De Fora,MG,Minas Gerais,Sudeste
+2455,Mirassol,SP,São Paulo,Sudeste
+2456,Sao Paulo,SP,São Paulo,Sudeste
+2457,Jaragua Do Sul,SC,Santa Catarina,Sur
+2458,Sao Paulo,SP,São Paulo,Sudeste
+2459,Suzano,SP,São Paulo,Sudeste
+2460,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2461,Ribeirao Preto,SP,São Paulo,Sudeste
+2462,Cotia,SP,São Paulo,Sudeste
+2463,Curitiba,PR,Paraná,Sur
+2464,Baependi,MG,Minas Gerais,Sudeste
+2465,Sao Paulo,SP,São Paulo,Sudeste
+2466,Sao Paulo,SP,São Paulo,Sudeste
+2467,04482255,RJ,Río de Janeiro,Sudeste
+2468,Cordilheira Alta,SC,Santa Catarina,Sur
+2469,Guaruja,SP,São Paulo,Sudeste
+2470,Rio De Janeiro \Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2471,Serra Negra,SP,São Paulo,Sudeste
+2472,Sao Paulo,SP,São Paulo,Sudeste
+2473,Sao Paulo,SP,São Paulo,Sudeste
+2474,Sao Paulo,SP,São Paulo,Sudeste
+2475,Uba,MG,Minas Gerais,Sudeste
+2476,Votorantim,SP,São Paulo,Sudeste
+2477,Contagem,MG,Minas Gerais,Sudeste
+2478,Sao Paulo,SP,São Paulo,Sudeste
+2479,Ilheus,BA,Bahía,Nordeste
+2480,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2481,Cotia,SP,São Paulo,Sudeste
+2482,Sao Bento,PB,Paraíba,Nordeste
+2483,Sao Paulo,SP,São Paulo,Sudeste
+2484,Sao Paulo,SP,São Paulo,Sudeste
+2485,Santo Andre,SP,São Paulo,Sudeste
+2486,Sao Paulo,SP,São Paulo,Sudeste
+2487,Sao Paulo,SP,São Paulo,Sudeste
+2488,Caxias Do Sul,RS,Río Grande del Sur,Sur
+2489,Belo Horizonte,MG,Minas Gerais,Sudeste
+2490,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+2491,Curitiba,PR,Paraná,Sur
+2492,Curitiba,PR,Paraná,Sur
+2493,Mogi Guacu,SP,São Paulo,Sudeste
+2494,Nova Lima,MG,Minas Gerais,Sudeste
+2495,Ibitinga,SP,São Paulo,Sudeste
+2496,Jacutinga,RS,Río Grande del Sur,Sur
+2497,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2498,Apucarana,PR,Paraná,Sur
+2499,Ibitinga,SP,São Paulo,Sudeste
+2500,Londrina,PR,Paraná,Sur
+2501,Ibitinga,SP,São Paulo,Sudeste
+2502,Belo Horizonte,MG,Minas Gerais,Sudeste
+2503,Massaranduba,SC,Santa Catarina,Sur
+2504,Americana,SP,São Paulo,Sudeste
+2505,Sao Paulo,SP,São Paulo,Sudeste
+2506,Nova Odessa,SP,São Paulo,Sudeste
+2507,Sao Carlos,SP,São Paulo,Sudeste
+2508,Arapongas,PR,Paraná,Sur
+2509,Porto Seguro,BA,Bahía,Nordeste
+2510,Atibaia,SP,São Paulo,Sudeste
+2511,Jundiai,SP,São Paulo,Sudeste
+2512,Aperibe,RJ,Río de Janeiro,Sudeste
+2513,Brasilia,DF,Distrito Federal,Centro-Oeste
+2514,Itapetininga,SP,São Paulo,Sudeste
+2515,Divinopolis,MG,Minas Gerais,Sudeste
+2516,Sao Paulo,SP,São Paulo,Sudeste
+2517,Sao Paulo,SP,São Paulo,Sudeste
+2518,Sao Jose Dos Pinhais,PR,Paraná,Sur
+2519,Mococa,SP,São Paulo,Sudeste
+2520,Juzeiro Do Norte,CE,Ceará,Nordeste
+2521,Santo Andre,SP,São Paulo,Sudeste
+2522,Sao Paulo,SP,São Paulo,Sudeste
+2523,Sao Paulo,SP,São Paulo,Sudeste
+2524,Toledo,PR,Paraná,Sur
+2525,Sao Paulo,SP,São Paulo,Sudeste
+2526,Atibaia,SP,São Paulo,Sudeste
+2527,Sao Paulo,SP,São Paulo,Sudeste
+2528,Pompeia,SP,São Paulo,Sudeste
+2529,Garopaba,SC,Santa Catarina,Sur
+2530,Divinopolis,MG,Minas Gerais,Sudeste
+2531,Sao Paulo,SP,São Paulo,Sudeste
+2532,Sao Paulo,SP,São Paulo,Sudeste
+2533,Sao Paulo,SP,São Paulo,Sudeste
+2534,Sao Paulo,SP,São Paulo,Sudeste
+2535,Formosa,GO,Goiás,Centro-Oeste
+2536,Santo Andre,SP,São Paulo,Sudeste
+2537,Sao Paulo,SP,São Paulo,Sudeste
+2538,Centro,MG,Minas Gerais,Sudeste
+2539,Curitiba,PR,Paraná,Sur
+2540,Piracicaba,SP,São Paulo,Sudeste
+2541,Sao Paulo,SP,São Paulo,Sudeste
+2542,Cotia,SP,São Paulo,Sudeste
+2543,Artur Nogueira,SP,São Paulo,Sudeste
+2544,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2545,Ribeirao Das Neves,MG,Minas Gerais,Sudeste
+2546,Ibitinga,SP,São Paulo,Sudeste
+2547,Sao Paulo,SP,São Paulo,Sudeste
+2548,Salto,SP,São Paulo,Sudeste
+2549,Araraquara,SP,São Paulo,Sudeste
+2550,Sao Paulo,SP,São Paulo,Sudeste
+2551,Osasco,SP,São Paulo,Sudeste
+2552,Guiricema,MG,Minas Gerais,Sudeste
+2553,Curitiba,PR,Paraná,Sur
+2554,Londrina,SP,São Paulo,Sudeste
+2555,Rio De Janeiro / Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2556,Atibaia,SP,São Paulo,Sudeste
+2557,Sao Paulo,SP,São Paulo,Sudeste
+2558,Sao Paulo,SP,São Paulo,Sudeste
+2559,Belford Roxo,RJ,Río de Janeiro,Sudeste
+2560,Sao Paulo,SP,São Paulo,Sudeste
+2561,Formosa,GO,Goiás,Centro-Oeste
+2562,Sao Paulo,SP,São Paulo,Sudeste
+2563,Floresta,PR,Paraná,Sur
+2564,Mandaguacu,PR,Paraná,Sur
+2565,Sao Paulo,SP,São Paulo,Sudeste
+2566,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2567,Sao Paulo,SP,São Paulo,Sudeste
+2568,Praia Grande,SP,São Paulo,Sudeste
+2569,Formiga,MG,Minas Gerais,Sudeste
+2570,Curitiba,PR,Paraná,Sur
+2571,Mombuca,SP,São Paulo,Sudeste
+2572,Sao Paulo,SP,São Paulo,Sudeste
+2573,Sao Paulo,SP,São Paulo,Sudeste
+2574,Baependi,MG,Minas Gerais,Sudeste
+2575,Apucarana,PR,Paraná,Sur
+2576,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2577,Porto Alegre,RS,Río Grande del Sur,Sur
+2578,Sao Paulo,SP,São Paulo,Sudeste
+2579,Ponta Grossa,PR,Paraná,Sur
+2580,Sao Paulo,SP,São Paulo,Sudeste
+2581,Sao Paulo,SP,São Paulo,Sudeste
+2582,Olimpia,SP,São Paulo,Sudeste
+2583,Bady Bassitt,SP,São Paulo,Sudeste
+2584,Juiz De Fora,SP,São Paulo,Sudeste
+2585,Sao Paulo,SP,São Paulo,Sudeste
+2586,Sao Paulo,SP,São Paulo,Sudeste
+2587,Sao Paulo,SP,São Paulo,Sudeste
+2588,Igrejinha,RS,Río Grande del Sur,Sur
+2589,Sao Paulo,SP,São Paulo,Sudeste
+2590,Mogi Das Cruzes,SP,São Paulo,Sudeste
+2591,Sbc,SP,São Paulo,Sudeste
+2592,Sao Pedro Da Aldeia,RJ,Río de Janeiro,Sudeste
+2593,Santo Andre,SP,São Paulo,Sudeste
+2594,Piracicaba,SP,São Paulo,Sudeste
+2595,Sao Paulo,SP,São Paulo,Sudeste
+2596,Belo Horizonte,MG,Minas Gerais,Sudeste
+2597,Brusque,SC,Santa Catarina,Sur
+2598,Pinhais,PR,Paraná,Sur
+2599,Sao Sebastiao,SP,São Paulo,Sudeste
+2600,Sao Paulo,SP,São Paulo,Sudeste
+2601,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2602,Sao Paulo,SP,São Paulo,Sudeste
+2603,Jaguariuna,SP,São Paulo,Sudeste
+2604,Sao Paulo,SP,São Paulo,Sudeste
+2605,Curitiba,PR,Paraná,Sur
+2606,Borda Da Mata,MG,Minas Gerais,Sudeste
+2607,Franca,SP,São Paulo,Sudeste
+2608,Sao Paulo,SP,São Paulo,Sudeste
+2609,Fortaleza,CE,Ceará,Nordeste
+2610,Belo Horizonte,MG,Minas Gerais,Sudeste
+2611,Sao Jose Dos Pinhais,PR,Paraná,Sur
+2612,Cachoeirinha,RS,Río Grande del Sur,Sur
+2613,Ibitinga,SP,São Paulo,Sudeste
+2614,Maringa,PR,Paraná,Sur
+2615,Belo Horizonte,MG,Minas Gerais,Sudeste
+2616,Itapeva,SP,São Paulo,Sudeste
+2617,Sao Paulo,SP,São Paulo,Sudeste
+2618,Osvaldo Cruz,SP,São Paulo,Sudeste
+2619,Cachoeira Do Sul,RS,Río Grande del Sur,Sur
+2620,Cascavel,PR,Paraná,Sur
+2621,Belo Horizonte,MG,Minas Gerais,Sudeste
+2622,Sao Paulo,SP,São Paulo,Sudeste
+2623,Cachoeiro De Itapemirim,ES,Espírito Santo,Sudeste
+2624,Barretos,SP,São Paulo,Sudeste
+2625,Joinville,SC,Santa Catarina,Sur
+2626,Sao Paulo,SP,São Paulo,Sudeste
+2627,Curitiba,PR,Paraná,Sur
+2628,Sao Paulo,SP,São Paulo,Sudeste
+2629,Lajeado,RS,Río Grande del Sur,Sur
+2630,Sao Paulo,SP,São Paulo,Sudeste
+2631,Campos Novos,SC,Santa Catarina,Sur
+2632,Sao Paulo,SP,São Paulo,Sudeste
+2633,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2634,Petropolis,RJ,Río de Janeiro,Sudeste
+2635,Sao Paulo,SP,São Paulo,Sudeste
+2636,Vargem Grande Paulista,SP,São Paulo,Sudeste
+2637,Sao Paulo,SP,São Paulo,Sudeste
+2638,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2639,Recife,PE,Pernambuco,Nordeste
+2640,Sarandi,PR,Paraná,Sur
+2641,Sao Paulo,SP,São Paulo,Sudeste
+2642,Jaragua Do Sul,SC,Santa Catarina,Sur
+2643,Cruzeiro,SP,São Paulo,Sudeste
+2644,Itajai,SC,Santa Catarina,Sur
+2645,Sao Paulo,SP,São Paulo,Sudeste
+2646,Loanda,PR,Paraná,Sur
+2647,Cascavel,PR,Paraná,Sur
+2648,Farroupilha,RS,Río Grande del Sur,Sur
+2649,Sao Paulo,SP,São Paulo,Sudeste
+2650,Florianopolis,SC,Santa Catarina,Sur
+2651,Curitiba,PR,Paraná,Sur
+2652,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2653,Sao Paulo,SP,São Paulo,Sudeste
+2654,Osasco,SP,São Paulo,Sudeste
+2655,Sao Paulo,SP,São Paulo,Sudeste
+2656,Sao Paulo,SP,São Paulo,Sudeste
+2657,Santos,SP,São Paulo,Sudeste
+2658,Sao Paulo,SP,São Paulo,Sudeste
+2659,Curitiba,PR,Paraná,Sur
+2660,Sao Paulo,SP,São Paulo,Sudeste
+2661,Sao Paulo,SP,São Paulo,Sudeste
+2662,Camboriu,SC,Santa Catarina,Sur
+2663,Pelotas,RS,Río Grande del Sur,Sur
+2664,Campinas,SP,São Paulo,Sudeste
+2665,Sao Paulo,SP,São Paulo,Sudeste
+2666,Sao Paulo,SP,São Paulo,Sudeste
+2667,Santo Andre,SP,São Paulo,Sudeste
+2668,Cascavel,PR,Paraná,Sur
+2669,Guarulhos,SP,São Paulo,Sudeste
+2670,Mogi Guacu,SP,São Paulo,Sudeste
+2671,Sao Paulo,SP,São Paulo,Sudeste
+2672,Duque De Caxias,RJ,Río de Janeiro,Sudeste
+2673,Jaguaruna,SC,Santa Catarina,Sur
+2674,Sao Paulo,SP,São Paulo,Sudeste
+2675,Braganca Paulista,SP,São Paulo,Sudeste
+2676,Guarulhos,SP,São Paulo,Sudeste
+2677,Curitiba,PR,Paraná,Sur
+2678,Maua,SP,São Paulo,Sudeste
+2679,Sao Paulo,SP,São Paulo,Sudeste
+2680,Rolandia,PR,Paraná,Sur
+2681,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2682,Ipaussu,SP,São Paulo,Sudeste
+2683,Brasilia,DF,Distrito Federal,Centro-Oeste
+2684,Engenheiro Coelho,SP,São Paulo,Sudeste
+2685,Sao Paulo,SP,São Paulo,Sudeste
+2686,Sao Paulo,SP,São Paulo,Sudeste
+2687,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2688,Sao Paulo,SP,São Paulo,Sudeste
+2689,Sao Paulo,SP,São Paulo,Sudeste
+2690,Sao Paulo,SP,São Paulo,Sudeste
+2691,Arapongas,PR,Paraná,Sur
+2692,Joinville,SC,Santa Catarina,Sur
+2693,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2694,Curitiba,PR,Paraná,Sur
+2695,Aracatuba,SP,São Paulo,Sudeste
+2696,Brejao,PE,Pernambuco,Nordeste
+2697,Presidente Epitacio,SP,São Paulo,Sudeste
+2698,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2699,Arapongas,PR,Paraná,Sur
+2700,Sao Paulo,SP,São Paulo,Sudeste
+2701,Sao Pedro,SP,São Paulo,Sudeste
+2702,Carapicuiba,SP,São Paulo,Sudeste
+2703,Toledo,PR,Paraná,Sur
+2704,Sao Paulo,SP,São Paulo,Sudeste
+2705,Diadema,SP,São Paulo,Sudeste
+2706,Marilia,SP,São Paulo,Sudeste
+2707,Belo Horizonte,MG,Minas Gerais,Sudeste
+2708,Sao Carlos,SP,São Paulo,Sudeste
+2709,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2710,Navegantes,SC,Santa Catarina,Sur
+2711,Curitiba,PR,Paraná,Sur
+2712,Maringa,PR,Paraná,Sur
+2713,Nova Iguacu,RJ,Río de Janeiro,Sudeste
+2714,Limeira,SP,São Paulo,Sudeste
+2715,Sao Paulo,SP,São Paulo,Sudeste
+2716,Santo Andre,SP,São Paulo,Sudeste
+2717,Fazenda Rio Grande,PR,Paraná,Sur
+2718,Sao Paulo,SP,São Paulo,Sudeste
+2719,Joinville,SC,Santa Catarina,Sur
+2720,Amparo,SP,São Paulo,Sudeste
+2721,Bauru,SP,São Paulo,Sudeste
+2722,Brusque,SC,Santa Catarina,Sur
+2723,Sao Paulo,SP,São Paulo,Sudeste
+2724,Pelotas,RS,Río Grande del Sur,Sur
+2725,Sao Paulo,SP,São Paulo,Sudeste
+2726,Sao Paulo,SP,São Paulo,Sudeste
+2727,Guarulhos,SP,São Paulo,Sudeste
+2728,Sao Paulo,SP,São Paulo,Sudeste
+2729,Goiania,GO,Goiás,Centro-Oeste
+2730,Rio Claro,SP,São Paulo,Sudeste
+2731,Sao Paulo,SP,São Paulo,Sudeste
+2732,Sao Paulo,SP,São Paulo,Sudeste
+2733,Sao Paulo,SP,São Paulo,Sudeste
+2734,Sao Paulo,SP,São Paulo,Sudeste
+2735,Sao Paulo,SP,São Paulo,Sudeste
+2736,Blumenau,SC,Santa Catarina,Sur
+2737,Chapeco,SC,Santa Catarina,Sur
+2738,Belo Horizonte,MG,Minas Gerais,Sudeste
+2739,Santo Andre,SP,São Paulo,Sudeste
+2740,Sao Paulo,SP,São Paulo,Sudeste
+2741,Ubatuba,SP,São Paulo,Sudeste
+2742,Guarulhos,SP,São Paulo,Sudeste
+2743,Curitibanos,SC,Santa Catarina,Sur
+2744,Ibitinga,SP,São Paulo,Sudeste
+2745,Aracatuba,SP,São Paulo,Sudeste
+2746,Barueri,SP,São Paulo,Sudeste
+2747,Sao Paulo,SP,São Paulo,Sudeste
+2748,Ferraz De  Vasconcelos,SP,São Paulo,Sudeste
+2749,Teresopolis,RJ,Río de Janeiro,Sudeste
+2750,Itapevi,SP,São Paulo,Sudeste
+2751,Pato Branco,PR,Paraná,Sur
+2752,Votuporanga,SP,São Paulo,Sudeste
+2753,Indaiatuba,SP,São Paulo,Sudeste
+2754,Brasilia,DF,Distrito Federal,Centro-Oeste
+2755,Jussara,PR,Paraná,Sur
+2756,Novo Horizonte,SP,São Paulo,Sudeste
+2757,Santa Barbara D Oeste,SP,São Paulo,Sudeste
+2758,Sao Paulo,SP,São Paulo,Sudeste
+2759,Blumenau,SC,Santa Catarina,Sur
+2760,Sao Paulo,SP,São Paulo,Sudeste
+2761,Itapecerica Da Serra,SP,São Paulo,Sudeste
+2762,Bauru,SP,São Paulo,Sudeste
+2763,Sao Paulo,SP,São Paulo,Sudeste
+2764,Petropolis,RJ,Río de Janeiro,Sudeste
+2765,Praia Grande,SP,São Paulo,Sudeste
+2766,Rolandia,PR,Paraná,Sur
+2767,Uberlandia,MG,Minas Gerais,Sudeste
+2768,Sao Paulo,SP,São Paulo,Sudeste
+2769,Maringa,PR,Paraná,Sur
+2770,Joinville,SC,Santa Catarina,Sur
+2771,Sao Paulo,SP,São Paulo,Sudeste
+2772,Sao Paulo,SP,São Paulo,Sudeste
+2773,Sao Paulo,SP,São Paulo,Sudeste
+2774,Santos,SP,São Paulo,Sudeste
+2775,Sao Paulo,SP,São Paulo,Sudeste
+2776,Florianopolis,SC,Santa Catarina,Sur
+2777,Palhoca,SC,Santa Catarina,Sur
+2778,Sao  Paulo,SP,São Paulo,Sudeste
+2779,Campinas,SP,São Paulo,Sudeste
+2780,Ibitinga,SP,São Paulo,Sudeste
+2781,Guarulhos,SP,São Paulo,Sudeste
+2782,Aracatuba,SP,São Paulo,Sudeste
+2783,Sao Paulo,SP,São Paulo,Sudeste
+2784,Messias Targino,RN,Río Grande del Norte,Nordeste
+2785,Belo Horizonte,MG,Minas Gerais,Sudeste
+2786,Sao Paulo,SP,São Paulo,Sudeste
+2787,Sao Paulo,SP,São Paulo,Sudeste
+2788,Diadema,SP,São Paulo,Sudeste
+2789,Sao Paulo,SP,São Paulo,Sudeste
+2790,Salvador,BA,Bahía,Nordeste
+2791,Paulinia,SP,São Paulo,Sudeste
+2792,Embu Guacu,SP,São Paulo,Sudeste
+2793,Rio Claro,SP,São Paulo,Sudeste
+2794,Recife,PE,Pernambuco,Nordeste
+2795,Sao Paulo,SP,São Paulo,Sudeste
+2796,Sao Paulo,SP,São Paulo,Sudeste
+2797,Londrina,PR,Paraná,Sur
+2798,Lencois Paulista,SP,São Paulo,Sudeste
+2799,Ribeirao Preto,SP,São Paulo,Sudeste
+2800,Ribeirao Preto,SP,São Paulo,Sudeste
+2801,Armacao Dos Buzios,RJ,Río de Janeiro,Sudeste
+2802,Sao Paulo,SP,São Paulo,Sudeste
+2803,Porto Ferreira,SP,São Paulo,Sudeste
+2804,Rio De Janeiro,SP,São Paulo,Sudeste
+2805,Limeira,SP,São Paulo,Sudeste
+2806,Florianopolis,SC,Santa Catarina,Sur
+2807,Itatiba,SP,São Paulo,Sudeste
+2808,Sao Paulo,SP,São Paulo,Sudeste
+2809,Franca,SP,São Paulo,Sudeste
+2810,Guarulhos,SP,São Paulo,Sudeste
+2811,Indaial,SC,Santa Catarina,Sur
+2812,Sao Paulo,SP,São Paulo,Sudeste
+2813,Londrina,PR,Paraná,Sur
+2814,Santos,SP,São Paulo,Sudeste
+2815,Mogi Guacu,SP,São Paulo,Sudeste
+2816,Teresopolis,RJ,Río de Janeiro,Sudeste
+2817,Piracicaba,SP,São Paulo,Sudeste
+2818,Sao Paulo,SP,São Paulo,Sudeste
+2819,Guarulhos,SP,São Paulo,Sudeste
+2820,Brasilia,DF,Distrito Federal,Centro-Oeste
+2821,Ponta Grossa,PR,Paraná,Sur
+2822,Ribeirao Preto,SP,São Paulo,Sudeste
+2823,Curitiba,PR,Paraná,Sur
+2824,Sao Paulo,SP,São Paulo,Sudeste
+2825,Sao Paulo,SP,São Paulo,Sudeste
+2826,Goiania,GO,Goiás,Centro-Oeste
+2827,Sao Paulo,SP,São Paulo,Sudeste
+2828,Lages,SC,Santa Catarina,Sur
+2829,Sao Paulo,SP,São Paulo,Sudeste
+2830,Bauru,SP,São Paulo,Sudeste
+2831,Botucatu,SP,São Paulo,Sudeste
+2832,Sao Goncalo,RJ,Río de Janeiro,Sudeste
+2833,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2834,Araraquara,SP,São Paulo,Sudeste
+2835,Sao Paulo,SP,São Paulo,Sudeste
+2836,Jau,SP,São Paulo,Sudeste
+2837,Joinville,SC,Santa Catarina,Sur
+2838,Uberaba,MG,Minas Gerais,Sudeste
+2839,Nova Iguacu,RJ,Río de Janeiro,Sudeste
+2840,Aracatuba,SP,São Paulo,Sudeste
+2841,Vitoria,ES,Espírito Santo,Sudeste
+2842,Andradas,SP,São Paulo,Sudeste
+2843,Sao Paulo,SP,São Paulo,Sudeste
+2844,Itajai,SC,Santa Catarina,Sur
+2845,Sao Paulo,SP,São Paulo,Sudeste
+2846,Arvorezinha,RS,Río Grande del Sur,Sur
+2847,Porto Alegre,RS,Río Grande del Sur,Sur
+2848,Santa Terezinha De Itaipu,PR,Paraná,Sur
+2849,Maua,SP,São Paulo,Sudeste
+2850,Osasco,SP,São Paulo,Sudeste
+2851,Sao Paulo,SP,São Paulo,Sudeste
+2852,Sao Paulo,SP,São Paulo,Sudeste
+2853,Cambe,PR,Paraná,Sur
+2854,Sao Paulo,SP,São Paulo,Sudeste
+2855,Sao Paulo,SP,São Paulo,Sudeste
+2856,Santo Andre,SP,São Paulo,Sudeste
+2857,Sao Paulo,SP,São Paulo,Sudeste
+2858,Brusque,SC,Santa Catarina,Sur
+2859,Carapicuiba,SP,São Paulo,Sudeste
+2860,Artur Nogueira,SP,São Paulo,Sudeste
+2861,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2862,Sao Jose Dos Campos,SP,São Paulo,Sudeste
+2863,Sao Paulo,SP,São Paulo,Sudeste
+2864,Santana De Parnaiba,SP,São Paulo,Sudeste
+2865,Porto Alegre,RS,Río Grande del Sur,Sur
+2866,Curitiba,PR,Paraná,Sur
+2867,Sao Paulo,SP,São Paulo,Sudeste
+2868,Cachoeirinha,RS,Río Grande del Sur,Sur
+2869,Sao Paulo,SP,São Paulo,Sudeste
+2870,Itaquaquecetuba,SP,São Paulo,Sudeste
+2871,Sao Paulo,SP,São Paulo,Sudeste
+2872,Bariri,SP,São Paulo,Sudeste
+2873,Sao Paulo,SP,São Paulo,Sudeste
+2874,Sao Paulo,SP,São Paulo,Sudeste
+2875,Ponta Grossa,PR,Paraná,Sur
+2876,Presidente Getulio,SC,Santa Catarina,Sur
+2877,Sao Paulo,SP,São Paulo,Sudeste
+2878,Itauna,MG,Minas Gerais,Sudeste
+2879,Salvador,BA,Bahía,Nordeste
+2880,Araxa,MG,Minas Gerais,Sudeste
+2881,Fernandopolis,SP,São Paulo,Sudeste
+2882,Vitoria,ES,Espírito Santo,Sudeste
+2883,Curitiba,PR,Paraná,Sur
+2884,Canoas,RS,Río Grande del Sur,Sur
+2885,Sao Paulo,SP,São Paulo,Sudeste
+2886,Alvares Machado,SP,São Paulo,Sudeste
+2887,Ribeirao Preto,SP,São Paulo,Sudeste
+2888,Pinhalzinho,SC,Santa Catarina,Sur
+2889,Brasilia,DF,Distrito Federal,Centro-Oeste
+2890,Sao Paulo,SP,São Paulo,Sudeste
+2891,Sao Paulo,SP,São Paulo,Sudeste
+2892,Caxias Do Sul,SP,São Paulo,Sudeste
+2893,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2894,Guarulhos,SP,São Paulo,Sudeste
+2895,Curitiba,PR,Paraná,Sur
+2896,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2897,Sao Paulo,SP,São Paulo,Sudeste
+2898,Braganca Paulista,SP,São Paulo,Sudeste
+2899,Piracicaba,SP,São Paulo,Sudeste
+2900,Maringa,PR,Paraná,Sur
+2901,Guarulhos,SP,São Paulo,Sudeste
+2902,Santo Andre,SP,São Paulo,Sudeste
+2903,Sao Paulo,SP,São Paulo,Sudeste
+2904,Cascavel,PR,Paraná,Sur
+2905,Penapolis,SP,São Paulo,Sudeste
+2906,Itaquaquecetuba,SP,São Paulo,Sudeste
+2907,Soledade,RS,Río Grande del Sur,Sur
+2908,Santo Andre/Sao Paulo,SP,São Paulo,Sudeste
+2909,Fernandopolis,SP,São Paulo,Sudeste
+2910,Pedreira,SP,São Paulo,Sudeste
+2911,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2912,Sorocaba,SP,São Paulo,Sudeste
+2913,Taruma,SP,São Paulo,Sudeste
+2914,Porto Ferreira,SP,São Paulo,Sudeste
+2915,Rio Do Sul,SC,Santa Catarina,Sur
+2916,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2917,Barueri,SP,São Paulo,Sudeste
+2918,Atibaia,SP,São Paulo,Sudeste
+2919,Pilar Do Sul,SP,São Paulo,Sudeste
+2920,Marechal Candido Rondon,SP,São Paulo,Sudeste
+2921,Vicosa,MG,Minas Gerais,Sudeste
+2922,Votorantim,SP,São Paulo,Sudeste
+2923,Ararangua,SC,Santa Catarina,Sur
+2924,Sao Paulo,SP,São Paulo,Sudeste
+2925,Curitiba,PR,Paraná,Sur
+2926,Carapicuiba,SP,São Paulo,Sudeste
+2927,Mairipora,SP,São Paulo,Sudeste
+2928,Guarulhos,SP,São Paulo,Sudeste
+2929,Sao Paulo,SP,São Paulo,Sudeste
+2930,Sao Paulo,SP,São Paulo,Sudeste
+2931,Curitiba,PR,Paraná,Sur
+2932,Sao Paulo,SP,São Paulo,Sudeste
+2933,Juiz De Fora,MG,Minas Gerais,Sudeste
+2934,Sao Bernardo Do Campo,SP,São Paulo,Sudeste
+2935,Ibitinga,SP,São Paulo,Sudeste
+2936,Ibitinga,SP,São Paulo,Sudeste
+2937,Novo Hamburgo,RS,Río Grande del Sur,Sur
+2938,Maringa,PR,Paraná,Sur
+2939,Sao Paulo,SP,São Paulo,Sudeste
+2940,Palhoca,SC,Santa Catarina,Sur
+2941,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2942,Indaiatuba,SP,São Paulo,Sudeste
+2943,Porto Ferreira,SP,São Paulo,Sudeste
+2944,Sao Paulo,SP,São Paulo,Sudeste
+2945,Salto,SP,São Paulo,Sudeste
+2946,Ribeirao Preto,SP,São Paulo,Sudeste
+2947,Campanha,MG,Minas Gerais,Sudeste
+2948,Londrina,PR,Paraná,Sur
+2949,Sao Paulo,SP,São Paulo,Sudeste
+2950,Sao Paulo,SP,São Paulo,Sudeste
+2951,Sorocaba,SP,São Paulo,Sudeste
+2952,Santo Antonio De Posse,SP,São Paulo,Sudeste
+2953,Blumenau,SC,Santa Catarina,Sur
+2954,Ferraz De Vasconcelos,SP,São Paulo,Sudeste
+2955,Sao Paulo,SP,São Paulo,Sudeste
+2956,Lorena,SP,São Paulo,Sudeste
+2957,Sao Paulo,SP,São Paulo,Sudeste
+2958,Orleans,SC,Santa Catarina,Sur
+2959,"Rio De Janeiro, Rio De Janeiro, Brasil",RJ,Río de Janeiro,Sudeste
+2960,Sumare,SP,São Paulo,Sudeste
+2961,Sao Paulo,SP,São Paulo,Sudeste
+2962,Icara,SC,Santa Catarina,Sur
+2963,Sumare,SP,São Paulo,Sudeste
+2964,Sao Jose Dos Pinhais,SP,São Paulo,Sudeste
+2965,Sao Paulo,SP,São Paulo,Sudeste
+2966,Presidente Prudente,SP,São Paulo,Sudeste
+2967,Pedreira,SP,São Paulo,Sudeste
+2968,Tres Coroas,RS,Río Grande del Sur,Sur
+2969,Sao Paulo,SP,São Paulo,Sudeste
+2970,Bonfinopolis De Minas,MG,Minas Gerais,Sudeste
+2971,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2972,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2973,Rio De Janeiro,RJ,Río de Janeiro,Sudeste
+2974,Pelotas,RS,Río Grande del Sur,Sur
+2975,Sao Caetano Do Sul,SP,São Paulo,Sudeste
+2976,Foz Do Iguacu,PR,Paraná,Sur
+2977,Serrana,SP,São Paulo,Sudeste
+2978,Maua,SP,São Paulo,Sudeste
+2979,Campinas,SP,São Paulo,Sudeste
+2980,Londrina,PR,Paraná,Sur
+2981,Salvador,BA,Bahía,Nordeste
+2982,Sao Paulo,SP,São Paulo,Sudeste
+2983,Sao Paulo,SP,São Paulo,Sudeste
+2984,Belo Horizonte,MG,Minas Gerais,Sudeste
+2985,Sao Paulo,SP,São Paulo,Sudeste
+2986,Guarulhos,SP,São Paulo,Sudeste
+2987,Limeira,SP,São Paulo,Sudeste
+2988,Ribeirao Preto,SP,São Paulo,Sudeste
+2989,Sao Paulo,SP,São Paulo,Sudeste
+2990,Sao Paulo,SP,São Paulo,Sudeste
+2991,Votorantim,SP,São Paulo,Sudeste
+2992,Sao Paulo,SP,São Paulo,Sudeste
+2993,Joao Pessoa,PB,Paraíba,Nordeste
+2994,Sao Jose Do Rio Preto,SP,São Paulo,Sudeste
+2995,Sao Paulo,SP,São Paulo,Sudeste
+2996,Curitiba,PR,Paraná,Sur
+2997,Pocos De Caldas,MG,Minas Gerais,Sudeste
+2998,Uberaba,MG,Minas Gerais,Sudeste
+2999,Presidente Prudente,SP,São Paulo,Sudeste
+3000,Arinos,MG,Minas Gerais,Sudeste
+3001,Campinas,SP,São Paulo,Sudeste
+3002,Sao Paulo,SP,São Paulo,Sudeste
+3003,Osasco,SP,São Paulo,Sudeste
+3004,Caratinga,MG,Minas Gerais,Sudeste
+3005,Marica,RJ,Río de Janeiro,Sudeste
+3006,Curitiba,PR,Paraná,Sur
+3007,Campinas,SP,São Paulo,Sudeste
+3008,Barbacena/ Minas Gerais,MG,Minas Gerais,Sudeste
+3009,Sao Paulo,SP,São Paulo,Sudeste
+3010,Pedreira,SP,São Paulo,Sudeste
+3011,Nova Friburgo,RJ,Río de Janeiro,Sudeste
+3012,Ribeirao Preto,SP,São Paulo,Sudeste
+3013,Jambeiro,SP,São Paulo,Sudeste
+3014,Sao Paulo,SP,São Paulo,Sudeste
+3015,Santo Andre,SP,São Paulo,Sudeste
+3016,Curitiba,PR,Paraná,Sur
+3017,Mogi Das Cruzes,SP,São Paulo,Sudeste
+3018,Sao Paulo,SP,São Paulo,Sudeste
+3019,Sao Paulo,SP,São Paulo,Sudeste
+3020,Guarulhos,SP,São Paulo,Sudeste
+3021,Sao Paulo,SP,São Paulo,Sudeste
+3022,Itabira,MG,Minas Gerais,Sudeste
+3023,Londrina,PR,Paraná,Sur
+3024,Americana,SP,São Paulo,Sudeste
+3025,Guarulhos,SP,São Paulo,Sudeste
+3026,Curitiba,PR,Paraná,Sur
+3027,Mirassol,SP,São Paulo,Sudeste
+3028,Amparo,SP,São Paulo,Sudeste
+3029,Campinas,SP,São Paulo,Sudeste

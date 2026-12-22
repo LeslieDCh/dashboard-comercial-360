@@ -1,0 +1,16 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-PE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["CarpetaDatos", "Pedidos", "Ventas", "Productos", "Clientes", "Vendedores", "Calendario"]
+
+ref table Pedidos
+ref table Ventas
+ref table Productos
+ref table Clientes
+ref table Vendedores
+ref table Calendario

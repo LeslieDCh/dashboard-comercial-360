@@ -1,0 +1,58 @@
+table Calendario
+	lineageTag: 0f007faa-26dd-5616-aa16-3b9be47e1804
+	dataCategory: Time
+
+	column Fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		isKey
+		lineageTag: 5f91e407-eeeb-5759-9077-07c8a6a52946
+		summarizeBy: none
+		sourceColumn: Fecha
+
+	column 'Año'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d5aa0ef-bc68-529c-9a56-bd88aca133d1
+		summarizeBy: none
+		sourceColumn: Año
+
+	column MesNum
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8111df28-99fa-58c2-a909-4d37ddd8f46d
+		summarizeBy: none
+		sourceColumn: MesNum
+
+	column Mes
+		dataType: string
+		lineageTag: 5231fbcb-abe6-521a-91b6-bf1813c195fe
+		summarizeBy: none
+		sourceColumn: Mes
+		sortByColumn: MesNum
+
+	column 'Año-mes'
+		dataType: string
+		lineageTag: f9aa80a8-cb19-5486-9791-feac0e88cda5
+		summarizeBy: none
+		sourceColumn: Año-mes
+
+	column Trimestre
+		dataType: string
+		lineageTag: 52bf54d5-4f7f-546a-a28e-5b28bf52f507
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	partition Calendario = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "calendario.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"fecha", type date}, {"anio", Int64.Type}, {"mes_num", Int64.Type}, {"mes", type text}, {"anio_mes", type text}, {"trimestre", type text}}, "en-US"),
+				    Nombres = Table.RenameColumns(Tipos, {{"fecha", "Fecha"}, {"anio", "Año"}, {"mes_num", "MesNum"}, {"mes", "Mes"}, {"anio_mes", "Año-mes"}, {"trimestre", "Trimestre"}})
+				in
+				    Nombres
+
+	annotation PBI_ResultType = Table

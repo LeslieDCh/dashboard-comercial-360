@@ -1,0 +1,4 @@
+expression CarpetaDatos = "C:\dashboard-comercial-360\data\modelo\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: a875865c-ff83-5636-88b7-9fbbcd41e795
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,183 @@
+table Pedidos
+	lineageTag: da1b595b-3c02-52df-8f71-ebac98f7e02c
+
+	measure Pedidos = CALCULATE(COUNTROWS(Pedidos), Pedidos[valido] = TRUE())
+		formatString: #,0
+		displayFolder: Pedidos
+		lineageTag: aa520c40-096d-5228-a999-58880ba83905
+
+	measure 'Ticket promedio' = DIVIDE([Ventas], [Pedidos])
+		formatString: "R$ "#,0.00
+		displayFolder: Pedidos
+		lineageTag: 4e54e5fa-ab2c-5d8f-b738-d3746638b04d
+
+	measure 'Pedidos cancelados %' = DIVIDE(CALCULATE(COUNTROWS(Pedidos), Pedidos[valido] = FALSE()), COUNTROWS(Pedidos))
+		formatString: 0.0%
+		displayFolder: Pedidos
+		lineageTag: 19982b7e-a2ab-57a7-bd36-e740d0b69784
+
+	measure Clientes = CALCULATE(DISTINCTCOUNT(Pedidos[cliente_id]), Pedidos[valido] = TRUE())
+		formatString: #,0
+		displayFolder: Clientes
+		lineageTag: 31b75973-27b0-5757-b062-1b43ec61d632
+
+	measure 'Clientes nuevos' = CALCULATE(DISTINCTCOUNT(Pedidos[cliente_id]), Pedidos[compra_n] = 1)
+		formatString: #,0
+		displayFolder: Clientes
+		lineageTag: acc4e2ce-8ef0-57cf-bdeb-e6437bbf788f
+
+	measure 'Pedidos de clientes nuevos' = CALCULATE([Pedidos], Pedidos[compra_n] = 1)
+		formatString: #,0
+		displayFolder: Clientes
+		lineageTag: 764d4a82-a871-55f9-9c10-b835dccb376d
+
+	measure 'Pedidos de recompra' = CALCULATE([Pedidos], Pedidos[compra_n] > 1)
+		formatString: #,0
+		displayFolder: Clientes
+		lineageTag: 4faf1049-b056-5168-95c8-0fb0154d22d8
+
+	measure 'Clientes con recompra %' = DIVIDE(COUNTROWS(FILTER(Clientes, [Pedidos] > 1)), [Clientes])
+		formatString: 0.0%
+		displayFolder: Clientes
+		lineageTag: 175e03a8-e85f-5dbf-888a-847ca5a2926a
+
+	measure 'Días de entrega' = CALCULATE(AVERAGE(Pedidos[dias_entrega]), Pedidos[entregado] = TRUE())
+		formatString: 0.0
+		displayFolder: Entregas
+		lineageTag: 321e529e-406d-5e3c-922a-2fe9f3646873
+
+	measure 'Entregas a tiempo %' = DIVIDE(CALCULATE(COUNTROWS(Pedidos), Pedidos[a_tiempo] = TRUE()), CALCULATE(COUNTROWS(Pedidos), Pedidos[entregado] = TRUE()))
+		formatString: 0.0%
+		displayFolder: Entregas
+		lineageTag: c0ec59be-1db6-56ac-96aa-3a4d68b76e49
+
+	measure 'Nota promedio' = AVERAGE(Pedidos[Nota])
+		formatString: 0.00
+		displayFolder: Satisfacción
+		lineageTag: 6469541a-5f2d-5b12-bb73-36528fc70d0c
+
+	measure 'Notas 1 y 2 %' = DIVIDE(CALCULATE(COUNTROWS(Pedidos), Pedidos[Nota] IN {1, 2}), CALCULATE(COUNTROWS(Pedidos), NOT ISBLANK(Pedidos[Nota])))
+		formatString: 0.0%
+		displayFolder: Satisfacción
+		lineageTag: 66126c54-a416-52fb-8cbf-72c59e80fbd0
+
+	column pedido_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: b234d614-a5c7-57b7-a157-df7eb3f5be45
+		summarizeBy: none
+		sourceColumn: pedido_id
+
+	column cliente_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8f121948-3af0-5996-95b5-924d8bfbcd0d
+		summarizeBy: none
+		sourceColumn: cliente_id
+
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		isHidden
+		lineageTag: 8b9d1f87-3f75-575e-a8f9-0e19b0f3f62b
+		summarizeBy: none
+		sourceColumn: fecha
+
+	column 'Estado del pedido'
+		dataType: string
+		lineageTag: 18ea23df-f962-530c-b089-080ca3ada954
+		summarizeBy: none
+		sourceColumn: Estado del pedido
+
+	column valido
+		dataType: boolean
+		isHidden
+		lineageTag: 35dbaa83-aceb-5046-8f55-b6fd9c34b92a
+		summarizeBy: none
+		sourceColumn: valido
+
+	column entregado
+		dataType: boolean
+		isHidden
+		lineageTag: 20f4bcb0-22dc-58ce-bd32-715db3b18a3b
+		summarizeBy: none
+		sourceColumn: entregado
+
+	column dias_entrega
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8ebe4f17-e363-58a2-b24b-47b01dfd2dd6
+		summarizeBy: none
+		sourceColumn: dias_entrega
+
+	column dias_prometidos
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 132209fe-2fee-52cf-a1a9-496776220fa0
+		summarizeBy: none
+		sourceColumn: dias_prometidos
+
+	column a_tiempo
+		dataType: boolean
+		isHidden
+		lineageTag: 241f7639-ca9b-52e5-ac66-e01101bfe186
+		summarizeBy: none
+		sourceColumn: a_tiempo
+
+	column Entrega
+		dataType: string
+		lineageTag: 721e9ae5-3bf6-529c-a703-7929be0261d8
+		summarizeBy: none
+		sourceColumn: Entrega
+
+	column Nota
+		dataType: int64
+		formatString: 0
+		lineageTag: dfd90da5-d443-51c0-abcf-652a2e4b107d
+		summarizeBy: none
+		sourceColumn: Nota
+
+	column 'Medio de pago'
+		dataType: string
+		lineageTag: d285fa6d-dae6-5754-a84e-affc1cc8bc9c
+		summarizeBy: none
+		sourceColumn: Medio de pago
+
+	column Cuotas
+		dataType: int64
+		formatString: 0
+		lineageTag: de85eddf-0bd4-598f-a581-a5598e22a83a
+		summarizeBy: none
+		sourceColumn: Cuotas
+
+	column 'Monto pagado'
+		dataType: double
+		formatString: "R$ "#,0.00
+		lineageTag: 806fb332-4708-5854-a3de-a75aac4f4d48
+		summarizeBy: sum
+		sourceColumn: Monto pagado
+
+	column compra_n
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: ca0508b4-9d79-5560-b236-ce0999d6b60e
+		summarizeBy: none
+		sourceColumn: compra_n
+
+	partition Pedidos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "pedidos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"pedido_id", Int64.Type}, {"cliente_id", Int64.Type}, {"fecha", type date}, {"estado_pedido", type text}, {"valido", type logical}, {"entregado", type logical}, {"dias_entrega", Int64.Type}, {"dias_prometidos", Int64.Type}, {"a_tiempo", type logical}, {"entrega", type text}, {"nota", Int64.Type}, {"medio_pago", type text}, {"cuotas", Int64.Type}, {"monto_pagado", type number}, {"compra_n", Int64.Type}}, "en-US"),
+				    Nombres = Table.RenameColumns(Tipos, {{"estado_pedido", "Estado del pedido"}, {"entrega", "Entrega"}, {"nota", "Nota"}, {"medio_pago", "Medio de pago"}, {"cuotas", "Cuotas"}, {"monto_pagado", "Monto pagado"}})
+				in
+				    Nombres
+
+	annotation PBI_ResultType = Table

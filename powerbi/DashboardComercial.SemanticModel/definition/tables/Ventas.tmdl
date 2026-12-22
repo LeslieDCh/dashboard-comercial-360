@@ -1,0 +1,114 @@
+table Ventas
+	lineageTag: 69cd3a3f-c066-52be-bb98-fa8881486e05
+
+	measure Ventas = SUM(Ventas[precio_item])
+		formatString: "R$ "#,0
+		displayFolder: Ventas
+		lineageTag: 713cebb6-6cb5-59d2-89f0-6f34811c947d
+
+	measure Flete = SUM(Ventas[flete_item])
+		formatString: "R$ "#,0
+		displayFolder: Ventas
+		lineageTag: d569a3d2-4af7-5dfc-a952-aa5de7ab7ee3
+
+	measure 'Ítems vendidos' = COUNTROWS(Ventas)
+		formatString: #,0
+		displayFolder: Ventas
+		lineageTag: 5191bb92-e4a4-54a3-8db5-bbbcc3b32dd6
+
+	measure 'Ventas año anterior' = CALCULATE([Ventas], SAMEPERIODLASTYEAR(Calendario[Fecha]))
+		formatString: "R$ "#,0
+		displayFolder: Ventas
+		lineageTag: ad7bcfc4-8217-53de-97ef-4954f0438322
+
+	measure 'Var. ventas %' = DIVIDE([Ventas] - [Ventas año anterior], [Ventas año anterior])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Ventas
+		lineageTag: 3ccda00a-0c79-503b-9bae-b59d7eb6287b
+
+	measure 'Crecimiento 2018 (ene-ago)' = DIVIDE(CALCULATE([Ventas], Calendario[Año] = 2018), CALCULATE([Ventas], Calendario[Año] = 2017, Calendario[MesNum] <= 8)) - 1
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Ventas
+		lineageTag: cc2dca89-bb3c-5118-9196-593e97dbe417
+
+	measure 'Flete sobre ventas %' = DIVIDE([Flete], [Ventas])
+		formatString: 0.0%
+		displayFolder: Ventas
+		lineageTag: 9ea58ce6-b3ed-5e94-807e-3577dff8b216
+
+	column pedido_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: d0e40488-f31f-5ab1-85c1-b6bbd8a3b76e
+		summarizeBy: none
+		sourceColumn: pedido_id
+
+	column item
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 7b56f649-1511-5733-bc19-a17f03d366bc
+		summarizeBy: none
+		sourceColumn: item
+
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		isHidden
+		lineageTag: 8402c263-a5fe-5095-bd4c-7d765a0dea56
+		summarizeBy: none
+		sourceColumn: fecha
+
+	column producto_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 0ab799a5-f8fa-553b-a594-7f6867e37802
+		summarizeBy: none
+		sourceColumn: producto_id
+
+	column vendedor_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: dbafad46-f5c4-5c82-af28-44c1a64cede9
+		summarizeBy: none
+		sourceColumn: vendedor_id
+
+	column cliente_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f4b92fdd-758f-5fa8-8c49-08da2d5f3d73
+		summarizeBy: none
+		sourceColumn: cliente_id
+
+	column precio_item
+		dataType: double
+		formatString: "R$ "#,0.00
+		isHidden
+		lineageTag: 0dca8901-fe07-553c-b99c-0165365c4f0b
+		summarizeBy: sum
+		sourceColumn: precio_item
+
+	column flete_item
+		dataType: double
+		formatString: "R$ "#,0.00
+		isHidden
+		lineageTag: 2a7370cd-641f-562a-9764-c2ac12bd1c53
+		summarizeBy: sum
+		sourceColumn: flete_item
+
+	partition Ventas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "ventas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"pedido_id", Int64.Type}, {"item", Int64.Type}, {"fecha", type date}, {"producto_id", Int64.Type}, {"vendedor_id", Int64.Type}, {"cliente_id", Int64.Type}, {"precio", type number}, {"flete", type number}}, "en-US"),
+				    Nombres = Table.RenameColumns(Tipos, {{"precio", "precio_item"}, {"flete", "flete_item"}})
+				in
+				    Nombres
+
+	annotation PBI_ResultType = Table

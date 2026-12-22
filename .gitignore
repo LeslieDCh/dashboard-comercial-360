@@ -1,0 +1,25 @@
+# Datos originales de Kaggle (se descargan aparte; ver README)
+data/raw/
+
+# Archivos locales de Power BI Desktop
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Dependencias y builds
+node_modules/
+web/dist/
+__pycache__/
+.venv/
+
+# Videos intermedios
+media/*.webm
+media/tmp/
+
+# Sistema
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Notas personales
+EXPLICACION.md

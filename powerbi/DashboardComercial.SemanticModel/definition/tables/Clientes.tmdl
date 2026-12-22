@@ -1,0 +1,47 @@
+table Clientes
+	lineageTag: 752fbf9c-3c28-5d3f-b526-a0db34fea528
+
+	column cliente_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 010d3935-a07b-5f42-a5e1-7681523bb177
+		summarizeBy: none
+		sourceColumn: cliente_id
+
+	column Ciudad
+		dataType: string
+		lineageTag: eb96bc11-5de7-5924-aee5-ae8dbf311bdc
+		summarizeBy: none
+		sourceColumn: Ciudad
+
+	column UF
+		dataType: string
+		lineageTag: 674fd2fa-732a-59af-948c-85619ce29bd4
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Estado
+		dataType: string
+		lineageTag: 3cbcf163-38d7-5889-8ca9-590136cd6436
+		summarizeBy: none
+		sourceColumn: Estado
+
+	column 'Región'
+		dataType: string
+		lineageTag: c76ac318-29aa-5c52-8279-90abc2430711
+		summarizeBy: none
+		sourceColumn: Región
+
+	partition Clientes = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "clientes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"cliente_id", Int64.Type}, {"ciudad", type text}, {"uf", type text}, {"estado", type text}, {"region", type text}}, "en-US"),
+				    Nombres = Table.RenameColumns(Tipos, {{"ciudad", "Ciudad"}, {"uf", "UF"}, {"estado", "Estado"}, {"region", "Región"}})
+				in
+				    Nombres
+
+	annotation PBI_ResultType = Table

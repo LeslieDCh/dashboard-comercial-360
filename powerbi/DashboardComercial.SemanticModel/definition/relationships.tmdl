@@ -1,0 +1,19 @@
+relationship 50b98abd-155b-5bff-9d0c-bcedf861591c
+	fromColumn: Ventas.pedido_id
+	toColumn: Pedidos.pedido_id
+
+relationship c8ddae6b-11ba-5725-8ac1-b7fe73abba23
+	fromColumn: Ventas.producto_id
+	toColumn: Productos.producto_id
+
+relationship e3bf70f8-58ba-5222-bb48-be2abafe5e58
+	fromColumn: Ventas.vendedor_id
+	toColumn: Vendedores.vendedor_id
+
+relationship 6ff17fc6-3a2f-570d-bc46-3d7302e4dc53
+	fromColumn: Pedidos.cliente_id
+	toColumn: Clientes.cliente_id
+
+relationship 8d40f824-2d8f-5343-9288-b6a8143852ed
+	fromColumn: Pedidos.fecha
+	toColumn: Calendario.Fecha
